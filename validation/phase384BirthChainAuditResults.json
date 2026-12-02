@@ -1,0 +1,1423 @@
+{
+  "phase": 384,
+  "status": "ARCHIVED_UPSTREAM_TO_PRODUCTION_DASHA_MATH_PASS_NOT_FULL_APP_ASTRONOMY",
+  "productionAppAstronomyRuntime": "NOT_RUN",
+  "upstreamSourceSha": "b16e54660ee65df2947079b383d90bac06ee82bf",
+  "scope": "Archived official Astronomy Engine 48 Moon outputs -> current app Moon transform and production Dasha TS transpiled functions; independent Python Decimal first-three Maha and 48 Swiss-origin three-level date trees.",
+  "cases": 48,
+  "upstreamMahaEndpointsChecked": 288,
+  "swissThreeLevelTreesChecked": 288,
+  "maxMoonDifferenceArcMinutes": 0.907291724802235,
+  "nakshatraChanges": 0,
+  "padaChanges": 0,
+  "nearNakshatraOrPadaReviewCount": 0,
+  "syntheticBoundaryStress": {
+    "cases": 27,
+    "firstDashaLordChangedBothSystems": 27,
+    "classification": "SYNTHETIC_NOT_REAL_BIRTH",
+    "moonPerturbationArcMinutes": 0.9
+  },
+  "maxFirstMahaEndShiftDays": {
+    "vimshottari": 7.041856828703704,
+    "yogini": 2.485361238425926
+  },
+  "maxFirstMahaShiftId": {
+    "vimshottari": "future_2100/Lahiri",
+    "yogini": "future_2100/Lahiri"
+  },
+  "caution": "No finite sample certifies Moon error at all births. First Maha dates can drift by days even without Nakshatra changes; near a boundary the birth lord can change.",
+  "observations": [
+    {
+      "id": "historical_1600/Lahiri",
+      "utc": "1600-07-01T12:00:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 322.18332388559816,
+      "swissMoonDeg": 322.16947386398,
+      "moonDeltaArcMinutes": 0.8310012970900971,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 13.380011337282212,
+        "upstreamFirstMahaEndUTC": "1613-11-17T10:46:15.531Z",
+        "swissFirstMahaEndUTC": "1613-11-23T12:27:32.891Z",
+        "firstMahaEndShiftDays": -6.070339814814814
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 3.345002834320553,
+        "upstreamFirstMahaEndUTC": "1603-11-05T05:41:33.883Z",
+        "swissFirstMahaEndUTC": "1603-11-06T18:06:53.223Z",
+        "firstMahaEndShiftDays": -1.5175849537037036
+      }
+    },
+    {
+      "id": "historical_1600/Raman",
+      "utc": "1600-07-01T12:00:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 323.62962620194713,
+      "swissMoonDeg": 323.615776180329,
+      "moonDeltaArcMinutes": 0.8310012970832759,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 11.644448557663452,
+        "upstreamFirstMahaEndUTC": "1612-02-22T13:08:24.201Z",
+        "swissFirstMahaEndUTC": "1612-02-28T14:49:41.562Z",
+        "firstMahaEndShiftDays": -6.070339826388889
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 2.911112139415863,
+        "upstreamFirstMahaEndUTC": "1603-05-30T18:17:06.051Z",
+        "swissFirstMahaEndUTC": "1603-06-01T06:42:25.391Z",
+        "firstMahaEndShiftDays": -1.5175849537037036
+      }
+    },
+    {
+      "id": "historical_1600/KP_Old",
+      "utc": "1600-07-01T12:00:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 322.28017720194714,
+      "swissMoonDeg": 322.266327180329,
+      "moonDeltaArcMinutes": 0.8310012970900971,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 13.263787357663432,
+        "upstreamFirstMahaEndUTC": "1613-10-05T23:58:20.984Z",
+        "swissFirstMahaEndUTC": "1613-10-12T01:39:38.345Z",
+        "firstMahaEndShiftDays": -6.070339826388889
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 3.315946839415858,
+        "upstreamFirstMahaEndUTC": "1603-10-25T14:59:35.246Z",
+        "swissFirstMahaEndUTC": "1603-10-27T03:24:54.587Z",
+        "firstMahaEndShiftDays": -1.5175849652777778
+      }
+    },
+    {
+      "id": "historical_1600/KP_New",
+      "utc": "1600-07-01T12:00:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 322.2600422273332,
+      "swissMoonDeg": 322.246192205717,
+      "moonDeltaArcMinutes": 0.8310012969741365,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 13.287949327200181,
+        "upstreamFirstMahaEndUTC": "1613-10-14T19:46:19.097Z",
+        "swissFirstMahaEndUTC": "1613-10-20T21:27:36.458Z",
+        "firstMahaEndShiftDays": -6.070339826388889
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 3.3219873318000452,
+        "upstreamFirstMahaEndUTC": "1603-10-27T19:56:34.775Z",
+        "swissFirstMahaEndUTC": "1603-10-29T08:21:54.115Z",
+        "firstMahaEndShiftDays": -1.5175849537037036
+      }
+    },
+    {
+      "id": "historical_1700/Lahiri",
+      "utc": "1700-03-14T15:10:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 267.6337485144255,
+      "swissMoonDeg": 267.629398997135,
+      "moonDeltaArcMinutes": 0.2609710374304086,
+      "appNakshatraIndex": 20,
+      "swissNakshatraIndex": 20,
+      "appNakshatra": "उत्तराषाढ़ा",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Sun",
+        "remainingYears": 5.564813168508529,
+        "upstreamFirstMahaEndUTC": "1705-10-07T03:19:02.048Z",
+        "swissFirstMahaEndUTC": "1705-10-07T20:28:27.927Z",
+        "firstMahaEndShiftDays": -0.7148828587962963
+      },
+      "yogini": {
+        "initialLord": "Sankata",
+        "remainingYears": 7.419750891344705,
+        "upstreamFirstMahaEndUTC": "1707-08-15T15:22:02.731Z",
+        "swissFirstMahaEndUTC": "1707-08-16T14:14:37.236Z",
+        "firstMahaEndShiftDays": -0.9531771412037037
+      }
+    },
+    {
+      "id": "historical_1700/Raman",
+      "utc": "1700-03-14T15:10:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 269.0800504843129,
+      "swissMoonDeg": 269.075700967022,
+      "moonDeltaArcMinutes": 0.26097103745087225,
+      "appNakshatraIndex": 20,
+      "swissNakshatraIndex": 20,
+      "appNakshatra": "उत्तराषाढ़ा",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Sun",
+        "remainingYears": 4.913977282059207,
+        "upstreamFirstMahaEndUTC": "1705-02-11T10:12:25.220Z",
+        "swissFirstMahaEndUTC": "1705-02-12T03:21:51.098Z",
+        "firstMahaEndShiftDays": -0.7148828472222222
+      },
+      "yogini": {
+        "initialLord": "Sankata",
+        "remainingYears": 6.551969709412276,
+        "upstreamFirstMahaEndUTC": "1706-10-02T16:33:13.626Z",
+        "swissFirstMahaEndUTC": "1706-10-03T15:25:48.131Z",
+        "firstMahaEndShiftDays": -0.9531771412037037
+      }
+    },
+    {
+      "id": "historical_1700/KP_Old",
+      "utc": "1700-03-14T15:10:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 267.7306014843129,
+      "swissMoonDeg": 267.726251967022,
+      "moonDeltaArcMinutes": 0.26097103745087225,
+      "appNakshatraIndex": 20,
+      "swissNakshatraIndex": 20,
+      "appNakshatra": "उत्तराषाढ़ा",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Sun",
+        "remainingYears": 5.5212293320592,
+        "upstreamFirstMahaEndUTC": "1705-09-21T05:16:09.013Z",
+        "swissFirstMahaEndUTC": "1705-09-21T22:25:34.892Z",
+        "firstMahaEndShiftDays": -0.7148828587962963
+      },
+      "yogini": {
+        "initialLord": "Sankata",
+        "remainingYears": 7.361639109412266,
+        "upstreamFirstMahaEndUTC": "1707-07-25T09:58:12.018Z",
+        "swissFirstMahaEndUTC": "1707-07-26T08:50:46.523Z",
+        "firstMahaEndShiftDays": -0.9531771412037037
+      }
+    },
+    {
+      "id": "historical_1700/KP_New",
+      "utc": "1700-03-14T15:10:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 267.71046605899664,
+      "swissMoonDeg": 267.706116541706,
+      "moonDeltaArcMinutes": 0.2609710374372298,
+      "appNakshatraIndex": 20,
+      "swissNakshatraIndex": 20,
+      "appNakshatra": "उत्तराषाढ़ा",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Sun",
+        "remainingYears": 5.530290273451506,
+        "upstreamFirstMahaEndUTC": "1705-09-24T12:41:44.706Z",
+        "swissFirstMahaEndUTC": "1705-09-25T05:51:10.585Z",
+        "firstMahaEndShiftDays": -0.7148828587962963
+      },
+      "yogini": {
+        "initialLord": "Sankata",
+        "remainingYears": 7.373720364602008,
+        "upstreamFirstMahaEndUTC": "1707-07-29T19:52:19.608Z",
+        "swissFirstMahaEndUTC": "1707-07-30T18:44:54.113Z",
+        "firstMahaEndShiftDays": -0.9531771412037037
+      }
+    },
+    {
+      "id": "historical_1850/Lahiri",
+      "utc": "1850-01-15T03:45:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 291.2425991299744,
+      "swissMoonDeg": 291.241948743586,
+      "moonDeltaArcMinutes": 0.03902318329892296,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 1.5680506525191973,
+        "upstreamFirstMahaEndUTC": "1851-08-10T20:59:59.176Z",
+        "swissFirstMahaEndUTC": "1851-08-11T01:16:32.335Z",
+        "firstMahaEndShiftDays": -0.1781615625
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.15680506525191973,
+        "upstreamFirstMahaEndUTC": "1850-03-13T10:16:29.918Z",
+        "swissFirstMahaEndUTC": "1850-03-13T10:42:09.234Z",
+        "firstMahaEndShiftDays": -0.01781615740740741
+      }
+    },
+    {
+      "id": "historical_1850/Raman",
+      "utc": "1850-01-15T03:45:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 292.68890069821816,
+      "swissMoonDeg": 292.68825031183,
+      "moonDeltaArcMinutes": 0.03902318328528054,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 0.4833244763363709,
+        "upstreamFirstMahaEndUTC": "1850-07-10T16:29:07.301Z",
+        "swissFirstMahaEndUTC": "1850-07-10T20:45:40.460Z",
+        "firstMahaEndShiftDays": -0.1781615625
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.04833244763363709,
+        "upstreamFirstMahaEndUTC": "1850-02-01T19:25:24.731Z",
+        "swissFirstMahaEndUTC": "1850-02-01T19:51:04.046Z",
+        "firstMahaEndShiftDays": -0.017816145833333335
+      }
+    },
+    {
+      "id": "historical_1850/KP_Old",
+      "utc": "1850-01-15T03:45:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 291.3394516982181,
+      "swissMoonDeg": 291.33880131183,
+      "moonDeltaArcMinutes": 0.03902318328528054,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 1.4954112263364294,
+        "upstreamFirstMahaEndUTC": "1851-07-15T08:15:20.290Z",
+        "swissFirstMahaEndUTC": "1851-07-15T12:31:53.449Z",
+        "firstMahaEndShiftDays": -0.1781615625
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.14954112263364294,
+        "upstreamFirstMahaEndUTC": "1850-03-10T18:36:02.029Z",
+        "swissFirstMahaEndUTC": "1850-03-10T19:01:41.345Z",
+        "firstMahaEndShiftDays": -0.01781615740740741
+      }
+    },
+    {
+      "id": "historical_1850/KP_New",
+      "utc": "1850-01-15T03:45:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 291.3193192856035,
+      "swissMoonDeg": 291.318668899215,
+      "moonDeltaArcMinutes": 0.03902318331256538,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 1.510510535797387,
+        "upstreamFirstMahaEndUTC": "1851-07-20T20:36:48.474Z",
+        "swissFirstMahaEndUTC": "1851-07-21T00:53:21.633Z",
+        "firstMahaEndShiftDays": -0.1781615625
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.1510510535797387,
+        "upstreamFirstMahaEndUTC": "1850-03-11T07:50:10.848Z",
+        "swissFirstMahaEndUTC": "1850-03-11T08:15:50.164Z",
+        "firstMahaEndShiftDays": -0.01781615740740741
+      }
+    },
+    {
+      "id": "kolkata_1900/Lahiri",
+      "utc": "1900-01-01T00:38:50Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 250.33798797893053,
+      "swissMoonDeg": 250.337364183758,
+      "moonDeltaArcMinutes": 0.03742771034922043,
+      "appNakshatraIndex": 18,
+      "swissNakshatraIndex": 18,
+      "appNakshatra": "मूल",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 1.5725563110614829,
+        "upstreamFirstMahaEndUTC": "1901-07-29T09:23:34.026Z",
+        "swissFirstMahaEndUTC": "1901-07-29T12:15:48.690Z",
+        "firstMahaEndShiftDays": -0.11961416666666666
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 1.347905409481271,
+        "upstreamFirstMahaEndUTC": "1901-05-08T08:08:36.308Z",
+        "swissFirstMahaEndUTC": "1901-05-08T10:36:14.591Z",
+        "firstMahaEndShiftDays": -0.10252642361111111
+      }
+    },
+    {
+      "id": "kolkata_1900/Raman",
+      "utc": "1900-01-01T00:38:50Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 251.78428944573236,
+      "swissMoonDeg": 251.783665650559,
+      "moonDeltaArcMinutes": 0.037427710403790115,
+      "appNakshatraIndex": 18,
+      "swissNakshatraIndex": 18,
+      "appNakshatra": "मूल",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 0.8132480409905085,
+        "upstreamFirstMahaEndUTC": "1900-10-25T01:25:59.394Z",
+        "swissFirstMahaEndUTC": "1900-10-25T04:18:14.058Z",
+        "firstMahaEndShiftDays": -0.11961416666666666
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 0.6970697494204359,
+        "upstreamFirstMahaEndUTC": "1900-09-12T15:02:06.624Z",
+        "swissFirstMahaEndUTC": "1900-09-12T17:29:44.907Z",
+        "firstMahaEndShiftDays": -0.10252642361111111
+      }
+    },
+    {
+      "id": "kolkata_1900/KP_Old",
+      "utc": "1900-01-01T00:38:50Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 250.43484044573233,
+      "swissMoonDeg": 250.434216650559,
+      "moonDeltaArcMinutes": 0.037427710403790115,
+      "appNakshatraIndex": 18,
+      "swissNakshatraIndex": 18,
+      "appNakshatra": "मूल",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 1.5217087659905246,
+        "upstreamFirstMahaEndUTC": "1901-07-10T19:40:20.487Z",
+        "swissFirstMahaEndUTC": "1901-07-10T22:32:35.151Z",
+        "firstMahaEndShiftDays": -0.11961416666666666
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 1.3043217994204497,
+        "upstreamFirstMahaEndUTC": "1901-04-22T10:05:50.417Z",
+        "swissFirstMahaEndUTC": "1901-04-22T12:33:28.701Z",
+        "firstMahaEndShiftDays": -0.10252643518518519
+      }
+    },
+    {
+      "id": "kolkata_1900/KP_New",
+      "utc": "1900-01-01T00:38:50Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 250.41471002651375,
+      "swissMoonDeg": 250.414086231339,
+      "moonDeltaArcMinutes": 0.03742771048564464,
+      "appNakshatraIndex": 18,
+      "swissNakshatraIndex": 18,
+      "appNakshatra": "मूल",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 1.5322772360802936,
+        "upstreamFirstMahaEndUTC": "1901-07-14T16:18:49.190Z",
+        "swissFirstMahaEndUTC": "1901-07-14T19:11:03.854Z",
+        "firstMahaEndShiftDays": -0.11961416666666666
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 1.3133804880688231,
+        "upstreamFirstMahaEndUTC": "1901-04-25T17:30:15.020Z",
+        "swissFirstMahaEndUTC": "1901-04-25T19:57:53.304Z",
+        "firstMahaEndShiftDays": -0.10252643518518519
+      }
+    },
+    {
+      "id": "delhi_1947/Lahiri",
+      "utc": "1947-08-15T00:00:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 97.44407550338987,
+      "swissMoonDeg": 97.443903594705,
+      "moonDeltaArcMinutes": 0.010314521089185291,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.142192407669445,
+        "upstreamFirstMahaEndUTC": "1960-10-05T02:05:34.984Z",
+        "swissFirstMahaEndUTC": "1960-10-05T04:14:25.487Z",
+        "firstMahaEndShiftDays": -0.08947341435185185
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.0750830117372807,
+        "upstreamFirstMahaEndUTC": "1949-09-10T21:48:14.998Z",
+        "swissFirstMahaEndUTC": "1949-09-10T22:08:35.604Z",
+        "firstMahaEndShiftDays": -0.01412738425925926
+      }
+    },
+    {
+      "id": "delhi_1947/Raman",
+      "utc": "1947-08-15T00:00:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 98.89037688884565,
+      "swissMoonDeg": 98.890204980161,
+      "moonDeltaArcMinutes": 0.010314521082364081,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 11.081212933394951,
+        "upstreamFirstMahaEndUTC": "1958-09-13T07:55:04.641Z",
+        "swissFirstMahaEndUTC": "1958-09-13T10:03:55.144Z",
+        "firstMahaEndShiftDays": -0.08947341435185185
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 1.749665200009729,
+        "upstreamFirstMahaEndUTC": "1949-05-15T01:15:00.733Z",
+        "swissFirstMahaEndUTC": "1949-05-15T01:35:21.339Z",
+        "firstMahaEndShiftDays": -0.01412738425925926
+      }
+    },
+    {
+      "id": "delhi_1947/KP_Old",
+      "utc": "1947-08-15T00:00:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 97.54092788884564,
+      "swissMoonDeg": 97.540755980161,
+      "moonDeltaArcMinutes": 0.010314521082364081,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.00417775839496,
+        "upstreamFirstMahaEndUTC": "1960-08-15T16:16:53.322Z",
+        "swissFirstMahaEndUTC": "1960-08-15T18:25:43.824Z",
+        "firstMahaEndShiftDays": -0.08947340277777778
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.0532912250097306,
+        "upstreamFirstMahaEndUTC": "1949-09-02T22:46:52.630Z",
+        "swissFirstMahaEndUTC": "1949-09-02T23:07:13.236Z",
+        "firstMahaEndShiftDays": -0.01412738425925926
+      }
+    },
+    {
+      "id": "delhi_1947/KP_New",
+      "utc": "1947-08-15T00:00:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 97.52079982981073,
+      "swissMoonDeg": 97.520627921125,
+      "moonDeltaArcMinutes": 0.010314521143754973,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.032860242519714,
+        "upstreamFirstMahaEndUTC": "1960-08-26T03:42:25.096Z",
+        "swissFirstMahaEndUTC": "1960-08-26T05:51:15.599Z",
+        "firstMahaEndShiftDays": -0.08947341435185185
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.0578200382925864,
+        "upstreamFirstMahaEndUTC": "1949-09-04T14:28:48.174Z",
+        "swissFirstMahaEndUTC": "1949-09-04T14:49:08.779Z",
+        "firstMahaEndShiftDays": -0.014127372685185186
+      }
+    },
+    {
+      "id": "london_1965/Lahiri",
+      "utc": "1965-06-01T22:13:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 75.97283405208884,
+      "swissMoonDeg": 75.972724925441,
+      "moonDeltaArcMinutes": 0.0065475988731122925,
+      "appNakshatraIndex": 5,
+      "swissNakshatraIndex": 5,
+      "appNakshatra": "आर्द्रा",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Rahu",
+        "remainingYears": 5.436674029680063,
+        "upstreamFirstMahaEndUTC": "1970-11-08T15:07:21.394Z",
+        "swissFirstMahaEndUTC": "1970-11-08T16:24:50.395Z",
+        "firstMahaEndShiftDays": -0.05380788194444444
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.3020374460933368,
+        "upstreamFirstMahaEndUTC": "1965-09-20T05:49:21.189Z",
+        "swissFirstMahaEndUTC": "1965-09-20T05:53:39.467Z",
+        "firstMahaEndShiftDays": -0.0029893287037037037
+      }
+    },
+    {
+      "id": "london_1965/Raman",
+      "utc": "1965-06-01T22:13:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 77.41913541100324,
+      "swissMoonDeg": 77.419026284356,
+      "moonDeltaArcMinutes": 0.006547598832185031,
+      "appNakshatraIndex": 5,
+      "swissNakshatraIndex": 5,
+      "appNakshatra": "आर्द्रा",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Rahu",
+        "remainingYears": 3.484167195145627,
+        "upstreamFirstMahaEndUTC": "1968-11-25T11:47:56.938Z",
+        "swissFirstMahaEndUTC": "1968-11-25T13:05:25.939Z",
+        "firstMahaEndShiftDays": -0.05380788194444444
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.19356484417475706,
+        "upstreamFirstMahaEndUTC": "1965-08-11T14:58:16.497Z",
+        "swissFirstMahaEndUTC": "1965-08-11T15:02:34.775Z",
+        "firstMahaEndShiftDays": -0.0029893287037037037
+      }
+    },
+    {
+      "id": "london_1965/KP_Old",
+      "utc": "1965-06-01T22:13:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 76.06968641100323,
+      "swissMoonDeg": 76.069577284356,
+      "moonDeltaArcMinutes": 0.006547598832185031,
+      "appNakshatraIndex": 5,
+      "swissNakshatraIndex": 5,
+      "appNakshatra": "आर्द्रा",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Rahu",
+        "remainingYears": 5.3059233451456365,
+        "upstreamFirstMahaEndUTC": "1970-09-21T20:59:08.318Z",
+        "swissFirstMahaEndUTC": "1970-09-21T22:16:37.319Z",
+        "firstMahaEndShiftDays": -0.05380788194444444
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.2947735191747576,
+        "upstreamFirstMahaEndUTC": "1965-09-17T14:08:53.796Z",
+        "swissFirstMahaEndUTC": "1965-09-17T14:13:12.074Z",
+        "firstMahaEndShiftDays": -0.0029893287037037037
+      }
+    },
+    {
+      "id": "london_1965/KP_New",
+      "utc": "1965-06-01T22:13:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 76.0495593493909,
+      "swissMoonDeg": 76.049450222743,
+      "moonDeltaArcMinutes": 0.0065475988731122925,
+      "appNakshatraIndex": 5,
+      "swissNakshatraIndex": 5,
+      "appNakshatra": "आर्द्रा",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Rahu",
+        "remainingYears": 5.333094878322276,
+        "upstreamFirstMahaEndUTC": "1970-10-01T19:09:59.086Z",
+        "swissFirstMahaEndUTC": "1970-10-01T20:27:28.087Z",
+        "firstMahaEndShiftDays": -0.05380788194444444
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.296283048795682,
+        "upstreamFirstMahaEndUTC": "1965-09-18T03:22:49.950Z",
+        "swissFirstMahaEndUTC": "1965-09-18T03:27:08.228Z",
+        "firstMahaEndShiftDays": -0.0029893287037037037
+      }
+    },
+    {
+      "id": "mumbai_2004/Lahiri",
+      "utc": "2004-03-20T06:45:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 328.0400325984018,
+      "swissMoonDeg": 328.039815532837,
+      "moonDeltaArcMinutes": 0.013023933888689498,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 6.351960881917876,
+        "upstreamFirstMahaEndUTC": "2010-07-27T06:53:44.656Z",
+        "swissFirstMahaEndUTC": "2010-07-27T09:10:44.569Z",
+        "firstMahaEndShiftDays": -0.09513788194444445
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.587990220479469,
+        "upstreamFirstMahaEndUTC": "2005-10-21T06:47:11.164Z",
+        "swissFirstMahaEndUTC": "2005-10-21T07:21:26.142Z",
+        "firstMahaEndShiftDays": -0.023784467592592593
+      }
+    },
+    {
+      "id": "mumbai_2004/Raman",
+      "utc": "2004-03-20T06:45:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 329.4863339067802,
+      "swissMoonDeg": 329.486116841216,
+      "moonDeltaArcMinutes": 0.013023933847762237,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 4.616399311863802,
+        "upstreamFirstMahaEndUTC": "2008-10-31T09:16:31.497Z",
+        "swissFirstMahaEndUTC": "2008-10-31T11:33:31.410Z",
+        "firstMahaEndShiftDays": -0.09513788194444445
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.1540998279659505,
+        "upstreamFirstMahaEndUTC": "2005-05-15T19:22:52.874Z",
+        "swissFirstMahaEndUTC": "2005-05-15T19:57:07.852Z",
+        "firstMahaEndShiftDays": -0.023784467592592593
+      }
+    },
+    {
+      "id": "mumbai_2004/KP_Old",
+      "utc": "2004-03-20T06:45:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 328.1368849067802,
+      "swissMoonDeg": 328.136667841216,
+      "moonDeltaArcMinutes": 0.013023933847762237,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 6.235738111863782,
+        "upstreamFirstMahaEndUTC": "2010-06-14T20:06:28.280Z",
+        "swissFirstMahaEndUTC": "2010-06-14T22:23:28.193Z",
+        "firstMahaEndShiftDays": -0.09513788194444445
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.5589345279659454,
+        "upstreamFirstMahaEndUTC": "2005-10-10T16:05:22.070Z",
+        "swissFirstMahaEndUTC": "2005-10-10T16:39:37.048Z",
+        "firstMahaEndShiftDays": -0.023784467592592593
+      }
+    },
+    {
+      "id": "mumbai_2004/KP_New",
+      "utc": "2004-03-20T06:45:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 328.11676023639626,
+      "swissMoonDeg": 328.116543170833,
+      "moonDeltaArcMinutes": 0.013023933793192555,
+      "appNakshatraIndex": 24,
+      "swissNakshatraIndex": 24,
+      "appNakshatra": "पूर्वभाद्रपद",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Jupiter",
+        "remainingYears": 6.259887716324499,
+        "upstreamFirstMahaEndUTC": "2010-06-23T15:47:56.189Z",
+        "swissFirstMahaEndUTC": "2010-06-23T18:04:56.102Z",
+        "firstMahaEndShiftDays": -0.09513788194444445
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.5649719290811248,
+        "upstreamFirstMahaEndUTC": "2005-10-12T21:00:44.047Z",
+        "swissFirstMahaEndUTC": "2005-10-12T21:34:59.025Z",
+        "firstMahaEndShiftDays": -0.023784467592592593
+      }
+    },
+    {
+      "id": "nepal_1985/Lahiri",
+      "utc": "1985-01-01T06:30:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 9.28371956163281,
+      "swissMoonDeg": 9.283835675825,
+      "moonDeltaArcMinutes": 0.006966851533434237,
+      "appNakshatraIndex": 0,
+      "swissNakshatraIndex": 0,
+      "appNakshatra": "अश्विनी",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 2.1260472301427757,
+        "upstreamFirstMahaEndUTC": "1987-02-16T19:02:50.391Z",
+        "swissFirstMahaEndUTC": "1987-02-16T18:30:46.681Z",
+        "firstMahaEndShiftDays": 0.022265162037037038
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.2148841315101575,
+        "upstreamFirstMahaEndUTC": "1986-03-20T23:57:20.223Z",
+        "swissFirstMahaEndUTC": "1986-03-20T23:39:00.960Z",
+        "firstMahaEndShiftDays": 0.01272295138888889
+      }
+    },
+    {
+      "id": "nepal_1985/Raman",
+      "utc": "1985-01-01T06:30:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 10.730020893781413,
+      "swissMoonDeg": 10.730137007974,
+      "moonDeltaArcMinutes": 0.006966851553897868,
+      "appNakshatraIndex": 0,
+      "swissNakshatraIndex": 0,
+      "appNakshatra": "अश्विनी",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 1.3667390307647582,
+        "upstreamFirstMahaEndUTC": "1986-05-15T11:05:17.990Z",
+        "swissFirstMahaEndUTC": "1986-05-15T10:33:14.280Z",
+        "firstMahaEndShiftDays": 0.022265162037037038
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 0.7809937318655762,
+        "upstreamFirstMahaEndUTC": "1985-10-13T12:33:01.708Z",
+        "swissFirstMahaEndUTC": "1985-10-13T12:14:42.445Z",
+        "firstMahaEndShiftDays": 0.01272295138888889
+      }
+    },
+    {
+      "id": "nepal_1985/KP_Old",
+      "utc": "1985-01-01T06:30:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 9.380571893781406,
+      "swissMoonDeg": 9.380688007974,
+      "moonDeltaArcMinutes": 0.006966851553897868,
+      "appNakshatraIndex": 0,
+      "swissNakshatraIndex": 0,
+      "appNakshatra": "अश्विनी",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 2.075199755764762,
+        "upstreamFirstMahaEndUTC": "1987-01-29T05:19:39.083Z",
+        "swissFirstMahaEndUTC": "1987-01-29T04:47:35.372Z",
+        "firstMahaEndShiftDays": 0.022265173611111112
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.1858284318655783,
+        "upstreamFirstMahaEndUTC": "1986-03-10T09:15:30.904Z",
+        "swissFirstMahaEndUTC": "1986-03-10T08:57:11.641Z",
+        "firstMahaEndShiftDays": 0.01272295138888889
+      }
+    },
+    {
+      "id": "nepal_1985/KP_New",
+      "utc": "1985-01-01T06:30:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 9.360446002049455,
+      "swissMoonDeg": 9.360562116242,
+      "moonDeltaArcMinutes": 0.006966851553897868,
+      "appNakshatraIndex": 0,
+      "swissNakshatraIndex": 0,
+      "appNakshatra": "अश्विनी",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Ketu",
+        "remainingYears": 2.0857658489240363,
+        "upstreamFirstMahaEndUTC": "1987-02-02T01:56:52.777Z",
+        "swissFirstMahaEndUTC": "1987-02-02T01:24:49.067Z",
+        "firstMahaEndShiftDays": 0.022265162037037038
+      },
+      "yogini": {
+        "initialLord": "Bhramari",
+        "remainingYears": 1.1918661993851636,
+        "upstreamFirstMahaEndUTC": "1986-03-12T14:11:04.444Z",
+        "swissFirstMahaEndUTC": "1986-03-12T13:52:45.181Z",
+        "firstMahaEndShiftDays": 0.01272295138888889
+      }
+    },
+    {
+      "id": "new_york_dst_2026/Lahiri",
+      "utc": "2026-11-01T05:30:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 96.4686154466728,
+      "swissMoonDeg": 96.467576717561,
+      "moonDeltaArcMinutes": 0.062323746706169914,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 14.532222988491274,
+        "upstreamFirstMahaEndUTC": "2041-05-14T00:21:03.301Z",
+        "swissFirstMahaEndUTC": "2041-05-14T13:19:33.553Z",
+        "firstMahaEndShiftDays": -0.5406279166666667
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.294561524498622,
+        "upstreamFirstMahaEndUTC": "2029-02-16T07:12:47.889Z",
+        "swissFirstMahaEndUTC": "2029-02-16T09:15:43.192Z",
+        "firstMahaEndShiftDays": -0.08536230324074075
+      }
+    },
+    {
+      "id": "new_york_dst_2026/Raman",
+      "utc": "2026-11-01T05:30:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 97.91491673023725,
+      "swissMoonDeg": 97.913878001125,
+      "moonDeltaArcMinutes": 0.062323746733454755,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 12.471243659411925,
+        "upstreamFirstMahaEndUTC": "2039-04-22T06:10:37.540Z",
+        "swissFirstMahaEndUTC": "2039-04-22T19:09:07.793Z",
+        "firstMahaEndShiftDays": -0.5406279282407408
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 1.96914373569662,
+        "upstreamFirstMahaEndUTC": "2028-10-20T10:39:34.348Z",
+        "swissFirstMahaEndUTC": "2028-10-20T12:42:29.651Z",
+        "firstMahaEndShiftDays": -0.08536230324074075
+      }
+    },
+    {
+      "id": "new_york_dst_2026/KP_Old",
+      "utc": "2026-11-01T05:30:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 96.56546773023724,
+      "swissMoonDeg": 96.564429001125,
+      "moonDeltaArcMinutes": 0.062323746733454755,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 14.394208484411937,
+        "upstreamFirstMahaEndUTC": "2041-03-24T14:32:26.220Z",
+        "swissFirstMahaEndUTC": "2041-03-25T03:30:56.473Z",
+        "firstMahaEndShiftDays": -0.5406279282407408
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.2727697606966215,
+        "upstreamFirstMahaEndUTC": "2029-02-08T08:11:26.245Z",
+        "swissFirstMahaEndUTC": "2029-02-08T10:14:21.548Z",
+        "firstMahaEndShiftDays": -0.08536230324074075
+      }
+    },
+    {
+      "id": "new_york_dst_2026/KP_New",
+      "utc": "2026-11-01T05:30:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 96.54534459079457,
+      "swissMoonDeg": 96.544305861684,
+      "moonDeltaArcMinutes": 0.06232374663795781,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 1,
+      "swissPadaIndex": 1,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 14.422883958117737,
+        "upstreamFirstMahaEndUTC": "2041-04-04T01:54:16.767Z",
+        "swissFirstMahaEndUTC": "2041-04-04T14:52:47.020Z",
+        "firstMahaEndShiftDays": -0.5406279282407408
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.2772974670712216,
+        "upstreamFirstMahaEndUTC": "2029-02-09T23:52:46.858Z",
+        "swissFirstMahaEndUTC": "2029-02-10T01:55:42.161Z",
+        "firstMahaEndShiftDays": -0.08536230324074075
+      }
+    },
+    {
+      "id": "new_york_dst_2026_second/Lahiri",
+      "utc": "2026-11-01T06:30:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 97.05466548413527,
+      "swissMoonDeg": 97.053630309031,
+      "moonDeltaArcMinutes": 0.06211050625324788,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.697101685107242,
+        "upstreamFirstMahaEndUTC": "2040-07-13T00:49:40.416Z",
+        "swissFirstMahaEndUTC": "2040-07-13T13:45:30.849Z",
+        "firstMahaEndShiftDays": -0.5387781597222222
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.1627002660695647,
+        "upstreamFirstMahaEndUTC": "2028-12-30T04:20:28.486Z",
+        "swissFirstMahaEndUTC": "2028-12-30T06:22:58.555Z",
+        "firstMahaEndShiftDays": -0.08507024305555555
+      }
+    },
+    {
+      "id": "new_york_dst_2026_second/Raman",
+      "utc": "2026-11-01T06:30:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 98.50096676769962,
+      "swissMoonDeg": 98.499931592595,
+      "moonDeltaArcMinutes": 0.06211050627371151,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 11.636122356028046,
+        "upstreamFirstMahaEndUTC": "2038-06-21T06:39:14.655Z",
+        "swissFirstMahaEndUTC": "2038-06-21T19:35:05.089Z",
+        "firstMahaEndShiftDays": -0.5387781712962963
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 1.8372824772675864,
+        "upstreamFirstMahaEndUTC": "2028-09-02T07:47:14.945Z",
+        "swissFirstMahaEndUTC": "2028-09-02T09:49:45.014Z",
+        "firstMahaEndShiftDays": -0.08507024305555555
+      }
+    },
+    {
+      "id": "new_york_dst_2026_second/KP_Old",
+      "utc": "2026-11-01T06:30:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 97.15151776769962,
+      "swissMoonDeg": 97.150482592595,
+      "moonDeltaArcMinutes": 0.06211050627371151,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.559087181028058,
+        "upstreamFirstMahaEndUTC": "2040-05-23T15:01:03.335Z",
+        "swissFirstMahaEndUTC": "2040-05-24T03:56:53.769Z",
+        "firstMahaEndShiftDays": -0.5387781712962963
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.140908502267588,
+        "upstreamFirstMahaEndUTC": "2028-12-22T05:19:06.842Z",
+        "swissFirstMahaEndUTC": "2028-12-22T07:21:36.910Z",
+        "firstMahaEndShiftDays": -0.08507023148148148
+      }
+    },
+    {
+      "id": "new_york_dst_2026_second/KP_New",
+      "utc": "2026-11-01T06:30:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 97.13139462826491,
+      "swissMoonDeg": 97.130359453162,
+      "moonDeltaArcMinutes": 0.062110506178214564,
+      "appNakshatraIndex": 7,
+      "swissNakshatraIndex": 7,
+      "appNakshatra": "पुष्य",
+      "appPadaIndex": 2,
+      "swissPadaIndex": 2,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Saturn",
+        "remainingYears": 13.5877626547225,
+        "upstreamFirstMahaEndUTC": "2040-06-03T02:22:53.882Z",
+        "swissFirstMahaEndUTC": "2040-06-03T15:18:44.316Z",
+        "firstMahaEndShiftDays": -0.5387781712962963
+      },
+      "yogini": {
+        "initialLord": "Dhanya",
+        "remainingYears": 2.145436208640395,
+        "upstreamFirstMahaEndUTC": "2028-12-23T21:00:27.455Z",
+        "swissFirstMahaEndUTC": "2028-12-23T23:02:57.523Z",
+        "firstMahaEndShiftDays": -0.08507023148148148
+      }
+    },
+    {
+      "id": "today_2026/Lahiri",
+      "utc": "2026-11-16T12:00:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 288.9404225867629,
+      "swissMoonDeg": 288.9399378618,
+      "moonDeltaArcMinutes": 0.029083497774990974,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 3.2946830599278343,
+        "upstreamFirstMahaEndUTC": "2030-03-03T20:35:55.177Z",
+        "swissFirstMahaEndUTC": "2030-03-03T23:47:07.509Z",
+        "firstMahaEndShiftDays": -0.13278162037037036
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.32946830599278343,
+        "upstreamFirstMahaEndUTC": "2027-03-16T20:03:35.517Z",
+        "swissFirstMahaEndUTC": "2027-03-16T20:22:42.750Z",
+        "firstMahaEndShiftDays": -0.013278159722222222
+      }
+    },
+    {
+      "id": "today_2026/Raman",
+      "utc": "2026-11-16T12:00:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 290.3867238702847,
+      "swissMoonDeg": 290.386239145322,
+      "moonDeltaArcMinutes": 0.029083497761348553,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 4,
+      "swissPadaIndex": 4,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 2.209957097286477,
+        "upstreamFirstMahaEndUTC": "2029-01-31T16:05:10.041Z",
+        "swissFirstMahaEndUTC": "2029-01-31T19:16:22.372Z",
+        "firstMahaEndShiftDays": -0.1327816087962963
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.22099570972864768,
+        "upstreamFirstMahaEndUTC": "2027-02-05T05:12:31.004Z",
+        "swissFirstMahaEndUTC": "2027-02-05T05:31:38.237Z",
+        "firstMahaEndShiftDays": -0.013278159722222222
+      }
+    },
+    {
+      "id": "today_2026/KP_Old",
+      "utc": "2026-11-16T12:00:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 289.0372748702847,
+      "swissMoonDeg": 289.036790145322,
+      "moonDeltaArcMinutes": 0.029083497761348553,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 3.2220438472864643,
+        "upstreamFirstMahaEndUTC": "2030-02-05T07:51:23.030Z",
+        "swissFirstMahaEndUTC": "2030-02-05T11:02:35.362Z",
+        "firstMahaEndShiftDays": -0.13278162037037036
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.32220438472864643,
+        "upstreamFirstMahaEndUTC": "2027-03-14T04:23:08.303Z",
+        "swissFirstMahaEndUTC": "2027-03-14T04:42:15.536Z",
+        "firstMahaEndShiftDays": -0.013278159722222222
+      }
+    },
+    {
+      "id": "today_2026/KP_New",
+      "utc": "2026-11-16T12:00:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 289.01715173376533,
+      "swissMoonDeg": 289.016667008804,
+      "moonDeltaArcMinutes": 0.02908349767949403,
+      "appNakshatraIndex": 21,
+      "swissNakshatraIndex": 21,
+      "appNakshatra": "श्रवण",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Moon",
+        "remainingYears": 3.237136199676023,
+        "upstreamFirstMahaEndUTC": "2030-02-10T20:09:11.670Z",
+        "swissFirstMahaEndUTC": "2030-02-10T23:20:24.002Z",
+        "firstMahaEndShiftDays": -0.13278162037037036
+      },
+      "yogini": {
+        "initialLord": "Mangala",
+        "remainingYears": 0.3237136199676023,
+        "upstreamFirstMahaEndUTC": "2027-03-14T17:36:55.167Z",
+        "swissFirstMahaEndUTC": "2027-03-14T17:56:02.400Z",
+        "firstMahaEndShiftDays": -0.013278159722222222
+      }
+    },
+    {
+      "id": "future_2100/Lahiri",
+      "utc": "2100-06-30T11:21:00Z",
+      "mode": "Lahiri",
+      "upstreamMoonDeg": 354.24288481650217,
+      "swissMoonDeg": 354.227763287758,
+      "moonDeltaArcMinutes": 0.9072917246521683,
+      "appNakshatraIndex": 26,
+      "swissNakshatraIndex": 26,
+      "appNakshatra": "रेवती",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Mercury",
+        "remainingYears": 7.340321858959783,
+        "upstreamFirstMahaEndUTC": "2107-11-02T11:17:24.567Z",
+        "swissFirstMahaEndUTC": "2107-11-09T12:17:40.997Z",
+        "firstMahaEndShiftDays": -7.041856828703704
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 2.590701832574041,
+        "upstreamFirstMahaEndUTC": "2103-02-01T16:58:33.376Z",
+        "swissFirstMahaEndUTC": "2103-02-04T04:37:28.587Z",
+        "firstMahaEndShiftDays": -2.485361238425926
+      }
+    },
+    {
+      "id": "future_2100/Raman",
+      "utc": "2100-06-30T11:21:00Z",
+      "mode": "Raman",
+      "upstreamMoonDeg": 355.6891860430702,
+      "swissMoonDeg": 355.674064514326,
+      "moonDeltaArcMinutes": 0.9072917246521683,
+      "appNakshatraIndex": 26,
+      "swissNakshatraIndex": 26,
+      "appNakshatra": "रेवती",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Mercury",
+        "remainingYears": 5.496287795085497,
+        "upstreamFirstMahaEndUTC": "2105-12-28T22:49:10.127Z",
+        "swissFirstMahaEndUTC": "2106-01-04T23:49:26.557Z",
+        "firstMahaEndShiftDays": -7.041856828703704
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 1.9398662806184106,
+        "upstreamFirstMahaEndUTC": "2102-06-08T23:52:07.103Z",
+        "swissFirstMahaEndUTC": "2102-06-11T11:31:02.314Z",
+        "firstMahaEndShiftDays": -2.485361238425926
+      }
+    },
+    {
+      "id": "future_2100/KP_Old",
+      "utc": "2100-06-30T11:21:00Z",
+      "mode": "KP_Old",
+      "upstreamMoonDeg": 354.3397370430702,
+      "swissMoonDeg": 354.324615514326,
+      "moonDeltaArcMinutes": 0.9072917246521683,
+      "appNakshatraIndex": 26,
+      "swissNakshatraIndex": 26,
+      "appNakshatra": "रेवती",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Mercury",
+        "remainingYears": 7.216835270085475,
+        "upstreamFirstMahaEndUTC": "2107-09-18T08:49:44.209Z",
+        "swissFirstMahaEndUTC": "2107-09-25T09:50:00.639Z",
+        "firstMahaEndShiftDays": -7.041856828703704
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 2.547118330618403,
+        "upstreamFirstMahaEndUTC": "2103-01-16T18:55:50.897Z",
+        "swissFirstMahaEndUTC": "2103-01-19T06:34:46.108Z",
+        "firstMahaEndShiftDays": -2.485361238425926
+      }
+    },
+    {
+      "id": "future_2100/KP_New",
+      "utc": "2100-06-30T11:21:00Z",
+      "mode": "KP_New",
+      "upstreamMoonDeg": 354.3196195866877,
+      "swissMoonDeg": 354.304498057941,
+      "moonDeltaArcMinutes": 0.907291724802235,
+      "appNakshatraIndex": 26,
+      "swissNakshatraIndex": 26,
+      "appNakshatra": "रेवती",
+      "appPadaIndex": 3,
+      "swissPadaIndex": 3,
+      "manualNakshatraReview": false,
+      "manualPadaReview": false,
+      "vimshottari": {
+        "initialLord": "Mercury",
+        "remainingYears": 7.242485026973245,
+        "upstreamFirstMahaEndUTC": "2107-09-27T17:40:12.356Z",
+        "swissFirstMahaEndUTC": "2107-10-04T18:40:28.786Z",
+        "firstMahaEndShiftDays": -7.041856828703704
+      },
+      "yogini": {
+        "initialLord": "Ulka",
+        "remainingYears": 2.556171185990557,
+        "upstreamFirstMahaEndUTC": "2103-01-20T02:17:11.420Z",
+        "swissFirstMahaEndUTC": "2103-01-22T13:56:06.630Z",
+        "firstMahaEndShiftDays": -2.4853612268518517
+      }
+    }
+  ]
+}

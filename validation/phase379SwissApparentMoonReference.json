@@ -1,0 +1,476 @@
+{
+  "source": "PySwissEph 2.10.03 Moshier and Python 3 zoneinfo independent of application",
+  "scope": "12x4 frame arithmetic, 8 resolved birth moments, not Astronomy Engine runtime lunar parity",
+  "cases": [
+    {
+      "id": "historical_1600",
+      "utc": "1600-07-01T12:00:00Z",
+      "jdUT": 2305630.0,
+      "apparentTropicalMoonDeg": 340.455504223206,
+      "nutationInLongitudeDeg": 0.004515119987,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 18.281515239239,
+          "swissSiderealMoonDeg": 322.16947386398,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 16.83521292289,
+          "swissSiderealMoonDeg": 323.615776180329,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 18.18466192289,
+          "swissSiderealMoonDeg": 322.266327180329,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 18.204796897502,
+          "swissSiderealMoonDeg": 322.246192205717,
+          "nakshatraIndex": 24
+        }
+      ]
+    },
+    {
+      "id": "historical_1700",
+      "utc": "1700-03-14T15:10:00Z",
+      "jdUT": 2342045.1319444445,
+      "apparentTropicalMoonDeg": 287.300227565104,
+      "nutationInLongitudeDeg": -0.001232869783,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 19.672061437752,
+          "swissSiderealMoonDeg": 267.629398997135,
+          "nakshatraIndex": 20
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 18.225759467865,
+          "swissSiderealMoonDeg": 269.075700967022,
+          "nakshatraIndex": 20
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 19.575208467865,
+          "swissSiderealMoonDeg": 267.726251967022,
+          "nakshatraIndex": 20
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 19.595343893181,
+          "swissSiderealMoonDeg": 267.706116541706,
+          "nakshatraIndex": 20
+        }
+      ]
+    },
+    {
+      "id": "historical_1850",
+      "utc": "1850-01-15T03:45:00Z",
+      "jdUT": 2396772.65625,
+      "apparentTropicalMoonDeg": 313.002559572498,
+      "nutationInLongitudeDeg": -0.002419792635,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 21.763030621547,
+          "swissSiderealMoonDeg": 291.241948743586,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 20.316729053303,
+          "swissSiderealMoonDeg": 292.68825031183,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 21.666178053303,
+          "swissSiderealMoonDeg": 291.33880131183,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 21.686310465918,
+          "swissSiderealMoonDeg": 291.318668899215,
+          "nakshatraIndex": 21
+        }
+      ]
+    },
+    {
+      "id": "kolkata_1900",
+      "utc": "1900-01-01T00:38:50Z",
+      "jdUT": 2415020.5269675925,
+      "apparentTropicalMoonDeg": 272.802739738598,
+      "nutationInLongitudeDeg": 0.004843931565,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 22.460531623276,
+          "swissSiderealMoonDeg": 250.337364183758,
+          "nakshatraIndex": 18
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.014230156474,
+          "swissSiderealMoonDeg": 251.783665650559,
+          "nakshatraIndex": 18
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 22.363679156474,
+          "swissSiderealMoonDeg": 250.434216650559,
+          "nakshatraIndex": 18
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 22.383809575694,
+          "swissSiderealMoonDeg": 250.414086231339,
+          "nakshatraIndex": 18
+        }
+      ]
+    },
+    {
+      "id": "delhi_1947",
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "apparentTropicalMoonDeg": 120.565740804517,
+      "nutationInLongitudeDeg": -0.003622527294,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.125459737106,
+          "swissSiderealMoonDeg": 97.443903594705,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.679158351651,
+          "swissSiderealMoonDeg": 98.890204980161,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.028607351651,
+          "swissSiderealMoonDeg": 97.540755980161,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.048735410687,
+          "swissSiderealMoonDeg": 97.520627921125,
+          "nakshatraIndex": 7
+        }
+      ]
+    },
+    {
+      "id": "london_1965",
+      "utc": "1965-06-01T22:13:00Z",
+      "jdUT": 2438913.425694444,
+      "apparentTropicalMoonDeg": 99.342018025701,
+      "nutationInLongitudeDeg": -0.004745107196,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.374038207455,
+          "swissSiderealMoonDeg": 75.972724925441,
+          "nakshatraIndex": 5
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.927736848541,
+          "swissSiderealMoonDeg": 77.419026284356,
+          "nakshatraIndex": 5
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.277185848541,
+          "swissSiderealMoonDeg": 76.069577284356,
+          "nakshatraIndex": 5
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.297312910154,
+          "swissSiderealMoonDeg": 76.049450222743,
+          "nakshatraIndex": 5
+        }
+      ]
+    },
+    {
+      "id": "mumbai_2004",
+      "utc": "2004-03-20T06:45:00Z",
+      "jdUT": 2453084.78125,
+      "apparentTropicalMoonDeg": 351.952650937844,
+      "nutationInLongitudeDeg": -0.003145978196,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.915981383203,
+          "swissSiderealMoonDeg": 328.039815532837,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.469680074824,
+          "swissSiderealMoonDeg": 329.486116841216,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.819129074824,
+          "swissSiderealMoonDeg": 328.136667841216,
+          "nakshatraIndex": 24
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.839253745207,
+          "swissSiderealMoonDeg": 328.116543170833,
+          "nakshatraIndex": 24
+        }
+      ]
+    },
+    {
+      "id": "nepal_1985",
+      "utc": "1985-01-01T06:30:00Z",
+      "jdUT": 2446066.7708333335,
+      "apparentTropicalMoonDeg": 32.927628694179,
+      "nutationInLongitudeDeg": -0.003792968047,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.647585986401,
+          "swissSiderealMoonDeg": 9.283835675825,
+          "nakshatraIndex": 0
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.201284654252,
+          "swissSiderealMoonDeg": 10.730137007974,
+          "nakshatraIndex": 0
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.550733654252,
+          "swissSiderealMoonDeg": 9.380688007974,
+          "nakshatraIndex": 0
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.570859545984,
+          "swissSiderealMoonDeg": 9.360562116242,
+          "nakshatraIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026",
+      "utc": "2026-11-01T05:30:00Z",
+      "jdUT": 2461345.7291666665,
+      "apparentTropicalMoonDeg": 120.701818237495,
+      "nutationInLongitudeDeg": 0.002301033155,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.23194048678,
+          "swissSiderealMoonDeg": 96.467576717561,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.785639203215,
+          "swissSiderealMoonDeg": 97.913878001125,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135088203215,
+          "swissSiderealMoonDeg": 96.564429001125,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155211342657,
+          "swissSiderealMoonDeg": 96.544305861684,
+          "nakshatraIndex": 7
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026_second",
+      "utc": "2026-11-01T06:30:00Z",
+      "jdUT": 2461345.7708333335,
+      "apparentTropicalMoonDeg": 121.287874250064,
+      "nutationInLongitudeDeg": 0.002301860536,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.231942080497,
+          "swissSiderealMoonDeg": 97.053630309031,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.785640796933,
+          "swissSiderealMoonDeg": 98.499931592595,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135089796933,
+          "swissSiderealMoonDeg": 97.150482592595,
+          "nakshatraIndex": 7
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155212936366,
+          "swissSiderealMoonDeg": 97.130359453162,
+          "nakshatraIndex": 7
+        }
+      ]
+    },
+    {
+      "id": "today_2026",
+      "utc": "2026-11-16T12:00:00Z",
+      "jdUT": 2461361.0,
+      "apparentTropicalMoonDeg": 313.174801901672,
+      "nutationInLongitudeDeg": 0.002339455581,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.23252458429,
+          "swissSiderealMoonDeg": 288.9399378618,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.786223300768,
+          "swissSiderealMoonDeg": 290.386239145322,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135672300768,
+          "swissSiderealMoonDeg": 289.036790145322,
+          "nakshatraIndex": 21
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155795437286,
+          "swissSiderealMoonDeg": 289.016667008804,
+          "nakshatraIndex": 21
+        }
+      ]
+    },
+    {
+      "id": "future_2100",
+      "utc": "2100-06-30T11:21:00Z",
+      "jdUT": 2488249.972916667,
+      "apparentTropicalMoonDeg": 19.490505335243,
+      "nutationInLongitudeDeg": 0.001568598468,
+      "sidereal": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 25.261173449017,
+          "swissSiderealMoonDeg": 354.227763287758,
+          "nakshatraIndex": 26
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 23.81487222245,
+          "swissSiderealMoonDeg": 355.674064514326,
+          "nakshatraIndex": 26
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 25.16432122245,
+          "swissSiderealMoonDeg": 354.324615514326,
+          "nakshatraIndex": 26
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 25.184438678834,
+          "swissSiderealMoonDeg": 354.304498057941,
+          "nakshatraIndex": 26
+        }
+      ]
+    }
+  ],
+  "birthMoments": [
+    {
+      "id": "kolkata_lmt_1900",
+      "local": "1900-01-01T06:00:00",
+      "timezoneId": "Asia/Kolkata",
+      "fold": 0,
+      "expectedUtc": "1900-01-01T00:38:50.000Z",
+      "swissLahiriMoonDeg": 250.337364183758,
+      "nakshatraIndex": 18
+    },
+    {
+      "id": "india_2026",
+      "local": "2026-11-17T12:34:56",
+      "timezoneId": "Asia/Kolkata",
+      "fold": 0,
+      "expectedUtc": "2026-11-17T07:04:56.000Z",
+      "swissLahiriMoonDeg": 298.517560804229,
+      "nakshatraIndex": 22
+    },
+    {
+      "id": "nepal_2026",
+      "local": "2026-11-17T08:05:23",
+      "timezoneId": "Asia/Kathmandu",
+      "fold": 0,
+      "expectedUtc": "2026-11-17T02:20:23.000Z",
+      "swissLahiriMoonDeg": 296.124417575556,
+      "nakshatraIndex": 22
+    },
+    {
+      "id": "london_summer",
+      "local": "2026-06-23T23:30:00",
+      "timezoneId": "Europe/London",
+      "fold": 0,
+      "expectedUtc": "2026-06-23T22:30:00.000Z",
+      "swissLahiriMoonDeg": 181.590364721607,
+      "nakshatraIndex": 13
+    },
+    {
+      "id": "sydney_summer",
+      "local": "2026-11-17T00:40:00",
+      "timezoneId": "Australia/Sydney",
+      "fold": 0,
+      "expectedUtc": "2026-11-16T13:40:00.000Z",
+      "swissLahiriMoonDeg": 289.771400616747,
+      "nakshatraIndex": 21
+    },
+    {
+      "id": "chatham",
+      "local": "2026-04-15T09:40:00",
+      "timezoneId": "Pacific/Chatham",
+      "fold": 0,
+      "expectedUtc": "2026-04-14T20:55:00.000Z",
+      "swissLahiriMoonDeg": 325.856307279614,
+      "nakshatraIndex": 24
+    },
+    {
+      "id": "new_york_fold_earlier",
+      "local": "2026-11-01T01:30:00",
+      "timezoneId": "America/New_York",
+      "fold": 0,
+      "expectedUtc": "2026-11-01T05:30:00.000Z",
+      "swissLahiriMoonDeg": 96.467576717561,
+      "nakshatraIndex": 7
+    },
+    {
+      "id": "new_york_fold_later",
+      "local": "2026-11-01T01:30:00",
+      "timezoneId": "America/New_York",
+      "fold": 1,
+      "expectedUtc": "2026-11-01T06:30:00.000Z",
+      "swissLahiriMoonDeg": 97.053630309031,
+      "nakshatraIndex": 7
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "implementation": "Independent Swiss Ephemeris Moshier, Lahiri sidereal + topocentric solar centre sunrise",
+  "location": "New Delhi, India 28.6139N 77.2090E Asia/Kolkata",
+  "published_source": "https://www.drikpanchang.com/sankranti/sankranti.html?year=2026",
+  "ingress": [
+    {
+      "target_sidereal_degrees": 270,
+      "published": "2026-01-14 15:13",
+      "independent": "2026-01-14 15:07",
+      "abs_difference_minutes": 5.67,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 300,
+      "published": "2026-02-13 04:14",
+      "independent": "2026-02-13 04:08",
+      "abs_difference_minutes": 5.02,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 330,
+      "published": "2026-03-15 01:08",
+      "independent": "2026-03-15 01:03",
+      "abs_difference_minutes": 4.93,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 0,
+      "published": "2026-04-14 09:38",
+      "independent": "2026-04-14 09:32",
+      "abs_difference_minutes": 5.34,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 30,
+      "published": "2026-05-15 06:28",
+      "independent": "2026-05-15 06:22",
+      "abs_difference_minutes": 5.97,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 60,
+      "published": "2026-06-15 12:59",
+      "independent": "2026-06-15 12:53",
+      "abs_difference_minutes": 5.99,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 90,
+      "published": "2026-07-16 23:45",
+      "independent": "2026-07-16 23:39",
+      "abs_difference_minutes": 5.62,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 120,
+      "published": "2026-08-17 08:04",
+      "independent": "2026-08-17 07:58",
+      "abs_difference_minutes": 5.24,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 150,
+      "published": "2026-09-17 07:58",
+      "independent": "2026-09-17 07:52",
+      "abs_difference_minutes": 5.04,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 180,
+      "published": "2026-10-17 19:57",
+      "independent": "2026-10-17 19:51",
+      "abs_difference_minutes": 5.3,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 210,
+      "published": "2026-11-16 19:48",
+      "independent": "2026-11-16 19:43",
+      "abs_difference_minutes": 4.78,
+      "date_matches": true,
+      "within_20_min": true
+    },
+    {
+      "target_sidereal_degrees": 240,
+      "published": "2026-12-16 10:29",
+      "independent": "2026-12-16 10:25",
+      "abs_difference_minutes": 3.96,
+      "date_matches": true,
+      "within_20_min": true
+    }
+  ],
+  "tithi_transitions": [
+    {
+      "kind": "2026-01-06 Krishna Chaturthi",
+      "published": "2026-01-07 06:52",
+      "independent": "2026-01-07 06:53",
+      "abs_difference_minutes": 1.09,
+      "within_20_min": true
+    },
+    {
+      "kind": "2026-03-19 Amavasya ends",
+      "published": "2026-03-19 06:52",
+      "independent": "2026-03-19 06:53",
+      "abs_difference_minutes": 1.49,
+      "within_20_min": true
+    },
+    {
+      "kind": "2026-03-19 Pratipada ends",
+      "published": "2026-03-20 04:52",
+      "independent": "2026-03-20 04:52",
+      "abs_difference_minutes": 0.82,
+      "within_20_min": true
+    }
+  ],
+  "edge_sunrise_tithis": {
+    "2026-01-06": {
+      "tithi_index": 18,
+      "sunrise": "07:16"
+    },
+    "2026-01-07": {
+      "tithi_index": 20,
+      "sunrise": "07:16"
+    },
+    "2026-01-09": {
+      "tithi_index": 22,
+      "sunrise": "07:16"
+    },
+    "2026-01-10": {
+      "tithi_index": 22,
+      "sunrise": "07:16"
+    },
+    "2026-03-18": {
+      "tithi_index": 29,
+      "sunrise": "06:28"
+    },
+    "2026-03-19": {
+      "tithi_index": 30,
+      "sunrise": "06:27"
+    },
+    "2026-03-20": {
+      "tithi_index": 2,
+      "sunrise": "06:26"
+    },
+    "2026-11-09": {
+      "tithi_index": 30,
+      "sunrise": "06:40"
+    },
+    "2026-11-10": {
+      "tithi_index": 1,
+      "sunrise": "06:40"
+    },
+    "2026-11-11": {
+      "tithi_index": 2,
+      "sunrise": "06:41"
+    }
+  },
+  "edge_checks": {
+    "kshaya_jan06": true,
+    "vriddhi_jan09_jan10": true,
+    "chaitradi_not_sunrise_pratipada": true,
+    "gujarati_kartikadi_sunrise_pratipada": true
+  },
+  "dst": {
+    "spring_transition_hours": 23.0,
+    "autumn_transition_hours": 25.0
+  },
+  "pass": true,
+  "limitations": [
+    "Runs independent Swiss model, NOT original JS astronomy engine.",
+    "20-minute benchmark tolerance accommodates differing lunar/solar models; not minute-exact agreement.",
+    "Festival observance and all four regional solar traditions require city-specific independent calendar verification.",
+    "Android APK, Airplane Mode, hardware Back are not assessed by this script."
+  ]
+}

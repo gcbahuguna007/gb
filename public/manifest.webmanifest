@@ -1,0 +1,41 @@
+{
+  "id": "/",
+  "name": "ज्योतिषाचार्य गणेश बहुगुणा — संपूर्ण ऑफ़लाइन वैदिक ज्योतिष प्रणाली",
+  "short_name": "वैदिक ज्योतिष",
+  "description": "100% ऑफ़लाइन वैदिक कुंडली, पंचांग, मिलान, मुहूर्त, केपी, जैमिनी, नाड़ी एवं PDF मुद्रण प्रणाली",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6FBF9",
+  "theme_color": "#0F766E",
+  "categories": ["lifestyle", "education", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/official_logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/official_logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/official_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/official_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

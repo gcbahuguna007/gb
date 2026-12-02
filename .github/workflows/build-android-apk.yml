@@ -1,0 +1,38 @@
+name: Build Android APK
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+      - run: npm ci
+      - run: npm run prepare:fonts
+      - run: npm run build
+      - run: npm run android:sync
+      - run: npm run test:release-artifacts
+      - run: bash ./gradlew :app:assembleDebug --no-daemon
+        working-directory: android
+      - name: Verify installable package and web bundle
+        run: |
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify "$apk"
+          unzip -p "$apk" assets/public/index.html > "$RUNNER_TEMP/app-index.html"
+          test -s "$RUNNER_TEMP/app-index.html"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JGB-Android-debug-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

@@ -1,0 +1,413 @@
+{
+  "format": "JGB_OWNER332_PDF_EVIDENCE_V1",
+  "resultType": "GrahaPeedaResult",
+  "sourceTotals": {
+    "APA": 3503,
+    "KP": 83
+  },
+  "matchingAPA": 27,
+  "matchingKP": 0,
+  "chartStatus": "READY",
+  "planets": [
+    {
+      "id": "sun",
+      "name": "सूर्य",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "ketu",
+        "rahu",
+        "saturn"
+      ],
+      "sameRuleTwo": true
+    },
+    {
+      "id": "moon",
+      "name": "चंद्र",
+      "status": "AFFLICTED",
+      "rules": 3,
+      "afflictingPlanets": [
+        "mars",
+        "sun"
+      ],
+      "sameRuleTwo": false
+    },
+    {
+      "id": "mars",
+      "name": "मंगल",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "ketu",
+        "rahu"
+      ],
+      "sameRuleTwo": false
+    },
+    {
+      "id": "mercury",
+      "name": "बुध",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "ketu",
+        "mars",
+        "rahu",
+        "saturn"
+      ],
+      "sameRuleTwo": true
+    },
+    {
+      "id": "jupiter",
+      "name": "गुरु",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "ketu",
+        "mars"
+      ],
+      "sameRuleTwo": true
+    },
+    {
+      "id": "venus",
+      "name": "शुक्र",
+      "status": "AFFLICTED",
+      "rules": 3,
+      "afflictingPlanets": [
+        "mars",
+        "sun"
+      ],
+      "sameRuleTwo": false
+    },
+    {
+      "id": "saturn",
+      "name": "शनि",
+      "status": "NOT_AFFLICTED",
+      "rules": 1,
+      "afflictingPlanets": [
+        "sun"
+      ],
+      "sameRuleTwo": false
+    },
+    {
+      "id": "rahu",
+      "name": "राहु",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "mars",
+        "saturn",
+        "sun"
+      ],
+      "sameRuleTwo": true
+    },
+    {
+      "id": "ketu",
+      "name": "केतु",
+      "status": "AFFLICTED",
+      "rules": 2,
+      "afflictingPlanets": [
+        "mars",
+        "rahu",
+        "saturn"
+      ],
+      "sameRuleTwo": true
+    }
+  ],
+  "sourceRows": [
+    {
+      "id": "apa-p028-n00882-c003",
+      "page": 28,
+      "sha": "f504b24a70edca724b4fd4c8c17525a56826d4144ad9808324674ab8d9fef4cd",
+      "scope": "NATAL_PLANET",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "moon",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p101-n02432-c003",
+      "page": 101,
+      "sha": "4549e4e2b15c28d505615c81e27cc184c81782e12c4e4880faf828b3bc3d6778",
+      "scope": "NATAL_PLANET_DASHA_CONTEXT",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "saturn",
+          "status": "NOT_AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p102-n02450-c001",
+      "page": 102,
+      "sha": "3fafa8334a7b1c7a522a2aeac84b1ba979afe9e73b44316b010d4269887fa0c0",
+      "scope": "DYNAMIC_DASHA_LORDS",
+      "status": "DASHA_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p102-n02452-c003",
+      "page": 102,
+      "sha": "531cd6833f08d6fa7c138434ff786937ae2b036f9e88c79b6e8f6daf53782dd4",
+      "scope": "DYNAMIC_DASHA_LORDS",
+      "status": "DASHA_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p102-n02456-c001",
+      "page": 102,
+      "sha": "17828b9dcd22b1d5d0fdfa089b5e4d197ef5dbbc554088d75ec1875f955c5264",
+      "scope": "PERSON_NOT_GRAHA",
+      "status": "PERSON_NOT_GRAHA",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p124-n03188-c001",
+      "page": 124,
+      "sha": "cfe5835c5a8885ecb01c72d3bea2f0040740936beb29c311f69652bfe38024e4",
+      "scope": "NATAL_PLANET_ADDITIONAL_PREMISE",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "venus",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p125-n03220-c001",
+      "page": 125,
+      "sha": "006ca583eac109515e5fc8e12b4e35c213e0b3743619974d74d1f6c29fa342d6",
+      "scope": "NATAL_PLANET_OTHER_CHART_CONTEXT",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "jupiter",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p125-n03222-c001",
+      "page": 125,
+      "sha": "a30a17bce4b9633d5c56ea302cb57c0b58b065cd6dd6d769e17eca35f5c596c4",
+      "scope": "NATAL_PLANET_OTHER_CHART_CONTEXT",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "venus",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p125-n03224-c001",
+      "page": 125,
+      "sha": "f8a38905f4e5f8b0d0470ce3c37a50bb95f98a636568ddf96785723db7632118",
+      "scope": "TWO_NATAL_PLANETS_OTHER_CHART_CONTEXT",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "venus",
+          "status": "AFFLICTED"
+        },
+        {
+          "id": "jupiter",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p137-n03568-c003",
+      "page": 137,
+      "sha": "daab1b10703420ac6c23750fd4f2bf5028fddf58d4ea0ca70c21349e3ccf4006",
+      "scope": "NATAL_PLANET_ADDITIONAL_PREMISE",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "sun",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p153-n04090-c004",
+      "page": 153,
+      "sha": "102fdaf80549be8b74b3a15e48e50b5cfcf64159a99707f332168949d6cdd7af",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p153-n04094-c004",
+      "page": 153,
+      "sha": "b535c29d6c6a2dcfee13a6cbfa3f9f75449f9dce53aee05a8033d935868380c5",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p153-n04098-c004",
+      "page": 153,
+      "sha": "c5315780e51ff8e511a05205159af02cc87a0a827613860b2e717c15914b8390",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p153-n04102-c004",
+      "page": 153,
+      "sha": "4a8e8733a193b663dbd083f89af3bcea9b3af55385c4d089c440d16b35f53f0c",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p153-n04106-c004",
+      "page": 153,
+      "sha": "fe4fbb9f70dae210e9c80276d13868ee9e65e274b36a430088638b77f6669f9d",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p154-n04115-c004",
+      "page": 154,
+      "sha": "ea41f6163fb2ed93378a086b7d89382bbd1a159f3f1bd22d40635421a795796e",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p154-n04119-c005",
+      "page": 154,
+      "sha": "70a23d2d0add3eda63f172ecb6bf5be644e2ef18094a339dc19b7ce710ff2173",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p154-n04125-c004",
+      "page": 154,
+      "sha": "e0ca337c0db4509e4a1ee33fd61bc977689707bc595f81ede2946ef4c626db3d",
+      "scope": "TRANSIT_FIFTH_LORD",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p155-n04150-c001",
+      "page": 155,
+      "sha": "abdcf3c9eb1b89b4a855e264dc60bc959d25be0c33854696f4b9a53da74b39c3",
+      "scope": "NATAL_PLANET",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "jupiter",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p155-n04161-c001",
+      "page": 155,
+      "sha": "ef195a57ee91ffbe455a761e3b9ffe6ebdf683c6bb36648f2d4945a4d2914418",
+      "scope": "NATAL_PLANET_NEGATED",
+      "status": "NATAL_OPERANDS_READY",
+      "operands": [
+        {
+          "id": "jupiter",
+          "status": "AFFLICTED"
+        }
+      ],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p156-n04181-c002",
+      "page": 156,
+      "sha": "9f3fcf63db467f2efe070818b2e3d4012d48f16c37608bfcbb4b9877fd3aaa4b",
+      "scope": "TRANSIT_PLANET",
+      "status": "TRANSIT_REQUIRED",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p167-n04518-c011",
+      "page": 167,
+      "sha": "116a399340a4c8292ec8e5accc66d9d090e9dd0f28b1750b016cff51bc057a18",
+      "scope": "UNSPECIFIED_PLANET",
+      "status": "UNSPECIFIED_TARGET",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p174-n04747-c001",
+      "page": 174,
+      "sha": "38af8fd07500b18ef6ea6682f152ce668a06772b06c55be57a5cbe7df91471aa",
+      "scope": "UNSPECIFIED_HOUSE_OR_SIGN",
+      "status": "UNSPECIFIED_TARGET",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p195-n05400-c002",
+      "page": 195,
+      "sha": "8a51e91f6854c7b31a08244a68b1c05a3ae7e4f03237eddfd1b1f0fda7a898bf",
+      "scope": "PERSON_NOT_GRAHA",
+      "status": "PERSON_NOT_GRAHA",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p195-n05400-c007",
+      "page": 195,
+      "sha": "92e2df923fcf323050325f5d489e5dc6efe47c78a785f6873fee909cf73bbd96",
+      "scope": "PERSON_NOT_GRAHA",
+      "status": "PERSON_NOT_GRAHA",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p196-n05426-c002",
+      "page": 196,
+      "sha": "d3f843e2c4e59cd3072ed1ccd40cfa6af59c3efe2525995459a5fde8d37d9f35",
+      "scope": "PERSON_NOT_GRAHA",
+      "status": "PERSON_NOT_GRAHA",
+      "operands": [],
+      "houseStatus": null
+    },
+    {
+      "id": "apa-p200-n05562-c001",
+      "page": 200,
+      "sha": "98d9ab0ffc6473f13b007191dbe82343c6962c39b103f6e16da972a197fd9bef",
+      "scope": "NATAL_HOUSE",
+      "status": "HOUSE_SCOPE",
+      "operands": [],
+      "houseStatus": "AFFLICTED"
+    }
+  ],
+  "finalPhalitApproved": false,
+  "healthPrediction": false,
+  "publishedPredictions": 0
+}

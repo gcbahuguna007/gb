@@ -1,0 +1,15 @@
+{
+  "phase": 382,
+  "status": "BLOCKED",
+  "verification": "DIRECT_APP_RUNTIME_NOT_RUN",
+  "generatedAtUtc": "2026-11-17T07:44:31.886Z",
+  "packageVersion": "1.46.63",
+  "nodeVersion": "v22.16.0",
+  "issues": [
+    "Node >=24.12 required; found v22.16.0",
+    "npm dependency astronomy-engine unavailable (run npm ci)",
+    "npm dependency tsx unavailable (run npm ci)"
+  ],
+  "verifiedComparisons": 0,
+  "important": "No astronomical cross-engine comparison was executed. Do not label this result PASS."
+}

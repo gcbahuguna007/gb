@@ -1,0 +1,29 @@
+{
+  "reference": "Drik Panchang Dainik Panchang — New Delhi, 07 November 2026",
+  "sourceURL": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en",
+  "date": "2026-11-07",
+  "location": { "latitude": 28.6139, "longitude": 77.209, "timezone": "Asia/Kolkata", "offsetHours": 5.5 },
+  "expectedTithi": "Trayodashi",
+  "expectedNakshatra": "Chitra",
+  "expectedBhadraVasa": "पाताललोक",
+  "events": {
+    "sunrise": "06:37",
+    "sunset": "17:32",
+    "rahuStart": "09:21",
+    "rahuEnd": "10:43",
+    "yamaStart": "13:26",
+    "yamaEnd": "14:48",
+    "gulikaStart": "06:37",
+    "gulikaEnd": "07:59",
+    "durmuhurta1Start": "06:37",
+    "durmuhurta1End": "07:21",
+    "durmuhurta2Start": "07:21",
+    "durmuhurta2End": "08:05",
+    "varjyamStart": "13:06",
+    "varjyamEnd": "14:47",
+    "bhadraStart": "10:47",
+    "bhadraEnd": "23:04"
+  },
+  "timeToleranceMinutes": 2,
+  "note": "Hand-transcribed 16 time endpoints from the cited independent site; keep source attribution. Astrological interpretations are not empirical validations."
+}

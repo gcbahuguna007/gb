@@ -1,0 +1,68 @@
+{
+  "source": "https://github.com/astrorigin/pyswisseph",
+  "legacySource": "https://www.astro.com/swisseph-download/doc/swisseph.pdf",
+  "passed": 6,
+  "total": 6,
+  "rows": [
+    {
+      "house": 1,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 93.18077038888889,
+      "convergedTropical": 93.18071587017653,
+      "applicationTropical": 93.18071587017653,
+      "independentDifferenceArcsec": 0,
+      "transitionalDifferenceArcsec": null,
+      "modernStatus": "PASS"
+    },
+    {
+      "house": 2,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 93.59236005555555,
+      "convergedTropical": 93.81901293038582,
+      "applicationTropical": 93.81901293081972,
+      "independentDifferenceArcsec": 0.000002,
+      "transitionalDifferenceArcsec": 0.158767,
+      "modernStatus": "PASS"
+    },
+    {
+      "house": 3,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 94.75037816666666,
+      "convergedTropical": 94.77622700013296,
+      "applicationTropical": 94.77622699995402,
+      "independentDifferenceArcsec": 0.000001,
+      "transitionalDifferenceArcsec": 0.098036,
+      "modernStatus": "PASS"
+    },
+    {
+      "house": 4,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 96.37200358333332,
+      "convergedTropical": 96.3719743041022,
+      "applicationTropical": 96.3719743041022,
+      "independentDifferenceArcsec": 0,
+      "transitionalDifferenceArcsec": null,
+      "modernStatus": "PASS"
+    },
+    {
+      "house": 5,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 99.56831747222222,
+      "convergedTropical": 99.56828702849572,
+      "applicationTropical": 99.56828702870945,
+      "independentDifferenceArcsec": 0.000001,
+      "transitionalDifferenceArcsec": null,
+      "modernStatus": "PASS"
+    },
+    {
+      "house": 6,
+      "reference": "Swiss Ephemeris original pole-height equations, 100-iteration convergence",
+      "publishedTransitionalTropical": 109.23457488888889,
+      "convergedTropical": 109.2345133004352,
+      "applicationTropical": 109.23451330204057,
+      "independentDifferenceArcsec": 0.000006,
+      "transitionalDifferenceArcsec": null,
+      "modernStatus": "PASS"
+    }
+  ]
+}

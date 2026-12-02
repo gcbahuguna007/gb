@@ -1,0 +1,13 @@
+{
+  "cases": 12,
+  "birthInstants": 84,
+  "comparedSwissModes": 336,
+  "maxSiderealGeometryResidualArcseconds": 0.000032190519050345756,
+  "maxSwissMeanModelResidualArcseconds": 0.00003219049347080727,
+  "projectionTests": 252,
+  "maxProjectionResidualArcseconds": 5.729816621169448e-9,
+  "selectedCrossModesD9Differences": 126,
+  "selectedCrossModesD60Differences": 664,
+  "kpCompatibilitySwissOldResidualArcsecondsAtFirstDate": -3.411779318390984,
+  "appRuntimeMeasured": false
+}

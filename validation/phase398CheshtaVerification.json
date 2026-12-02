@@ -1,0 +1,20 @@
+{
+  "phase": 398,
+  "baseline": "Phase397",
+  "version": "1.46.71",
+  "regression": {
+    "testFiles": "src/tests/*.test.mjs",
+    "tests": 1836,
+    "passed": 1836,
+    "failed": 0,
+    "command": "node --experimental-strip-types --test --test-concurrency=4 src/tests/*.test.mjs"
+  },
+  "phase398NewTests": 9,
+  "changedSyntaxFilesChecked": 5,
+  "syntaxErrors": 0,
+  "classicalMeanAndSeeghrochaSourceVerified": false,
+  "fiveTaraGrahaStudiesAreSourceCertified": false,
+  "fullTypescriptCheckCompleted": false,
+  "apkBuilt": false,
+  "sourceAuthenticityStatus": "REVIEW_REQUIRED"
+}

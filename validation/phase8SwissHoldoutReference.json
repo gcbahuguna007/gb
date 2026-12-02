@@ -1,0 +1,1299 @@
+{
+  "source": "Swiss Ephemeris pyswisseph 2.10.03, independently calculated",
+  "referenceURL": "https://www.astro.com/swisseph/swephinfo_e.htm",
+  "methodURL": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+  "version": "2.10.03",
+  "ephemerisMode": "SEFLG_MOSEPH; offline internal Moshier; not DE441",
+  "casesChosenBeforeOutcomes": true,
+  "notice": "Swiss binary/library not bundled; numeric samples only for audit, licensing review required for redistribution",
+  "cases": [
+    {
+      "id": "1701-cape-town",
+      "utc": "1701-04-09T05:32:00Z",
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "jdUT": 2342435.730555556,
+      "armc": 298.6212768304,
+      "trueObliquity": 23.4762273376,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 19.6869801192
+        },
+        {
+          "mode": "Raman",
+          "degrees": 18.2406781527
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 19.5901271527
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 19.6102625722
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 359.4154001227,
+          "tropicalLongitude": 19.0992096132,
+          "tropicalLatitude": -0.0001909932,
+          "placidus3D": 12.7905906559
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 7.8690836403,
+          "tropicalLongitude": 27.5528931307,
+          "tropicalLatitude": -4.55186032,
+          "placidus3D": 1.0922859564
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 27.3923408128,
+          "tropicalLongitude": 47.0761503032,
+          "tropicalLatitude": 0.3701598079,
+          "placidus3D": 1.8219731051
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 17.261132328,
+          "tropicalLongitude": 36.9449418184,
+          "tropicalLatitude": 3.0578309301,
+          "placidus3D": 1.4898538004
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 309.3631749286,
+          "tropicalLongitude": 329.0469844191,
+          "tropicalLatitude": -0.8047007097,
+          "placidus3D": 10.999219736
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 339.1079500837,
+          "tropicalLongitude": 358.7917595742,
+          "tropicalLatitude": -1.5176441691,
+          "placidus3D": 12.0011451622
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 331.2138256728,
+          "tropicalLongitude": 350.8976351632,
+          "tropicalLatitude": -1.9225879527,
+          "placidus3D": 11.7231258087
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 124.4992854354,
+          "tropicalLongitude": 144.1830949258,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 4.8423754584
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 304.4992854354,
+          "tropicalLongitude": 324.1830949258,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 10.8423754584
+        }
+      ]
+    },
+    {
+      "id": "1763-buenos-aires",
+      "utc": "1763-12-21T18:45:00Z",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "jdUT": 2365337.28125,
+      "armc": 312.9197495956,
+      "trueObliquity": 23.4722857353,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 20.5618138916
+        },
+        {
+          "mode": "Raman",
+          "degrees": 19.1155121103
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 20.4649611103
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 20.4850957967
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 249.1840865668,
+          "tropicalLongitude": 269.745101923,
+          "tropicalLatitude": 0.000154155,
+          "placidus3D": 8.793736378
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 85.8364764403,
+          "tropicalLongitude": 106.3974917965,
+          "tropicalLatitude": 4.9806071157,
+          "placidus3D": 3.3389308418
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 184.4075950582,
+          "tropicalLongitude": 204.9686104144,
+          "tropicalLatitude": 1.3884883504,
+          "placidus3D": 6.5209392812
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 244.8556869516,
+          "tropicalLongitude": 265.4167023078,
+          "tropicalLatitude": -1.1616719751,
+          "placidus3D": 8.672401972
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 48.7015739665,
+          "tropicalLongitude": 69.2625893227,
+          "tropicalLatitude": -0.6788792999,
+          "placidus3D": 2.1452533062
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 263.1175517471,
+          "tropicalLongitude": 283.6785671033,
+          "tropicalLatitude": -1.1199957244,
+          "placidus3D": 9.2225116454
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 10.7574560763,
+          "tropicalLongitude": 31.3184714325,
+          "tropicalLatitude": -2.5665157365,
+          "placidus3D": 12.7772010627
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 350.0009195701,
+          "tropicalLongitude": 10.5619349263,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 11.9557641131
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 170.0009195701,
+          "tropicalLongitude": 190.5619349263,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 5.9557641131
+        }
+      ]
+    },
+    {
+      "id": "1812-rome",
+      "utc": "1812-03-04T21:17:00Z",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "jdUT": 2382942.386805556,
+      "armc": 134.22205526,
+      "trueObliquity": 23.4614593317,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 21.2344887469
+        },
+        {
+          "mode": "Raman",
+          "degrees": 19.7881870909
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 21.1376360909
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 21.1577696847
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 322.9635856074,
+          "tropicalLongitude": 344.1964002831,
+          "tropicalLatitude": 0.0002254342,
+          "placidus3D": 4.9796309719
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 215.3671706153,
+          "tropicalLongitude": 236.599985291,
+          "tropicalLatitude": 5.1910506972,
+          "placidus3D": 1.7143856
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 5.2774628388,
+          "tropicalLongitude": 26.5102775145,
+          "tropicalLatitude": 0.1184118309,
+          "placidus3D": 6.6183846129
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 306.6664469619,
+          "tropicalLongitude": 327.8992616376,
+          "tropicalLatitude": -2.1396995955,
+          "placidus3D": 4.483424489
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 65.2408237842,
+          "tropicalLongitude": 86.4736384599,
+          "tropicalLatitude": -0.0297657035,
+          "placidus3D": 8.7220502158
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 356.8873826811,
+          "tropicalLongitude": 18.1201973568,
+          "tropicalLatitude": -0.2205949348,
+          "placidus3D": 6.2411666057
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 255.2814426049,
+          "tropicalLongitude": 276.5142572806,
+          "tropicalLatitude": 0.8574636796,
+          "placidus3D": 3.0021551786
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 136.8084470849,
+          "tropicalLongitude": 158.0412617606,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 10.7819021909
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 316.8084470849,
+          "tropicalLongitude": 338.0412617606,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 4.7819021909
+        }
+      ]
+    },
+    {
+      "id": "1876-tokyo",
+      "utc": "1876-07-17T02:06:00Z",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "jdUT": 2406452.5875,
+      "armc": 106.3946734592,
+      "trueObliquity": 23.4577355903,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 22.1330142487
+        },
+        {
+          "mode": "Raman",
+          "degrees": 20.6867127363
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 22.0361617363
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 22.0562931531
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 92.6388698952,
+          "tropicalLongitude": 114.7726336732,
+          "tropicalLatitude": 0.0001662152,
+          "placidus3D": 10.2913700826
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 34.8885102186,
+          "tropicalLongitude": 57.0222739966,
+          "tropicalLatitude": 4.6336343883,
+          "placidus3D": 8.5412840467
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 101.2289969913,
+          "tropicalLongitude": 123.3627607693,
+          "tropicalLatitude": 1.1358156935,
+          "placidus3D": 10.555627364
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 74.061072508,
+          "tropicalLongitude": 96.194836286,
+          "tropicalLatitude": -1.0439262912,
+          "placidus3D": 9.7283024005
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 210.0091925215,
+          "tropicalLongitude": 232.1429562996,
+          "tropicalLatitude": 0.8853248101,
+          "placidus3D": 2.3572383609
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 88.423125493,
+          "tropicalLongitude": 110.5568892711,
+          "tropicalLatitude": -5.5648679919,
+          "placidus3D": 10.1458512168
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 315.2819072389,
+          "tropicalLongitude": 337.415671017,
+          "tropicalLatitude": -1.7663598687,
+          "placidus3D": 5.6410944322
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 329.492339795,
+          "tropicalLongitude": 351.626103573,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 6.1403380515
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 149.492339795,
+          "tropicalLongitude": 171.626103573,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 12.1403380515
+        }
+      ]
+    },
+    {
+      "id": "1904-quito",
+      "utc": "1904-10-04T10:34:00Z",
+      "latitude": -0.1807,
+      "longitude": -78.4678,
+      "jdUT": 2416757.9402777776,
+      "armc": 92.7183186598,
+      "trueObliquity": 23.4492960927,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 22.5269499705
+        },
+        {
+          "mode": "Raman",
+          "degrees": 21.0806485125
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 22.4300975125
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 22.4502277161
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 168.2361930371,
+          "tropicalLongitude": 190.7619097701,
+          "tropicalLatitude": -1.39975e-05,
+          "placidus3D": 1.238690412
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 102.1364731677,
+          "tropicalLongitude": 124.6621899008,
+          "tropicalLatitude": -3.641017909,
+          "placidus3D": 11.1133700276
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 129.2461671351,
+          "tropicalLongitude": 151.7718838682,
+          "tropicalLatitude": 1.3079636729,
+          "placidus3D": 12.0521895007
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 150.7835310756,
+          "tropicalLongitude": 173.3092478087,
+          "tropicalLatitude": 1.6380693307,
+          "placidus3D": 12.7266928314
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 4.547235469,
+          "tropicalLongitude": 27.072952202,
+          "tropicalLatitude": -1.5759222387,
+          "placidus3D": 7.7652632236
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 191.8673941869,
+          "tropicalLongitude": 214.3931109199,
+          "tropicalLatitude": 0.222476716,
+          "placidus3D": 1.981998396
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 292.0043929967,
+          "tropicalLongitude": 314.5301097297,
+          "tropicalLatitude": -1.1821106855,
+          "placidus3D": 5.4889640349
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 145.8225609208,
+          "tropicalLongitude": 168.3482776539,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 12.5527136587
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 325.8225609208,
+          "tropicalLongitude": 348.3482776539,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 6.5527136587
+        }
+      ]
+    },
+    {
+      "id": "1928-reykjavik",
+      "utc": "1928-09-27T23:55:00Z",
+      "latitude": 64.1466,
+      "longitude": -21.9426,
+      "jdUT": 2425517.496527778,
+      "armc": 343.3240789777,
+      "trueObliquity": 23.4498927097,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 22.8618340219
+        },
+        {
+          "mode": "Raman",
+          "degrees": 21.415532606
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 22.764981606
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 22.7851106544
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 161.7514189292,
+          "tropicalLongitude": 184.6089509896,
+          "tropicalLatitude": -6.83061e-05,
+          "placidus3D": 4.6687248369
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 321.4358071207,
+          "tropicalLongitude": 344.2933391812,
+          "tropicalLatitude": -4.9732497823,
+          "placidus3D": 10.1865083952
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 64.925518206,
+          "tropicalLongitude": 87.7830502664,
+          "tropicalLatitude": -0.1986863694,
+          "placidus3D": 12.0529484982
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 187.3962927978,
+          "tropicalLongitude": 210.2538248583,
+          "tropicalLatitude": -2.5993279941,
+          "placidus3D": 5.08845357
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 16.2274001521,
+          "tropicalLongitude": 39.0849322126,
+          "tropicalLatitude": -1.4585172719,
+          "placidus3D": 11.3595209251
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 185.533219141,
+          "tropicalLongitude": 208.3907512014,
+          "tropicalLatitude": 0.3862178988,
+          "placidus3D": 5.1507812266
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 231.0343956299,
+          "tropicalLongitude": 253.8919276903,
+          "tropicalLatitude": 1.3438176963,
+          "placidus3D": 5.8756537812
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 39.30601221,
+          "tropicalLongitude": 62.1635442705,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 11.6343960059
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 219.30601221,
+          "tropicalLongitude": 242.1635442705,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 5.6343960059
+        }
+      ]
+    },
+    {
+      "id": "1964-oslo",
+      "utc": "1964-04-02T17:43:00Z",
+      "latitude": 59.9139,
+      "longitude": 10.7522,
+      "jdUT": 2438488.238194444,
+      "armc": 107.5954981841,
+      "trueObliquity": 23.4437907306,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 23.3577795498
+        },
+        {
+          "mode": "Raman",
+          "degrees": 21.9114781892
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 23.2609271892
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 23.281054318
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 349.6528500222,
+          "tropicalLongitude": 13.0057074685,
+          "tropicalLatitude": 7.35536e-05,
+          "placidus3D": 7.0999339017
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 232.439536986,
+          "tropicalLongitude": 255.7923944323,
+          "tropicalLatitude": 1.7203921877,
+          "placidus3D": 3.2506777728
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 339.9627682974,
+          "tropicalLongitude": 3.3156257437,
+          "tropicalLatitude": -0.8672132125,
+          "placidus3D": 6.5519646515
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 7.6712374005,
+          "tropicalLongitude": 31.0240948468,
+          "tropicalLatitude": 1.9465892546,
+          "placidus3D": 7.9248926667
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 4.3728818885,
+          "tropicalLongitude": 27.7257393348,
+          "tropicalLatitude": -1.0244214146,
+          "placidus3D": 7.7193292185
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 35.2244622726,
+          "tropicalLongitude": 58.5773197189,
+          "tropicalLatitude": 2.902961927,
+          "placidus3D": 8.8553520731
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 307.6400516748,
+          "tropicalLongitude": 330.9929091211,
+          "tropicalLatitude": -1.287208482,
+          "placidus3D": 5.2279658926
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 72.3281344967,
+          "tropicalLongitude": 95.680991943,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 9.7521709703
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 252.3281344967,
+          "tropicalLongitude": 275.680991943,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 3.7521709703
+        }
+      ]
+    },
+    {
+      "id": "1982-prince-william",
+      "utc": "1982-06-21T20:03:00Z",
+      "latitude": 51.516,
+      "longitude": -0.175,
+      "jdUT": 2445142.3354166667,
+      "armc": 210.2619019461,
+      "trueObliquity": 23.4407721691,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 23.6122337519
+        },
+        {
+          "mode": "Raman",
+          "degrees": 22.1659324164
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 23.5153814164
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 23.5355074636
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 66.4984871719,
+          "tropicalLongitude": 90.106074759,
+          "tropicalLatitude": -4.89021e-05,
+          "placidus3D": 7.0708406653
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 71.3569643695,
+          "tropicalLongitude": 94.9645519566,
+          "tropicalLatitude": -0.7706583505,
+          "placidus3D": 7.1641774658
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 165.5975777871,
+          "tropicalLongitude": 189.2051653742,
+          "tropicalLatitude": -0.0053099544,
+          "placidus3D": 9.2338831286
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 45.3616107738,
+          "tropicalLongitude": 68.9691983609,
+          "tropicalLatitude": -3.9453200551,
+          "placidus3D": 5.7099542094
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 186.8817325538,
+          "tropicalLongitude": 210.4893201409,
+          "tropicalLatitude": 1.2740017202,
+          "placidus3D": 9.9439631286
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 32.0554883291,
+          "tropicalLongitude": 55.6630759162,
+          "tropicalLatitude": -1.8430188853,
+          "placidus3D": 5.0565365526
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 171.8995029999,
+          "tropicalLongitude": 195.507090587,
+          "tropicalLatitude": 2.5689582103,
+          "placidus3D": 9.4728213012
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 79.7250303692,
+          "tropicalLongitude": 103.3326179563,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 7.3962240256
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 259.7250303692,
+          "tropicalLongitude": 283.3326179563,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 1.3962240256
+        }
+      ]
+    },
+    {
+      "id": "1991-delhi",
+      "utc": "1991-08-19T03:21:00Z",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "jdUT": 2448487.6395833334,
+      "armc": 94.4448258331,
+      "trueObliquity": 23.4411613445,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 23.7401666483
+        },
+        {
+          "mode": "Raman",
+          "degrees": 22.2938653247
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 23.6433143247
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 23.6634398033
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 121.9283399977,
+          "tropicalLongitude": 145.6733432662,
+          "tropicalLatitude": 6.6749e-06,
+          "placidus3D": 11.6506492184
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 233.330499406,
+          "tropicalLongitude": 257.0755026745,
+          "tropicalLatitude": -2.7161219165,
+          "placidus3D": 3.4639599007
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 147.8638568864,
+          "tropicalLongitude": 171.6088601549,
+          "tropicalLatitude": 0.8194717845,
+          "placidus3D": 12.5427024592
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 126.9072819722,
+          "tropicalLongitude": 150.6522852407,
+          "tropicalLatitude": -4.7152269515,
+          "placidus3D": 11.8109800221
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 121.0320971595,
+          "tropicalLongitude": 144.777100428,
+          "tropicalLatitude": 0.7654279146,
+          "placidus3D": 11.6221009765
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 127.76746993,
+          "tropicalLongitude": 151.5124731985,
+          "tropicalLatitude": -7.857393493,
+          "placidus3D": 11.8364033156
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 278.1191244451,
+          "tropicalLongitude": 301.8641277136,
+          "tropicalLatitude": -0.5064593667,
+          "placidus3D": 4.8796746197
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 264.6835161593,
+          "tropicalLongitude": 288.4285194278,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 4.4525792519
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 84.6835161593,
+          "tropicalLongitude": 108.4285194278,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 10.4525792519
+        }
+      ]
+    },
+    {
+      "id": "2007-sao-paulo",
+      "utc": "2007-02-03T13:52:00Z",
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "jdUT": 2454135.077777778,
+      "armc": 294.7319833971,
+      "trueObliquity": 23.440846972,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 23.9561506654
+        },
+        {
+          "mode": "Raman",
+          "degrees": 22.5098493603
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 23.8592983603
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 23.8794228417
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 290.3902353807,
+          "tropicalLongitude": 314.3478296574,
+          "tropicalLatitude": 3.63907e-05,
+          "placidus3D": 10.6799306136
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 125.6854694679,
+          "tropicalLongitude": 149.6430637446,
+          "tropicalLatitude": 1.4993771683,
+          "placidus3D": 5.1763629391
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 259.1449705235,
+          "tropicalLongitude": 283.1025648002,
+          "tropicalLatitude": -0.6698518742,
+          "placidus3D": 9.6900414242
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 307.7533730402,
+          "tropicalLongitude": 331.7109673169,
+          "tropicalLatitude": -0.3556803788,
+          "placidus3D": 11.2359512579
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 230.4585729374,
+          "tropicalLongitude": 254.4161672141,
+          "tropicalLatitude": 0.6981044231,
+          "placidus3D": 8.754124501
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 314.0446107922,
+          "tropicalLongitude": 338.0022050689,
+          "tropicalLatitude": -1.48590535,
+          "placidus3D": 11.4460236872
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 118.268808083,
+          "tropicalLongitude": 142.2264023597,
+          "tropicalLatitude": 1.2928318065,
+          "placidus3D": 4.9381630091
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 322.369416523,
+          "tropicalLongitude": 346.3270107997,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 11.7113361013
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 142.369416523,
+          "tropicalLongitude": 166.3270107997,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 5.7113361013
+        }
+      ]
+    },
+    {
+      "id": "2017-lagos",
+      "utc": "2017-10-22T11:37:00Z",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "jdUT": 2458048.984027778,
+      "armc": 208.7213435784,
+      "trueObliquity": 23.4350562854,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 24.1058450599
+        },
+        {
+          "mode": "Raman",
+          "degrees": 22.6595437668
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 24.0089927668
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 24.0291165293
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 185.15798687,
+          "tropicalLongitude": 209.2603384968,
+          "tropicalLatitude": 0.0002443831,
+          "placidus3D": 9.9487305989
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 215.7320077075,
+          "tropicalLongitude": 239.8343593343,
+          "tropicalLatitude": 4.9845842553,
+          "placidus3D": 11.0210550137
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 155.7168958557,
+          "tropicalLongitude": 179.8192474824,
+          "tropicalLatitude": 1.1530932122,
+          "placidus3D": 9.0537411444
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 194.1718916771,
+          "tropicalLongitude": 218.2742433039,
+          "tropicalLatitude": -0.3798472164,
+          "placidus3D": 10.239699506
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 188.483727105,
+          "tropicalLongitude": 212.5860787318,
+          "tropicalLatitude": 1.0178678894,
+          "placidus3D": 10.0684985467
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 165.9157409987,
+          "tropicalLongitude": 190.0180926254,
+          "tropicalLatitude": 1.5420582406,
+          "placidus3D": 9.3676528616
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 239.6621005924,
+          "tropicalLongitude": 263.7644522191,
+          "tropicalLatitude": 1.0121199622,
+          "placidus3D": 11.8738780879
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 117.4933559351,
+          "tropicalLongitude": 141.5957075619,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 7.8809889545
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 297.4933559351,
+          "tropicalLongitude": 321.5957075619,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 1.8809889545
+        }
+      ]
+    },
+    {
+      "id": "2024-fort-worth",
+      "utc": "2024-04-08T18:41:00Z",
+      "latitude": 32.725,
+      "longitude": -97.321,
+      "jdUT": 2460409.2784722224,
+      "armc": 20.4409968911,
+      "trueObliquity": 23.4387150316,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 24.1961221805
+        },
+        {
+          "mode": "Raman",
+          "degrees": 22.7498208943
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 24.0992698943
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 24.1193932123
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 355.2195560146,
+          "tropicalLongitude": 19.4141957103,
+          "tropicalLatitude": -5.42948e-05,
+          "placidus3D": 9.9202824409
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 355.4149538839,
+          "tropicalLongitude": 19.6095935796,
+          "tropicalLatitude": 0.3687101655,
+          "placidus3D": 9.9218251982
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 318.8676679432,
+          "tropicalLongitude": 343.0623076389,
+          "tropicalLatitude": -1.2447608018,
+          "placidus3D": 8.7437820222
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 0.594273715,
+          "tropicalLongitude": 24.7889134107,
+          "tropicalLatitude": 2.8319203648,
+          "placidus3D": 10.0447376794
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 24.8542599785,
+          "tropicalLongitude": 49.0488996742,
+          "tropicalLatitude": -0.8015982345,
+          "placidus3D": 10.7826707779
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 340.267748016,
+          "tropicalLongitude": 4.4623877116,
+          "tropicalLatitude": -1.4965081354,
+          "placidus3D": 9.4764340457
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 320.2621451724,
+          "tropicalLongitude": 344.456784868,
+          "tropicalLatitude": -1.6844771445,
+          "placidus3D": 8.7968911129
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 351.4313437074,
+          "tropicalLongitude": 15.6259834031,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 9.8069002362
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 171.4313437074,
+          "tropicalLongitude": 195.6259834031,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 3.8069002362
+        }
+      ]
+    },
+    {
+      "id": "2058-helsinki",
+      "utc": "2058-05-11T06:49:00Z",
+      "latitude": 60.1699,
+      "longitude": 24.9384,
+      "jdUT": 2472859.7840277776,
+      "armc": 356.5047704477,
+      "trueObliquity": 23.4322490888,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 24.6723746217
+        },
+        {
+          "mode": "Raman",
+          "degrees": 23.226073367
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 24.575522367
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 24.5956432046
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 26.1862288927,
+          "tropicalLongitude": 50.8536449189,
+          "tropicalLatitude": -0.0001059285,
+          "placidus3D": 11.2516936804
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 244.276687877,
+          "tropicalLongitude": 268.9441039033,
+          "tropicalLatitude": -1.2541680508,
+          "placidus3D": 5.9333915818
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 3.2622154517,
+          "tropicalLongitude": 27.9296314779,
+          "tropicalLatitude": -0.7073770694,
+          "placidus3D": 10.8243797875
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 7.8652473353,
+          "tropicalLongitude": 32.5326633616,
+          "tropicalLatitude": -2.190823637,
+          "placidus3D": 10.9570060159
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 347.6930537702,
+          "tropicalLongitude": 12.3604697965,
+          "tropicalLatitude": -1.1239075727,
+          "placidus3D": 10.4745825718
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 58.441914609,
+          "tropicalLongitude": 83.1093306353,
+          "tropicalLatitude": 1.496904798,
+          "placidus3D": 11.7958959792
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 16.0076635755,
+          "tropicalLongitude": 40.6750796018,
+          "tropicalLatitude": -2.1613358424,
+          "placidus3D": 11.1201100599
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 50.4764797845,
+          "tropicalLongitude": 75.1438958108,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 11.6996843934
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 230.4764797845,
+          "tropicalLongitude": 255.1438958108,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 5.6996843934
+        }
+      ]
+    },
+    {
+      "id": "2088-high-arctic",
+      "utc": "2088-11-03T14:14:00Z",
+      "latitude": 67.5,
+      "longitude": 20.0,
+      "jdUT": 2483994.0930555556,
+      "armc": 277.3251303864,
+      "trueObliquity": 23.4254176879,
+      "ayanamsha": [
+        {
+          "mode": "Lahiri",
+          "degrees": 25.0983408181
+        },
+        {
+          "mode": "Raman",
+          "degrees": 23.652039585
+        },
+        {
+          "mode": "KP_Old",
+          "degrees": 25.001488585
+        },
+        {
+          "mode": "KP_New",
+          "degrees": 25.0216070112
+        }
+      ],
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 197.0411227728,
+          "tropicalLongitude": 222.1412877181,
+          "tropicalLatitude": -0.000135048,
+          "placidus3D": 6.7828323577
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 77.6694765303,
+          "tropicalLongitude": 102.7696414756,
+          "tropicalLatitude": -5.0917804922,
+          "placidus3D": 4.4596429727
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 105.2785519943,
+          "tropicalLongitude": 130.3787169396,
+          "tropicalLatitude": 1.6036240618,
+          "placidus3D": 7.0619248296
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 197.0585012063,
+          "tropicalLongitude": 222.1586661516,
+          "tropicalLatitude": 0.2722609441,
+          "placidus3D": 6.8038973102
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 186.9746232802,
+          "tropicalLongitude": 212.0747882255,
+          "tropicalLatitude": 1.0428198118,
+          "placidus3D": 6.8573392855
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 239.1917405041,
+          "tropicalLongitude": 264.2919054494,
+          "tropicalLatitude": -2.3012187649,
+          "placidus3D": 6.772467761
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 29.7275997364,
+          "tropicalLongitude": 54.8277646817,
+          "tropicalLatitude": -2.4313463011,
+          "placidus3D": 12.9938244257
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 182.5722258855,
+          "tropicalLongitude": 207.6723908309,
+          "tropicalLatitude": 0.0,
+          "placidus3D": 6.7794288764
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 2.5722258855,
+          "tropicalLongitude": 27.6723908309,
+          "tropicalLatitude": -0.0,
+          "placidus3D": 12.7794288764
+        }
+      ]
+    }
+  ]
+}

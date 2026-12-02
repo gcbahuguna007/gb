@@ -1,0 +1,20 @@
+{
+  "phase": 393,
+  "base": 392,
+  "app_version": "1.46.71",
+  "android_version_name": "1.46.71",
+  "android_version_code": 118,
+  "offline_font_binaries_present": 0,
+  "offline_font_binaries_expected": 9,
+  "font_pack_local_package_generated": false,
+  "phase393_target_tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "mjs_suite": {
+    "passed": 1798,
+    "failed": 0
+  },
+  "node_environment": "22.16.0; full TypeScript/npm/Android unverified",
+  "remaining": "User-local 9 authentic licensed font files, Node 24/npm clean build, Android APK and on-device checks"
+}

@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {auditKP249Segments,findKP249Segment} from '../engine/kpBoundaryAudit.ts';
+const s=Array.from({length:249},(_,i)=>({number:i+1,startDeg:i*360/249,endDeg:(i+1)*360/249,subLord:'Ketu'}));
+assert.deepEqual(auditKP249Segments(s),[]);
+assert.equal(findKP249Segment(s,0)?.number,1);
+assert.equal(findKP249Segment(s,360)?.number,1);
+assert.equal(findKP249Segment(s,-1)?.number,249);
+assert.equal(findKP249Segment(s,s[1].startDeg)?.number,2);
+assert.equal(findKP249Segment(s,NaN),null);
+assert.ok(auditKP249Segments(s.slice(1)).some(x=>x.code==='COUNT'));
+const gap=s.map(x=>({...x}));gap[10].startDeg+=0.01;
+assert.ok(auditKP249Segments(gap).some(x=>x.code==='GAP_OR_OVERLAP'));
+console.log('7 KP boundary structural checks passed');

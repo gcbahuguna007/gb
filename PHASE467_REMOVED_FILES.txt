@@ -1,0 +1,8 @@
+Phase 467 — Legacy duplicate UI modules to remove from the Phase 466 source tree:
+src/components/LocationSelectorModal.tsx
+src/components/BirthFormProgress.tsx
+
+These two files are no longer imported by any production module.
+The active birthplace implementation is src/components/SmartBirthplaceSearch.tsx.
+DO NOT delete android/app/src/main/res drawable*/mipmap* files: Android requires separate theme/density resource names.
+DO NOT delete Home or Bottom Navigation: they are two navigation shortcuts to the same screen, not duplicate implementations.

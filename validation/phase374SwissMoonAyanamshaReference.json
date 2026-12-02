@@ -1,0 +1,481 @@
+{
+  "source": "PySwissEph 2.10.03, Swiss sidereal modes, independent UT / MOSEPH",
+  "ephemeris": "Moshier internal, no JPL files, not same runtime as Astronomy Engine",
+  "scope": "Independent reference for mean ayanamsha and lunar nakshatra only. Runtime moon longitude parity UNTESTED (missing astronomy-engine dependency).",
+  "modes": [
+    "Lahiri",
+    "Raman",
+    "KP_Old",
+    "KP_New"
+  ],
+  "cases": [
+    {
+      "id": "historical_1600",
+      "utc": "1600-07-01T12:00:00Z",
+      "jdUT": 2305630.0,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 18.281515239239,
+          "moonSiderealDeg": 322.16947386398,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.162710539798,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 16.83521292289,
+          "moonSiderealDeg": 323.615776180329,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.271183213525,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 18.18466192289,
+          "moonSiderealDeg": 322.266327180329,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.169974538525,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 18.204796897502,
+          "moonSiderealDeg": 322.246192205717,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.168464415429,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "historical_1700",
+      "utc": "1700-03-14T15:10:00Z",
+      "jdUT": 2342045.1319444445,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 19.672061437752,
+          "moonSiderealDeg": 267.629398997135,
+          "nakshatraIndex": 20,
+          "nakshatraFraction": 0.072204924785,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 18.225759467865,
+          "moonSiderealDeg": 269.075700967022,
+          "nakshatraIndex": 20,
+          "nakshatraFraction": 0.180677572527,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 19.575208467865,
+          "moonSiderealDeg": 267.726251967022,
+          "nakshatraIndex": 20,
+          "nakshatraFraction": 0.079468897527,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 19.595343893181,
+          "moonSiderealDeg": 267.706116541706,
+          "nakshatraIndex": 20,
+          "nakshatraFraction": 0.077958740628,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "historical_1850",
+      "utc": "1850-01-15T03:45:00Z",
+      "jdUT": 2396772.65625,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 21.763030621547,
+          "moonSiderealDeg": 291.241948743586,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.843146155769,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 20.316729053303,
+          "moonSiderealDeg": 292.68825031183,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.951618773387,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 21.666178053303,
+          "moonSiderealDeg": 291.33880131183,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.850410098387,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 21.686310465918,
+          "moonSiderealDeg": 291.318668899215,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.848900167441,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "kolkata_1900",
+      "utc": "1900-01-01T00:38:50Z",
+      "jdUT": 2415020.5269675925,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 22.460531623276,
+          "moonSiderealDeg": 250.337364183758,
+          "nakshatraIndex": 18,
+          "nakshatraFraction": 0.775302313782,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.014230156474,
+          "moonSiderealDeg": 251.783665650559,
+          "nakshatraIndex": 18,
+          "nakshatraFraction": 0.883774923792,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 22.363679156474,
+          "moonSiderealDeg": 250.434216650559,
+          "nakshatraIndex": 18,
+          "nakshatraFraction": 0.782566248792,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 22.383809575694,
+          "moonSiderealDeg": 250.414086231339,
+          "nakshatraIndex": 18,
+          "nakshatraFraction": 0.78105646735,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "delhi_1947",
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.125459737106,
+          "moonSiderealDeg": 97.443903594705,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.308292769603,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.679158351651,
+          "moonSiderealDeg": 98.890204980161,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.416765373512,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.028607351651,
+          "moonSiderealDeg": 97.540755980161,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.315556698512,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.048735410687,
+          "moonSiderealDeg": 97.520627921125,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.314047094084,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "london_1965",
+      "utc": "1965-06-01T22:13:00Z",
+      "jdUT": 2438913.425694444,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.374038207455,
+          "moonSiderealDeg": 75.972724925441,
+          "nakshatraIndex": 5,
+          "nakshatraFraction": 0.697954369408,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 21.927736848541,
+          "moonSiderealDeg": 77.419026284356,
+          "nakshatraIndex": 5,
+          "nakshatraFraction": 0.806426971327,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.277185848541,
+          "moonSiderealDeg": 76.069577284356,
+          "nakshatraIndex": 5,
+          "nakshatraFraction": 0.705218296327,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.297312910154,
+          "moonSiderealDeg": 76.049450222743,
+          "nakshatraIndex": 5,
+          "nakshatraFraction": 0.703708766706,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "mumbai_2004",
+      "utc": "2004-03-20T06:45:00Z",
+      "jdUT": 2453084.78125,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.915981383203,
+          "moonSiderealDeg": 328.039815532837,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.602986164963,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.469680074824,
+          "moonSiderealDeg": 329.486116841216,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.711458763091,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.819129074824,
+          "moonSiderealDeg": 328.136667841216,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.610250088091,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.839253745207,
+          "moonSiderealDeg": 328.116543170833,
+          "nakshatraIndex": 24,
+          "nakshatraFraction": 0.608740737812,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "nepal_1985",
+      "utc": "1985-01-01T06:30:00Z",
+      "jdUT": 2446066.7708333335,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 23.647585986401,
+          "moonSiderealDeg": 9.283835675825,
+          "nakshatraIndex": 0,
+          "nakshatraFraction": 0.696287675687,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.201284654252,
+          "moonSiderealDeg": 10.730137007974,
+          "nakshatraIndex": 0,
+          "nakshatraFraction": 0.804760275598,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 23.550733654252,
+          "moonSiderealDeg": 9.380688007974,
+          "nakshatraIndex": 0,
+          "nakshatraFraction": 0.703551600598,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 23.570859545984,
+          "moonSiderealDeg": 9.360562116242,
+          "nakshatraIndex": 0,
+          "nakshatraFraction": 0.702042158718,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026",
+      "utc": "2026-11-01T05:30:00Z",
+      "jdUT": 2461345.7291666665,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.23194048678,
+          "moonSiderealDeg": 96.467576717561,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.235068253817,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.785639203215,
+          "moonSiderealDeg": 97.913878001125,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.343540850084,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135088203215,
+          "moonSiderealDeg": 96.564429001125,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.242332175084,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155211342657,
+          "moonSiderealDeg": 96.544305861684,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.240822939626,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026_second",
+      "utc": "2026-11-01T06:30:00Z",
+      "jdUT": 2461345.7708333335,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.231942080497,
+          "moonSiderealDeg": 97.053630309031,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.279022273177,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.785640796933,
+          "moonSiderealDeg": 98.499931592595,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.387494869445,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135089796933,
+          "moonSiderealDeg": 97.150482592595,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.286286194445,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155212936366,
+          "moonSiderealDeg": 97.130359453162,
+          "nakshatraIndex": 7,
+          "nakshatraFraction": 0.284776958987,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "today_2026",
+      "utc": "2026-11-16T12:00:00Z",
+      "jdUT": 2461361.0,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 24.23252458429,
+          "moonSiderealDeg": 288.9399378618,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.670495339635,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 22.786223300768,
+          "moonSiderealDeg": 290.386239145322,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.778967935899,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 24.135672300768,
+          "moonSiderealDeg": 289.036790145322,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.677759260899,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 24.155795437286,
+          "moonSiderealDeg": 289.016667008804,
+          "nakshatraIndex": 21,
+          "nakshatraFraction": 0.67625002566,
+          "flags": 65604
+        }
+      ]
+    },
+    {
+      "id": "future_2100",
+      "utc": "2100-06-30T11:21:00Z",
+      "jdUT": 2488249.972916667,
+      "positions": [
+        {
+          "mode": "Lahiri",
+          "meanAyanamshaDeg": 25.261173449017,
+          "moonSiderealDeg": 354.227763287758,
+          "nakshatraIndex": 26,
+          "nakshatraFraction": 0.567082246582,
+          "flags": 65604
+        },
+        {
+          "mode": "Raman",
+          "meanAyanamshaDeg": 23.81487222245,
+          "moonSiderealDeg": 355.674064514326,
+          "nakshatraIndex": 26,
+          "nakshatraFraction": 0.675554838574,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_Old",
+          "meanAyanamshaDeg": 25.16432122245,
+          "moonSiderealDeg": 354.324615514326,
+          "nakshatraIndex": 26,
+          "nakshatraFraction": 0.574346163574,
+          "flags": 65604
+        },
+        {
+          "mode": "KP_New",
+          "meanAyanamshaDeg": 25.184438678834,
+          "moonSiderealDeg": 354.304498057941,
+          "nakshatraIndex": 26,
+          "nakshatraFraction": 0.572837354346,
+          "flags": 65604
+        }
+      ]
+    }
+  ]
+}

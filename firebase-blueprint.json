@@ -1,0 +1,348 @@
+{
+  "entities": {
+    "UserProfilePublic": {
+      "title": "UserProfilePublic",
+      "description": "Public astrologer branding and non-PII profile settings synced across devices",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the profile owner"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Display name or Astrologer Acharyashri name"
+        },
+        "brandingTitle": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Custom branding title for Kundli header and PDF reports"
+        },
+        "specialization": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Vedic astrology specialization subtitle"
+        },
+        "locationName": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "City or Sansthan location display name"
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 1024,
+          "description": "Profile avatar URL"
+        },
+        "customizationJson": {
+          "type": "string",
+          "maxLength": 20000,
+          "description": "Serialized non-PII UI layout and theme customization preferences"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of profile creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last profile sync"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "brandingTitle",
+        "specialization",
+        "locationName",
+        "photoUrl",
+        "customizationJson",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII contact information for the user (email, phone, whatsapp, address)",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "Private email address"
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Private contact phone number"
+        },
+        "whatsapp": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Private WhatsApp number"
+        },
+        "address": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Private consultation address"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when private record was created"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when private record was updated"
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "phone",
+        "whatsapp",
+        "address",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudKundliRecord": {
+      "title": "CloudKundliRecord",
+      "description": "Saved Vedic Kundli chart and birth details synced across user devices",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Stable unique Kundli document ID"
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the Kundli owner"
+        },
+        "personName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Name of the native (Jataka)"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "पुरुष",
+            "स्त्री",
+            "अन्य"
+          ],
+          "description": "Optional birth-chart gender; absent only for legacy records"
+        },
+        "birthDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20,
+          "description": "ISO birth date YYYY-MM-DD"
+        },
+        "birthTime": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 16,
+          "description": "24-hour birth time HH:MM or HH:MM:SS"
+        },
+        "cityName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "description": "Birthplace city name"
+        },
+        "stateName": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Birthplace state or province"
+        },
+        "countryName": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Birthplace country"
+        },
+        "latitude": {
+          "type": "number",
+          "description": "Birthplace latitude (-90 to 90)"
+        },
+        "longitude": {
+          "type": "number",
+          "description": "Birthplace longitude (-180 to 180)"
+        },
+        "timezoneId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "IANA timezone identifier"
+        },
+        "timezoneOffset": {
+          "type": "number",
+          "description": "UTC offset in hours (-14 to 14)"
+        },
+        "ayanamsha": {
+          "type": "string",
+          "enum": [
+            "Lahiri",
+            "Raman",
+            "KP"
+          ],
+          "maxLength": 20,
+          "description": "Sidereal Ayanamsha standard"
+        },
+        "houseSystem": {
+          "type": "string",
+          "enum": [
+            "WholeSign",
+            "Placidus",
+            "Equal"
+          ],
+          "maxLength": 20,
+          "description": "Bhava house calculation system"
+        },
+        "nodeType": {
+          "type": "string",
+          "enum": [
+            "Mean",
+            "True"
+          ],
+          "maxLength": 20,
+          "description": "Rahu/Ketu node calculation mode"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 2000,
+          "description": "Astrologer consultation notes"
+        },
+        "clientUpdatedAt": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "ISO timestamp from client local record"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial cloud creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest cloud update"
+        }
+      },
+      "required": [
+        "id",
+        "ownerUid",
+        "personName",
+        "birthDate",
+        "birthTime",
+        "cityName",
+        "stateName",
+        "countryName",
+        "latitude",
+        "longitude",
+        "timezoneId",
+        "timezoneOffset",
+        "ayanamsha",
+        "houseSystem",
+        "nodeType",
+        "notes",
+        "clientUpdatedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudKundliTombstone": {
+      "title": "CloudKundliTombstone",
+      "description": "Permanent deletion marker that does not retain any Kundli customer details",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deletedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deletedDigest": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "ownerUid",
+        "createdAt",
+        "updatedAt",
+        "deletedAt",
+        "deletedDigest"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfilePublic"
+      },
+      "description": "User public astrologer branding and customization settings document"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": {
+        "$ref": "#/entities/UserPrivateInfo"
+      },
+      "description": "Isolated PII contact details document for the user"
+    },
+    "/users/{userId}/kundlis/{kundliId}": {
+      "schema": {
+        "oneOf": [
+          {
+            "$ref": "#/entities/CloudKundliRecord"
+          },
+          {
+            "$ref": "#/entities/CloudKundliTombstone"
+          }
+        ]
+      },
+      "description": "Saved Kundli records belonging to the user synced across devices"
+    }
+  }
+}

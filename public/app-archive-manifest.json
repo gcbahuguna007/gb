@@ -1,0 +1,22 @@
+{
+  "manifestVersion": "2.0.0",
+  "applicationName": "Jyotishacharya Ganesh Bahuguna | ज्योतिषाचार्य गणेश बहुगुणा",
+  "shortName": "ज्योतिषाचार्य गणेश बहुगुणा",
+  "archivePolicy": {
+    "standard": "PKZIP 2.0 (UTF-8 General Purpose Bit 11 + CRC-32)",
+    "zeroNestedZipsInPublic": true,
+    "supportedCompressionMethods": [0, 8],
+    "directInAppZipReading": true,
+    "directLocationZipImport": true,
+    "portableBackupZipExport": true
+  },
+  "coreModules": [
+    { "id": "astronomy", "path": "src/engine/astronomy.ts", "title": "निरयण खगोलीय गणना एवं स्पष्ट ग्रह इंजन" },
+    { "id": "shadbala", "path": "src/engine/shadbalaEngine.ts", "title": "षड्बल एवं भावबल इंजन (BPHS)" },
+    { "id": "panchang", "path": "src/engine/hinduCalendarPanchangEngine.ts", "title": "दृक् पंचांग एवं हिन्दू कैलेंडर इंजन" },
+    { "id": "matchmaking", "path": "src/engine/matchmakingEngine.ts", "title": "अष्टकूट गुण मिलान एवं दाम्पत्य इंजन" },
+    { "id": "varshphal", "path": "src/engine/varshphalEngine.ts", "title": "ताजिक वर्षफल एवं मुंथा इंजन" },
+    { "id": "kpJaimini", "path": "src/engine/kpEngine.ts", "title": "KP नक्षत्र एवं जैमिनी कारक इंजन" },
+    { "id": "zipArchive", "path": "src/engine/zipArchiveEngine.ts", "title": "यूनिवर्सल ZIP फ़ाइल रीडर एवं पोर्टेबल पैकेजर इंजन" }
+  ]
+}

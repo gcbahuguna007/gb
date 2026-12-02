@@ -1,0 +1,60 @@
+{
+  "appRuntimeMeasured": false,
+  "externalSource": "independent pyswisseph 2.10.03 houses_ex, SIDM_LAHIRI, true obliquity and GAST",
+  "caseCount": 12,
+  "sampleCount": 84,
+  "comparison": "shared ascendant geometry with independent Swiss GAST/epsilon/nutation/mean Lahiri inputs versus Swiss houses_ex sidereal output",
+  "maximumAbsoluteResidualArcseconds": 4.092726157978177e-10,
+  "thresholdArcseconds": 0.01,
+  "result": "PASS",
+  "cases": [
+    {
+      "case": "delhi-modern",
+      "maxAbsoluteResidualArcseconds": 0
+    },
+    {
+      "case": "delhi-1900",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "kathmandu",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "london-winter",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "london-summer",
+      "maxAbsoluteResidualArcseconds": 0
+    },
+    {
+      "case": "newyork-winter",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "newyork-summer",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "sydney",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "quito",
+      "maxAbsoluteResidualArcseconds": 0
+    },
+    {
+      "case": "cape-town",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "tokyo",
+      "maxAbsoluteResidualArcseconds": 4.092726157978177e-10
+    },
+    {
+      "case": "anchorage",
+      "maxAbsoluteResidualArcseconds": 0
+    }
+  ]
+}

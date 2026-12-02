@@ -1,0 +1,46 @@
+name: Phase409 BTR real multi-ayanamsha Swiss comparisons
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/engine/btrAyanamshaSensitivity.*'
+      - 'src/engine/btrEngine.ts'
+      - 'src/engine/astronomy.ts'
+      - 'src/tests/phase409Btr*'
+      - 'src/tests/fixtures/phase409_swiss_multimode_lagna.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/phase409-btr-swiss-ayanamsha.yml'
+  pull_request:
+    paths:
+      - 'src/engine/btrAyanamshaSensitivity.*'
+      - 'src/engine/btrEngine.ts'
+      - 'src/engine/astronomy.ts'
+      - 'src/tests/phase409Btr*'
+      - 'src/tests/fixtures/phase409_swiss_multimode_lagna.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/phase409-btr-swiss-ayanamsha.yml'
+permissions:
+  contents: read
+jobs:
+  independent-multimode:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Install locked packages
+        run: npm ci
+      - name: Compare actual app with Swiss 84×4 mode observations
+        run: npm run verify:phase409:btr-ayanamsha
+      - name: Upload actual runtime observations even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase409-btr-swisseph-actual-runtime
+          path: validation/PHASE409_BTR_ACTUAL_SWISS_RUNTIME_RESULT.json
+          if-no-files-found: warn

@@ -1,0 +1,294 @@
+{
+  "methodology": "Case records pre-existing; baseline shifted by ±10 min; 31 one-minute candidates; 15-minute search window; 2-minute primary recovery tolerance. No predictive claim.",
+  "swissVersion": "2.10.03",
+  "geometry": {
+    "caseCount": 2,
+    "planetsTested": 18,
+    "signMatches": 18,
+    "nadiGeometricRuleSetsPassed": 4,
+    "nadiGeometricRuleSetsTotal": 4
+  },
+  "btr": {
+    "trialCount": 4,
+    "withinTwoMinutes": 1,
+    "improved": 3,
+    "erroneousExactClaims": 0
+  },
+  "cases": [
+    {
+      "id": "barack-obama",
+      "name": "Barack Obama",
+      "birthEvidence": [
+        "https://obamawhitehouse.archives.gov/sites/default/files/rss_viewer/birth-certificate-long-form.pdf",
+        "https://www.astro.com/adbvip/adbvip_08_04.htm"
+      ],
+      "birthUTC": "1961-08-05T05:24:00Z",
+      "birthClock": "1961-08-04 19:24 (HST, UTC−10)",
+      "ninePlanetSignAgreement": true,
+      "maxLongitudeDeviationArcminutes": 0.332627,
+      "compared": [
+        {
+          "planet": "sun",
+          "swissSiderealLongitude": 109.2295776693,
+          "appSiderealLongitude": 109.22933683432984,
+          "differenceArcminutes": 0.01445,
+          "signMatches": true
+        },
+        {
+          "planet": "moon",
+          "swissSiderealLongitude": 40.039263726,
+          "appSiderealLongitude": 40.039329799988025,
+          "differenceArcminutes": 0.003964,
+          "signMatches": true
+        },
+        {
+          "planet": "mars",
+          "swissSiderealLongitude": 149.2582515849,
+          "appSiderealLongitude": 149.2584677706179,
+          "differenceArcminutes": 0.012971,
+          "signMatches": true
+        },
+        {
+          "planet": "mercury",
+          "swissSiderealLongitude": 99.0132690207,
+          "appSiderealLongitude": 99.01345809555352,
+          "differenceArcminutes": 0.011344,
+          "signMatches": true
+        },
+        {
+          "planet": "jupiter",
+          "swissSiderealLongitude": 277.5402501142,
+          "appSiderealLongitude": 277.5399200099276,
+          "differenceArcminutes": 0.019806,
+          "signMatches": true
+        },
+        {
+          "planet": "venus",
+          "swissSiderealLongitude": 68.4710254771,
+          "appSiderealLongitude": 68.47112252354165,
+          "differenceArcminutes": 0.005823,
+          "signMatches": true
+        },
+        {
+          "planet": "saturn",
+          "swissSiderealLongitude": 272.0124237991,
+          "appSiderealLongitude": 272.0122109099319,
+          "differenceArcminutes": 0.012773,
+          "signMatches": true
+        },
+        {
+          "planet": "rahu",
+          "swissSiderealLongitude": 123.9811486891,
+          "appSiderealLongitude": 123.98669247035843,
+          "differenceArcminutes": 0.332627,
+          "signMatches": true
+        },
+        {
+          "planet": "ketu",
+          "swissSiderealLongitude": 303.9811486891,
+          "appSiderealLongitude": 303.9866924703585,
+          "differenceArcminutes": 0.332627,
+          "signMatches": true
+        }
+      ],
+      "nadi": [
+        {
+          "ruleSet": "rao-hierarchy",
+          "relationCount": 25,
+          "referenceRelationCount": 25,
+          "exactGeometricAgreement": true
+        },
+        {
+          "ruleSet": "equal-trine",
+          "relationCount": 6,
+          "referenceRelationCount": 6,
+          "exactGeometricAgreement": true
+        }
+      ],
+      "nadiLifeEventPredictionValidated": false,
+      "nadiInterpretationLimitation": "BNN produces pair geometry only; no preregistered, falsifiable event forecasts exist for these cases."
+    },
+    {
+      "id": "elizabeth-ii",
+      "name": "Elizabeth II",
+      "birthEvidence": [
+        "https://www.astro.com/astro-databank/Elizabeth_II%2C_Queen_of_the_United_Kingdom",
+        "https://www.astro.com/adbvip/adbvip_04_21.htm"
+      ],
+      "birthUTC": "1926-04-21T01:40:00Z",
+      "birthClock": "1926-04-21 02:40 (BST, UTC+1)",
+      "ninePlanetSignAgreement": true,
+      "maxLongitudeDeviationArcminutes": 0.29615,
+      "compared": [
+        {
+          "planet": "sun",
+          "swissSiderealLongitude": 7.3829056779,
+          "appSiderealLongitude": 7.382858989924035,
+          "differenceArcminutes": 0.002801,
+          "signMatches": true
+        },
+        {
+          "planet": "moon",
+          "swissSiderealLongitude": 109.2985694891,
+          "appSiderealLongitude": 109.29892540937652,
+          "differenceArcminutes": 0.021355,
+          "signMatches": true
+        },
+        {
+          "planet": "mars",
+          "swissSiderealLongitude": 298.043144416,
+          "appSiderealLongitude": 298.04387665577184,
+          "differenceArcminutes": 0.043934,
+          "signMatches": true
+        },
+        {
+          "planet": "mercury",
+          "swissSiderealLongitude": 341.839069778,
+          "appSiderealLongitude": 341.8390666556603,
+          "differenceArcminutes": 0.000187,
+          "signMatches": true
+        },
+        {
+          "planet": "jupiter",
+          "swissSiderealLongitude": 299.6866663985,
+          "appSiderealLongitude": 299.686108048003,
+          "differenceArcminutes": 0.033501,
+          "signMatches": true
+        },
+        {
+          "planet": "venus",
+          "swissSiderealLongitude": 321.1330386123,
+          "appSiderealLongitude": 321.1339267348885,
+          "differenceArcminutes": 0.053287,
+          "signMatches": true
+        },
+        {
+          "planet": "saturn",
+          "swissSiderealLongitude": 211.6220293716,
+          "appSiderealLongitude": 211.62308837824818,
+          "differenceArcminutes": 0.06354,
+          "signMatches": true
+        },
+        {
+          "planet": "rahu",
+          "swissSiderealLongitude": 87.2855722967,
+          "appSiderealLongitude": 87.29050812360155,
+          "differenceArcminutes": 0.29615,
+          "signMatches": true
+        },
+        {
+          "planet": "ketu",
+          "swissSiderealLongitude": 267.2855722967,
+          "appSiderealLongitude": 267.29050812360157,
+          "differenceArcminutes": 0.29615,
+          "signMatches": true
+        }
+      ],
+      "nadi": [
+        {
+          "ruleSet": "rao-hierarchy",
+          "relationCount": 24,
+          "referenceRelationCount": 24,
+          "exactGeometricAgreement": true
+        },
+        {
+          "ruleSet": "equal-trine",
+          "relationCount": 6,
+          "referenceRelationCount": 6,
+          "exactGeometricAgreement": true
+        }
+      ],
+      "nadiLifeEventPredictionValidated": false,
+      "nadiInterpretationLimitation": "BNN produces pair geometry only; no preregistered, falsifiable event forecasts exist for these cases."
+    }
+  ],
+  "trials": [
+    {
+      "caseId": "barack-obama",
+      "shiftedInputMinutes": -10,
+      "withheldOfficialBirthUTC": "1961-08-05T05:24:00Z",
+      "inputUTC": "1961-08-05T05:14:00.000Z",
+      "suggestedUTC": "1961-08-05T05:05:00.000Z",
+      "baselineAbsoluteErrorSeconds": 600,
+      "suggestedAbsoluteErrorSeconds": 1140,
+      "recoveredWithinTwoMinutes": false,
+      "improvedVersusInput": false,
+      "score": 91.1,
+      "confidence": "moderate",
+      "exactClaimAllowed": false,
+      "eventAlignmentCount": 4,
+      "eventsEvaluated": 4,
+      "candidateCount": 31,
+      "topCandidateOffsetSeconds": -540,
+      "warnings": [
+        "शीर्ष दो संभावित समय विकल्पों (07:05:00 PM तथा 07:21:00 PM) के प्राप्तांक अत्यंत निकट हैं (91.1 बनाम 90.2)। दोनों विकल्पों का सूक्ष्म परीक्षण आवश्यक है।"
+      ]
+    },
+    {
+      "caseId": "barack-obama",
+      "shiftedInputMinutes": 10,
+      "withheldOfficialBirthUTC": "1961-08-05T05:24:00Z",
+      "inputUTC": "1961-08-05T05:34:00.000Z",
+      "suggestedUTC": "1961-08-05T05:26:00.000Z",
+      "baselineAbsoluteErrorSeconds": 600,
+      "suggestedAbsoluteErrorSeconds": 120,
+      "recoveredWithinTwoMinutes": true,
+      "improvedVersusInput": true,
+      "score": 90.1,
+      "confidence": "moderate",
+      "exactClaimAllowed": false,
+      "eventAlignmentCount": 4,
+      "eventsEvaluated": 4,
+      "candidateCount": 31,
+      "topCandidateOffsetSeconds": -480,
+      "warnings": [
+        "शीर्ष दो संभावित समय विकल्पों (07:26:00 PM तथा 07:21:00 PM) के प्राप्तांक अत्यंत निकट हैं (90.1 बनाम 89.9)। दोनों विकल्पों का सूक्ष्म परीक्षण आवश्यक है।"
+      ]
+    },
+    {
+      "caseId": "elizabeth-ii",
+      "shiftedInputMinutes": -10,
+      "withheldOfficialBirthUTC": "1926-04-21T01:40:00Z",
+      "inputUTC": "1926-04-21T01:30:00.000Z",
+      "suggestedUTC": "1926-04-21T01:43:00.000Z",
+      "baselineAbsoluteErrorSeconds": 600,
+      "suggestedAbsoluteErrorSeconds": 180,
+      "recoveredWithinTwoMinutes": false,
+      "improvedVersusInput": true,
+      "score": 90.9,
+      "confidence": "moderate",
+      "exactClaimAllowed": false,
+      "eventAlignmentCount": 5,
+      "eventsEvaluated": 5,
+      "candidateCount": 31,
+      "topCandidateOffsetSeconds": 780,
+      "warnings": [
+        "शीर्ष दो संभावित समय विकल्पों (02:43:00 AM तथा 02:38:00 AM) के प्राप्तांक अत्यंत निकट हैं (90.9 बनाम 89.1)। दोनों विकल्पों का सूक्ष्म परीक्षण आवश्यक है।",
+        "लग्न राशि-संधि (29° 31' 25\") के अत्यंत निकट है; मात्र कुछ मिनट के अंतर से जन्म लग्न बदल सकता है।"
+      ]
+    },
+    {
+      "caseId": "elizabeth-ii",
+      "shiftedInputMinutes": 10,
+      "withheldOfficialBirthUTC": "1926-04-21T01:40:00Z",
+      "inputUTC": "1926-04-21T01:50:00.000Z",
+      "suggestedUTC": "1926-04-21T01:43:00.000Z",
+      "baselineAbsoluteErrorSeconds": 600,
+      "suggestedAbsoluteErrorSeconds": 180,
+      "recoveredWithinTwoMinutes": false,
+      "improvedVersusInput": true,
+      "score": 91.2,
+      "confidence": "moderate",
+      "exactClaimAllowed": false,
+      "eventAlignmentCount": 5,
+      "eventsEvaluated": 5,
+      "candidateCount": 31,
+      "topCandidateOffsetSeconds": -420,
+      "warnings": [
+        "शीर्ष दो संभावित समय विकल्पों (02:43:00 AM तथा 02:52:00 AM) के प्राप्तांक अत्यंत निकट हैं (91.2 बनाम 90.4)। दोनों विकल्पों का सूक्ष्म परीक्षण आवश्यक है।",
+        "लग्न राशि-संधि (29° 31' 25\") के अत्यंत निकट है; मात्र कुछ मिनट के अंतर से जन्म लग्न बदल सकता है।"
+      ]
+    }
+  ],
+  "interpretation": "AA documents birth time; BTR accuracy is assessed against withheld time, while BNN geometry is not an event prediction. This small, convenience-selected sample cannot establish real-world predictive validity."
+}

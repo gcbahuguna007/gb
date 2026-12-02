@@ -1,0 +1,5306 @@
+{
+  "sourceURL": "https://github.com/aloistr/swisseph",
+  "methodURL": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+  "version": "2.10.03",
+  "ephemerisMode": "SEFLG_MOSEPH (internal Moshier, without proprietary DE441 files)",
+  "planetCount": 9,
+  "siderealModeNames": [
+    "Lahiri",
+    "Raman",
+    "KP_Old",
+    "KP_New"
+  ],
+  "licenseNotice": "Swiss Ephemeris source code is NOT bundled. A separate AGPL/professional installation is required to regenerate this limited numeric fixture.",
+  "threeDimensionalHousePositions": [
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2305448.0,
+      "armc": 280.3480540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 10.0357083932,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 4.4302826704,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 5.3582943208,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 10.326024051,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 5.4411107693,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 9.2300980158,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 7.5327139146,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 10.741703465,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 4.741703465,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2305448.0,
+      "armc": 357.5570540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 7.0165501742,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 1.4906166173,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 2.6151999639,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 7.3281674417,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 2.7465205691,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 6.3846593108,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 4.9128086882,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 7.8990796158,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 1.8990796158,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2305448.0,
+      "armc": 71.5573540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 5.2207841932,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 11.6957016367,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 12.7303978349,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 5.6000011187,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 12.7249606492,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 4.2208445466,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 2.3920667437,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.0208588476,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.0208588476,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2305448.0,
+      "armc": 280.2202540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 10.0624458874,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 4.6693333985,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 5.9199097198,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 10.5373173392,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 5.8681792414,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 8.9521873586,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 7.2093828741,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 11.0727745055,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 5.0727745055,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2305448.0,
+      "armc": 273.5480540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 10.6426067351,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 5.5372287285,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 6.922732314,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 11.5698439236,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 6.5601255427,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 9.062026164,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 7.2780232721,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 11.875317572,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 5.875317572,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2305448.0,
+      "armc": 310.3480540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 6.7931269381,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 1.6096278862,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 4.8380768168,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 6.6630120209,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 4.7667977087,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 6.7815878323,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 6.0907817965,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 9.3368410525,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 3.3368410525,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2305448.0,
+      "armc": 300.3480540488,
+      "trueObliquity": 23.4924576111,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.494730463,
+          "tropicalLatitude": -1.08003e-05,
+          "swissFractionalHouse": 6.6845208586,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 111.3802608749,
+          "tropicalLatitude": 0.8246598668,
+          "swissFractionalHouse": 12.8818079972,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 137.4020901569,
+          "tropicalLatitude": 3.8326897548,
+          "swissFractionalHouse": 7.0901274332,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 288.2852356728,
+          "tropicalLatitude": -2.1234541415,
+          "swissFractionalHouse": 6.8296786876,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 140.8637858684,
+          "tropicalLatitude": 0.9491845395,
+          "swissFractionalHouse": 5.7212292101,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 257.8455626124,
+          "tropicalLatitude": 4.87605984,
+          "swissFractionalHouse": 6.6712232381,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 207.4158949578,
+          "tropicalLatitude": 2.4434026075,
+          "swissFractionalHouse": 6.2703213105,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 300.3915784005,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.0375183945,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 120.3915784005,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.0375183945,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2360372.7604166665,
+      "armc": 330.5394200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 12.8418226669,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 6.0038678519,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 1.83330323,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 1.277173642,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 11.6983407454,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 11.4307971054,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 6.8865991875,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 8.034189963,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 2.034189963,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2360372.7604166665,
+      "armc": 47.7484200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 10.23827828,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 3.485509712,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 11.0865547948,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 10.6093209626,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 9.1646317339,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 8.8876838501,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 4.2814727019,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 5.2676293322,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 11.2676293322,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2360372.7604166665,
+      "armc": 121.7487200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 7.3983333149,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 12.6168041791,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 8.4966613358,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 7.8199416674,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 6.5103500288,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 6.312412198,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 1.5014123829,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 2.76063001,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 8.76063001,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2360372.7604166665,
+      "armc": 330.4116200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 12.1921918417,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 5.6025370268,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 12.7672065049,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 12.388050532,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 11.5330200782,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 11.3495841295,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 6.286900745,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.9529917575,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.9529917575,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2360372.7604166665,
+      "armc": 323.7394200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 12.0845023597,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 5.601071343,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 12.4584460804,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 12.1597107795,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 11.6502394426,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 11.5137820624,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 6.2050352799,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.6497494973,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.6497494973,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2360372.7604166665,
+      "armc": 0.5394200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 11.1559672332,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 4.6767922411,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 11.4166516104,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 11.2037200939,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 10.5824926373,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 10.3870605929,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 5.2506279587,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 5.6448755768,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 11.6448755768,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2360372.7604166665,
+      "armc": 350.5394200344,
+      "trueObliquity": 23.471840229,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 58.0562081614,
+          "tropicalLatitude": -0.0002752794,
+          "swissFractionalHouse": 11.147321266,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 214.4584831049,
+          "tropicalLatitude": -4.3480797669,
+          "swissFractionalHouse": 4.8144322145,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 85.9376274541,
+          "tropicalLatitude": 1.0083732828,
+          "swissFractionalHouse": 11.5833182771,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 70.7172658729,
+          "tropicalLatitude": 1.7258444216,
+          "swissFractionalHouse": 11.305253483,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 22.7812236854,
+          "tropicalLatitude": -1.1240807868,
+          "swissFractionalHouse": 10.8275952359,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 14.1408007435,
+          "tropicalLatitude": -1.1588470609,
+          "swissFractionalHouse": 10.6707292339,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 238.8607342162,
+          "tropicalLatitude": 2.2141762282,
+          "swissFractionalHouse": 5.316911902,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 271.4356710192,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 5.6837616435,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 91.4356710192,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 11.6837616435,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2397013.4479166665,
+      "armc": 332.8276978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 4.5924358889,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 7.388666507,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 5.3207548462,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 5.3749001251,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 4.9341361039,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 5.9730924316,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 11.5441377361,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.4592429777,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.4592429777,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2397013.4479166665,
+      "armc": 50.0366978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 1.9687976103,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 4.7311060534,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 2.7832880308,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 2.8626229756,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 2.3521720842,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 3.4502610479,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 9.0017317345,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 12.6137854222,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 6.6137854222,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2397013.4479166665,
+      "armc": 124.0369978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 11.6006124386,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 2.0758234366,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 12.199974224,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 12.189202442,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 11.9056794456,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 12.6328874617,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 6.4110171536,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 10.4805636543,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 4.4805636543,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2397013.4479166665,
+      "armc": 332.6998978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 4.6326352861,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 6.6688200493,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 5.2399232466,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 5.2259177217,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 4.9494611996,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 5.625559709,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 11.4440872772,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.2897528779,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.2897528779,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2397013.4479166665,
+      "armc": 326.0276978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 4.8952959765,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 6.5382392413,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 5.4030650747,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 5.3475569502,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 5.1813957442,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 5.6510197308,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 11.5977350259,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.4942874438,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.4942874438,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2397013.4479166665,
+      "armc": 2.8276978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 3.5465035416,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 5.5657545915,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 4.2857454832,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 4.3059205272,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 3.9327424935,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 4.6931245669,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 10.481956785,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.1234688412,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.1234688412,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2397013.4479166665,
+      "armc": 352.8276978488,
+      "trueObliquity": 23.4571054383,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 169.7711226203,
+          "tropicalLatitude": 0.0001614721,
+          "swissFractionalHouse": 3.915188845,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 255.2357655976,
+          "tropicalLatitude": 4.4667465533,
+          "swissFractionalHouse": 5.58474681,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 193.3557216127,
+          "tropicalLatitude": 0.4185856709,
+          "swissFractionalHouse": 4.5682471108,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 196.365510799,
+          "tropicalLatitude": -2.5780617738,
+          "swissFractionalHouse": 4.5531633405,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 180.4494002821,
+          "tropicalLatitude": 1.1041132241,
+          "swissFractionalHouse": 4.27445935,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 214.9216706347,
+          "tropicalLatitude": -1.7824237815,
+          "swissFractionalHouse": 4.8597357582,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 19.6228239494,
+          "tropicalLatitude": -2.7400965797,
+          "swissFractionalHouse": 10.7570068082,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 134.1348745956,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 12.9748809757,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 314.1348745956,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 6.9748809757,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2415021.0,
+      "armc": 280.681142876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 10.0305764708,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 9.9882471289,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 10.1634559124,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 9.2712275189,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 8.6199411144,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 10.9722841998,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 9.5637349035,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 9.2905866643,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 3.2905866643,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2415021.0,
+      "armc": 357.890142876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 7.0118995655,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 7.0045431727,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 7.1534741052,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 6.3633311134,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 5.8195876936,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 8.1627396469,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 6.6124295382,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.3636817639,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.3636817639,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2415021.0,
+      "armc": 71.890442876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 5.2137588199,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 5.1408768961,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 5.3858648019,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 4.279822979,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 3.5032196699,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 6.295987231,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 4.6372945175,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 4.3070055123,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 10.3070055123,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2415021.0,
+      "armc": 280.553342876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 10.0543392019,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 9.9888602535,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 10.2664326777,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 8.9036323623,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 8.0459430421,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 11.4062744743,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 9.3380580449,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 8.8977046889,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 2.8977046889,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2415021.0,
+      "armc": 273.881142876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 10.6266604277,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 10.4536358378,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 11.0117923482,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 8.8860569291,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 7.8327970375,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 12.3296231546,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 9.5174112567,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 8.815610086,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 2.815610086,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2415021.0,
+      "armc": 310.681142876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 6.7981714117,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 6.9735795514,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 6.7703038753,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 6.4873075832,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 6.2808697637,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 9.9283654883,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 6.6110266936,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.3776511503,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.3776511503,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2415021.0,
+      "armc": 300.681142876,
+      "trueObliquity": 23.4516550641,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.6632881017,
+          "tropicalLatitude": 7.65337e-05,
+          "swissFractionalHouse": 6.6819548974,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 279.61640818,
+          "tropicalLatitude": 1.7444347921,
+          "swissFractionalHouse": 6.6607902265,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 284.2530342935,
+          "tropicalLatitude": -0.9282384238,
+          "swissFractionalHouse": 6.7483946182,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 259.6393545924,
+          "tropicalLatitude": 1.0559142956,
+          "swissFractionalHouse": 6.3022804215,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 241.2335761736,
+          "tropicalLatitude": 0.8143999892,
+          "swissFractionalHouse": 6.1133075983,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 306.996163676,
+          "tropicalLatitude": -1.6864348815,
+          "swissFractionalHouse": 1.1528087619,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 267.7749568125,
+          "tropicalLatitude": 1.0073046313,
+          "swissFractionalHouse": 6.4485341138,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 260.2569319255,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.3119599942,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 80.2569319255,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.3119599942,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2432412.5,
+      "armc": 322.5592103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 4.0385147234,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 3.3751907374,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 2.2745550088,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 3.5757756798,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 6.808206223,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 3.8738907809,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 3.7919676817,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.1347323338,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.1347323338,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2432412.5,
+      "armc": 39.7682103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 1.2158738388,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 12.4176327206,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 11.4740308142,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 12.6754626234,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 4.2123946655,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 12.9798624521,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 12.8999673369,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 10.4980517434,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 4.4980517434,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2432412.5,
+      "armc": 113.7685103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 11.1218637836,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 10.4167575578,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 9.0542000227,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 10.6304860298,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 1.4379815808,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 10.9610258495,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 10.8693897073,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 7.7414444284,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 1.7414444284,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2432412.5,
+      "armc": 322.4314103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 4.0540927066,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 2.9903543767,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 1.2583300755,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 3.4088152819,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 6.2577893304,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 3.836816766,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 3.7250464629,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 12.4128199517,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 6.4128199517,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2432412.5,
+      "armc": 315.7592103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 4.3903867513,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 2.868602631,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 12.781678541,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 3.636509067,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 6.1981375317,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 4.1657991291,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 4.0312123851,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 12.2759603957,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 6.2759603957,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2432412.5,
+      "armc": 352.5592103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 2.4261788709,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 12.1875953641,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 11.7452147046,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 12.9131385149,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 5.2328649912,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 1.8187292337,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 1.6008991586,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 11.3337905943,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 5.3337905943,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2432412.5,
+      "armc": 342.5592103764,
+      "trueObliquity": 23.4474693402,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 141.3310739839,
+          "tropicalLatitude": 3.2443e-05,
+          "swissFractionalHouse": 2.7479338991,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 120.5657408045,
+          "tropicalLatitude": 4.4183607389,
+          "swissFractionalHouse": 12.3542620307,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 90.7287601996,
+          "tropicalLatitude": 0.2514273439,
+          "swissFractionalHouse": 11.8039441665,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 127.2110365543,
+          "tropicalLatitude": 0.8119790597,
+          "swissFractionalHouse": 12.6981588941,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 229.019168305,
+          "tropicalLatitude": 0.8500494467,
+          "swissFractionalHouse": 5.3262788992,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 135.9660825196,
+          "tropicalLatitude": 1.1200912928,
+          "swissFractionalHouse": 1.7814689249,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 133.6241374474,
+          "tropicalLatitude": 0.7517191089,
+          "swissFractionalHouse": 1.3940265993,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 58.8301137267,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 11.2752297071,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 238.8301137267,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 5.2752297071,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2451545.0,
+      "armc": 280.457072438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 10.0273771363,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 8.0665047271,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 11.6686582835,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 9.7205856949,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 1.4470241583,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 8.6478569032,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 1.943610275,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 4.860548016,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 10.860548016,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2451545.0,
+      "armc": 357.666072438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 7.0078979698,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 5.3991217455,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 9.0146513821,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 6.7144407102,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 10.8297873758,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 5.857775978,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 11.2709466446,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 2.0485900604,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 8.0485900604,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2451545.0,
+      "armc": 71.666372438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 5.2099650929,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 2.9386110842,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 6.9220053139,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 4.8473065226,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 8.2965182271,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 3.5416532189,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 8.7868510645,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 12.1433315487,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 6.1433315487,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2451545.0,
+      "armc": 280.329272438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 10.0493628449,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 7.7149379218,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 12.0661794776,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 9.5512560434,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 1.0980249248,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 8.1393220998,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 1.4924635813,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 5.2175100642,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 11.2175100642,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2451545.0,
+      "armc": 273.657072438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 10.6194473071,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 7.7661008835,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 12.6710039368,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 9.848636053,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 1.1509370212,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 8.0193055367,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 1.4707577165,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 6.0008429619,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 12.0008429619,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2451545.0,
+      "armc": 310.457072438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 6.795020901,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 6.3894750562,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 11.0300289706,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 6.3602928428,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 12.0067314989,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 6.375142358,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 12.2073358445,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.6750027068,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.6750027068,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2451545.0,
+      "armc": 300.457072438,
+      "trueObliquity": 23.4376767161,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 280.3689196753,
+          "tropicalLatitude": 0.0002323265,
+          "swissFractionalHouse": 6.6803552302,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 223.3237754384,
+          "tropicalLatitude": 5.170815469,
+          "swissFractionalHouse": 6.5092024189,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 327.9633133185,
+          "tropicalLatitude": -1.0677829483,
+          "swissFractionalHouse": 11.8055869406,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 271.8892750075,
+          "tropicalLatitude": -0.9948251819,
+          "swissFractionalHouse": 6.5269595095,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 25.2530303094,
+          "tropicalLatitude": -1.2621728355,
+          "swissFractionalHouse": 12.1847826043,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 241.5657983262,
+          "tropicalLatitude": 2.0663479909,
+          "swissFractionalHouse": 6.290530895,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 40.395638956,
+          "tropicalLatitude": -2.4448225546,
+          "swissFractionalHouse": 12.3051257811,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 123.9528954131,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 5.0765932999,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 303.9528954131,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 11.0765932999,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2461351.7708333335,
+      "armc": 143.9804929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 12.6138436319,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 11.8089853206,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 10.0228888838,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 12.4224491339,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 10.1194670101,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 11.8932607757,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 5.5086482212,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 4.1622019295,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 10.1622019295,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2461351.7708333335,
+      "armc": 221.1894929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 10.0447752096,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 9.1733530202,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 7.6798591898,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 9.8344938153,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 7.7398814781,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 9.2637349188,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 2.9279967029,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.763229074,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.763229074,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2461351.7708333335,
+      "armc": 295.1897929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 7.844508512,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 7.0419560475,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 4.8753145834,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 7.6343971949,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 4.9759071833,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 7.1220744672,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 12.4883815233,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 11.0234409551,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 5.0234409551,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2461351.7708333335,
+      "armc": 143.8526929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 1.2718365548,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 12.1969865751,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 10.0220119461,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 1.0278087753,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 10.1030531133,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 12.3051642977,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 5.5360911357,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 4.1408290124,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 10.1408290124,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2461351.7708333335,
+      "armc": 137.1804929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 1.6947297377,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 12.7718792525,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 10.1834733116,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 1.4410053344,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 10.2648630247,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 12.9001519924,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 5.7753934091,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 4.3044685579,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 10.3044685579,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2461351.7708333335,
+      "armc": 173.9804929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 12.9523128556,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 11.1895625621,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 9.3213575194,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 12.2751744021,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 9.3579760439,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 11.3217391808,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 4.5226744339,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.3721277753,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.3721277753,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2461351.7708333335,
+      "armc": 163.9804929525,
+      "trueObliquity": 23.4379133741,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 224.8591575857,
+          "tropicalLatitude": -8.90306e-05,
+          "swissFractionalHouse": 1.4568707966,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 201.444010224,
+          "tropicalLatitude": -4.0987700649,
+          "swissFractionalHouse": 11.9143669093,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 141.7132180488,
+          "tropicalLatitude": 1.7347230183,
+          "swissFractionalHouse": 9.5906621377,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 218.8648710121,
+          "tropicalLatitude": 0.5309349497,
+          "swissFractionalHouse": 1.128772672,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 145.0383785775,
+          "tropicalLatitude": 0.7118676069,
+          "swissFractionalHouse": 9.6286602293,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 203.7924905167,
+          "tropicalLatitude": -3.3029477749,
+          "swissFractionalHouse": 12.0753704799,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 8.9144397218,
+          "tropicalLatitude": -2.6688795701,
+          "swissFractionalHouse": 4.8707024975,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 326.6201409752,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 3.6454053997,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 146.6201409752,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 9.6454053997,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "Equator",
+      "geographicLatitude": 0.0,
+      "geographicLongitude": 0.0,
+      "jdUT": 2488433.875,
+      "armc": 234.8851362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 11.5232245087,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 11.7233203994,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 10.5757128774,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 12.166283252,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 9.6621113458,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 10.9905724134,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 9.3492137978,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.241326902,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.241326902,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "New Delhi",
+      "geographicLatitude": 28.6139,
+      "geographicLongitude": 77.209,
+      "jdUT": 2488433.875,
+      "armc": 312.0941362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 8.7652457625,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 8.9717649797,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 7.6617600621,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 9.5234601407,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 6.8099591249,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 8.1402082536,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 6.5908199122,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 10.7183406706,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 4.7183406706,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "Sydney",
+      "geographicLatitude": -33.8688,
+      "geographicLongitude": 151.2093,
+      "jdUT": 2488433.875,
+      "armc": 26.0944362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 7.0309436543,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 7.2684022368,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 5.8722063715,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 7.5632605808,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 4.7083673303,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 6.3898961757,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 4.3386485966,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 8.3447530564,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 2.3447530564,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "London",
+      "geographicLatitude": 51.5074,
+      "geographicLongitude": -0.1278,
+      "jdUT": 2488433.875,
+      "armc": 234.7573362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 12.3861689324,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 1.0013961793,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 10.8921820817,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 1.1612824242,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 9.5651895059,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 11.5508653204,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 9.224869683,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.6336623257,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.6336623257,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "Faroe Islands",
+      "geographicLatitude": 62.0,
+      "geographicLongitude": -6.8,
+      "jdUT": 2488433.875,
+      "armc": 228.0851362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 1.3295059985,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 1.6894041409,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 11.8699719512,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 1.7010765844,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 9.8264676951,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 12.9595651062,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 9.4331023461,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.9725492709,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.9725492709,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "Near polar circle",
+      "geographicLatitude": 65.9,
+      "geographicLongitude": 30.0,
+      "jdUT": 2488433.875,
+      "armc": 264.8851362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 12.6483954037,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 1.3616601951,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 8.2453807422,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 1.2448265701,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 7.6178609293,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 9.9537853267,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 7.6318335389,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.1070012444,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.1070012444,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "place": "Beyond polar circle",
+      "geographicLatitude": 70.0,
+      "geographicLongitude": 20.0,
+      "jdUT": 2488433.875,
+      "armc": 254.8851362989,
+      "trueObliquity": 23.4281975917,
+      "planets": [
+        {
+          "planet": "sun",
+          "tropicalLongitude": 279.7268794637,
+          "tropicalLatitude": -2.15196e-05,
+          "swissFractionalHouse": 1.4282789164,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "moon",
+          "tropicalLongitude": 284.8692815653,
+          "tropicalLatitude": -3.62644448,
+          "swissFractionalHouse": 1.5283268618,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mars",
+          "tropicalLongitude": 253.562383922,
+          "tropicalLatitude": -0.1437002712,
+          "swissFractionalHouse": 6.9545231007,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "mercury",
+          "tropicalLongitude": 297.411863314,
+          "tropicalLatitude": -1.8799882052,
+          "swissFractionalHouse": 1.749808288,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "jupiter",
+          "tropicalLongitude": 226.9012844647,
+          "tropicalLatitude": 1.0523663176,
+          "swissFractionalHouse": 7.6608576483,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "venus",
+          "tropicalLongitude": 265.0325793008,
+          "tropicalLatitude": 0.3314572088,
+          "swissFractionalHouse": 1.1619528688,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "saturn",
+          "tropicalLongitude": 216.9084309676,
+          "tropicalLatitude": 2.3630236201,
+          "swissFractionalHouse": 7.872694061,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "rahu",
+          "tropicalLongitude": 330.0392370204,
+          "tropicalLatitude": 0.0,
+          "swissFractionalHouse": 1.5103185917,
+          "ephemerisReturnFlag": 260
+        },
+        {
+          "planet": "ketu",
+          "tropicalLongitude": 150.0392370204,
+          "tropicalLatitude": -0.0,
+          "swissFractionalHouse": 7.5103185917,
+          "ephemerisReturnFlag": 260
+        }
+      ]
+    }
+  ],
+  "historicalAyanamsha": [
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "jdUT": 2305448.0,
+      "mode": "Lahiri",
+      "swissDegrees": 18.274566928,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "jdUT": 2305448.0,
+      "mode": "Raman",
+      "swissDegrees": 16.8282646098,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "jdUT": 2305448.0,
+      "mode": "KP_Old",
+      "swissDegrees": 18.1777136098,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1600-01-01T12:00:00Z",
+      "jdUT": 2305448.0,
+      "mode": "KP_New",
+      "swissDegrees": 18.1978485773,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "jdUT": 2360372.7604166665,
+      "mode": "Lahiri",
+      "swissDegrees": 20.3721498995,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "jdUT": 2360372.7604166665,
+      "mode": "Raman",
+      "swissDegrees": 18.9258480802,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "jdUT": 2360372.7604166665,
+      "mode": "KP_Old",
+      "swissDegrees": 20.2752970802,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1750-05-19T06:15:00Z",
+      "jdUT": 2360372.7604166665,
+      "mode": "KP_New",
+      "swissDegrees": 20.2954319915,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "jdUT": 2397013.4479166665,
+      "mode": "Lahiri",
+      "swissDegrees": 21.7722335705,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "jdUT": 2397013.4479166665,
+      "mode": "Raman",
+      "swissDegrees": 20.3259320037,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "jdUT": 2397013.4479166665,
+      "mode": "KP_Old",
+      "swissDegrees": 21.6753810037,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1850-09-12T22:45:00Z",
+      "jdUT": 2397013.4479166665,
+      "mode": "KP_New",
+      "swissDegrees": 21.6955133932,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "jdUT": 2415021.0,
+      "mode": "Lahiri",
+      "swissDegrees": 22.4605497063,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "jdUT": 2415021.0,
+      "mode": "Raman",
+      "swissDegrees": 21.0142482395,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "jdUT": 2415021.0,
+      "mode": "KP_Old",
+      "swissDegrees": 22.3636972395,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "jdUT": 2415021.0,
+      "mode": "KP_New",
+      "swissDegrees": 22.3838276587,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "mode": "Lahiri",
+      "swissDegrees": 23.1254597371,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "mode": "Raman",
+      "swissDegrees": 21.6791583517,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "mode": "KP_Old",
+      "swissDegrees": 23.0286073517,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "jdUT": 2432412.5,
+      "mode": "KP_New",
+      "swissDegrees": 23.0487354107,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "jdUT": 2451545.0,
+      "mode": "Lahiri",
+      "swissDegrees": 23.8570923537,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "jdUT": 2451545.0,
+      "mode": "Raman",
+      "swissDegrees": 22.4107910403,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "jdUT": 2451545.0,
+      "mode": "KP_Old",
+      "swissDegrees": 23.7602400403,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "jdUT": 2451545.0,
+      "mode": "KP_New",
+      "swissDegrees": 23.7803649849,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "jdUT": 2461351.7708333335,
+      "mode": "Lahiri",
+      "swissDegrees": 24.2321715758,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "jdUT": 2461351.7708333335,
+      "mode": "Raman",
+      "swissDegrees": 22.7858702923,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "jdUT": 2461351.7708333335,
+      "mode": "KP_Old",
+      "swissDegrees": 24.1353192923,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2026-11-07T06:30:00Z",
+      "jdUT": 2461351.7708333335,
+      "mode": "KP_New",
+      "swissDegrees": 24.1554424306,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "jdUT": 2488433.875,
+      "mode": "Lahiri",
+      "swissDegrees": 25.2682098459,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "jdUT": 2488433.875,
+      "mode": "Raman",
+      "swissDegrees": 23.8219086196,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "jdUT": 2488433.875,
+      "mode": "KP_Old",
+      "swissDegrees": 25.1713576196,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2100-12-31T09:00:00Z",
+      "jdUT": 2488433.875,
+      "mode": "KP_New",
+      "swissDegrees": 25.1914750335,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1605-07-19T18:27:00Z",
+      "jdUT": 2307474.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 18.3519257309,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1605-07-19T18:27:00Z",
+      "jdUT": 2307474.26875,
+      "mode": "Raman",
+      "swissDegrees": 16.9056234336,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1605-07-19T18:27:00Z",
+      "jdUT": 2307474.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 18.2550724336,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1605-07-19T18:27:00Z",
+      "jdUT": 2307474.26875,
+      "mode": "KP_New",
+      "swissDegrees": 18.2752074779,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1625-07-19T18:27:00Z",
+      "jdUT": 2314779.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 18.6308313748,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1625-07-19T18:27:00Z",
+      "jdUT": 2314779.26875,
+      "mode": "Raman",
+      "swissDegrees": 17.1845291513,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1625-07-19T18:27:00Z",
+      "jdUT": 2314779.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 18.5339781513,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1625-07-19T18:27:00Z",
+      "jdUT": 2314779.26875,
+      "mode": "KP_New",
+      "swissDegrees": 18.5541134228,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1645-07-19T18:27:00Z",
+      "jdUT": 2322084.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 18.9097615432,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1645-07-19T18:27:00Z",
+      "jdUT": 2322084.26875,
+      "mode": "Raman",
+      "swissDegrees": 17.4634593911,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1645-07-19T18:27:00Z",
+      "jdUT": 2322084.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 18.8129083911,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1645-07-19T18:27:00Z",
+      "jdUT": 2322084.26875,
+      "mode": "KP_New",
+      "swissDegrees": 18.8330438113,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1665-07-19T18:27:00Z",
+      "jdUT": 2329389.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 19.1887162391,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1665-07-19T18:27:00Z",
+      "jdUT": 2329389.26875,
+      "mode": "Raman",
+      "swissDegrees": 17.7424141559,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1665-07-19T18:27:00Z",
+      "jdUT": 2329389.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 19.0918631559,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1665-07-19T18:27:00Z",
+      "jdUT": 2329389.26875,
+      "mode": "KP_New",
+      "swissDegrees": 19.1119986462,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1685-07-19T18:27:00Z",
+      "jdUT": 2336694.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 19.4676954672,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1685-07-19T18:27:00Z",
+      "jdUT": 2336694.26875,
+      "mode": "Raman",
+      "swissDegrees": 18.0213934503,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1685-07-19T18:27:00Z",
+      "jdUT": 2336694.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 19.3708424503,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1685-07-19T18:27:00Z",
+      "jdUT": 2336694.26875,
+      "mode": "KP_New",
+      "swissDegrees": 19.3909779319,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1705-07-19T18:27:00Z",
+      "jdUT": 2343998.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 19.7466610372,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1705-07-19T18:27:00Z",
+      "jdUT": 2343998.26875,
+      "mode": "Raman",
+      "swissDegrees": 18.3003590841,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1705-07-19T18:27:00Z",
+      "jdUT": 2343998.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 19.6498080841,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1705-07-19T18:27:00Z",
+      "jdUT": 2343998.26875,
+      "mode": "KP_New",
+      "swissDegrees": 19.6699434783,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1725-07-19T18:27:00Z",
+      "jdUT": 2351303.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 20.025689341,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1725-07-19T18:27:00Z",
+      "jdUT": 2351303.26875,
+      "mode": "Raman",
+      "swissDegrees": 18.5793874492,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1725-07-19T18:27:00Z",
+      "jdUT": 2351303.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 19.9288364492,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1725-07-19T18:27:00Z",
+      "jdUT": 2351303.26875,
+      "mode": "KP_New",
+      "swissDegrees": 19.948971677,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1745-07-19T18:27:00Z",
+      "jdUT": 2358608.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 20.3047421904,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1745-07-19T18:27:00Z",
+      "jdUT": 2358608.26875,
+      "mode": "Raman",
+      "swissDegrees": 18.8584403574,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1745-07-19T18:27:00Z",
+      "jdUT": 2358608.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 20.2078893574,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1745-07-19T18:27:00Z",
+      "jdUT": 2358608.26875,
+      "mode": "KP_New",
+      "swissDegrees": 20.2280243398,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1765-07-19T18:27:00Z",
+      "jdUT": 2365913.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 20.5838195868,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1765-07-19T18:27:00Z",
+      "jdUT": 2365913.26875,
+      "mode": "Raman",
+      "swissDegrees": 19.1375178099,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1765-07-19T18:27:00Z",
+      "jdUT": 2365913.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 20.4869668099,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1765-07-19T18:27:00Z",
+      "jdUT": 2365913.26875,
+      "mode": "KP_New",
+      "swissDegrees": 20.5071014678,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1785-07-19T18:27:00Z",
+      "jdUT": 2373218.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 20.8629215311,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1785-07-19T18:27:00Z",
+      "jdUT": 2373218.26875,
+      "mode": "Raman",
+      "swissDegrees": 19.4166198078,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1785-07-19T18:27:00Z",
+      "jdUT": 2373218.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 20.7660688078,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1785-07-19T18:27:00Z",
+      "jdUT": 2373218.26875,
+      "mode": "KP_New",
+      "swissDegrees": 20.786203062,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1805-07-19T18:27:00Z",
+      "jdUT": 2380522.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 21.1420098122,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1805-07-19T18:27:00Z",
+      "jdUT": 2380522.26875,
+      "mode": "Raman",
+      "swissDegrees": 19.6957081399,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1805-07-19T18:27:00Z",
+      "jdUT": 2380522.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 21.0451571399,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1805-07-19T18:27:00Z",
+      "jdUT": 2380522.26875,
+      "mode": "KP_New",
+      "swissDegrees": 21.0652909112,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1825-07-19T18:27:00Z",
+      "jdUT": 2387827.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 21.4211608587,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1825-07-19T18:27:00Z",
+      "jdUT": 2387827.26875,
+      "mode": "Raman",
+      "swissDegrees": 19.9748592347,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1825-07-19T18:27:00Z",
+      "jdUT": 2387827.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 21.3243082347,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1825-07-19T18:27:00Z",
+      "jdUT": 2387827.26875,
+      "mode": "KP_New",
+      "swissDegrees": 21.3444414438,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1845-07-19T18:27:00Z",
+      "jdUT": 2395132.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 21.700336461,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1845-07-19T18:27:00Z",
+      "jdUT": 2395132.26875,
+      "mode": "Raman",
+      "swissDegrees": 20.2540348828,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1845-07-19T18:27:00Z",
+      "jdUT": 2395132.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 21.6034838828,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1845-07-19T18:27:00Z",
+      "jdUT": 2395132.26875,
+      "mode": "KP_New",
+      "swissDegrees": 21.6236164504,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1865-07-19T18:27:00Z",
+      "jdUT": 2402437.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 21.9795366253,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1865-07-19T18:27:00Z",
+      "jdUT": 2402437.26875,
+      "mode": "Raman",
+      "swissDegrees": 20.5332350903,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1865-07-19T18:27:00Z",
+      "jdUT": 2402437.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 21.8826840903,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1865-07-19T18:27:00Z",
+      "jdUT": 2402437.26875,
+      "mode": "KP_New",
+      "swissDegrees": 21.9028159371,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1885-07-19T18:27:00Z",
+      "jdUT": 2409742.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 22.2587613459,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1885-07-19T18:27:00Z",
+      "jdUT": 2409742.26875,
+      "mode": "Raman",
+      "swissDegrees": 20.8124598514,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1885-07-19T18:27:00Z",
+      "jdUT": 2409742.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 22.1619088514,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1885-07-19T18:27:00Z",
+      "jdUT": 2409742.26875,
+      "mode": "KP_New",
+      "swissDegrees": 22.1820398981,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1905-07-19T18:27:00Z",
+      "jdUT": 2417046.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 22.5379724106,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1905-07-19T18:27:00Z",
+      "jdUT": 2417046.26875,
+      "mode": "Raman",
+      "swissDegrees": 21.091670954,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1905-07-19T18:27:00Z",
+      "jdUT": 2417046.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 22.441119954,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1905-07-19T18:27:00Z",
+      "jdUT": 2417046.26875,
+      "mode": "KP_New",
+      "swissDegrees": 22.4612501214,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1925-07-19T18:27:00Z",
+      "jdUT": 2424351.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 22.817246269,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1925-07-19T18:27:00Z",
+      "jdUT": 2424351.26875,
+      "mode": "Raman",
+      "swissDegrees": 21.3709448477,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1925-07-19T18:27:00Z",
+      "jdUT": 2424351.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 22.7203938477,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1925-07-19T18:27:00Z",
+      "jdUT": 2424351.26875,
+      "mode": "KP_New",
+      "swissDegrees": 22.7405230565,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1945-07-19T18:27:00Z",
+      "jdUT": 2431656.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 23.0965446867,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1945-07-19T18:27:00Z",
+      "jdUT": 2431656.26875,
+      "mode": "Raman",
+      "swissDegrees": 21.650243298,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1945-07-19T18:27:00Z",
+      "jdUT": 2431656.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 22.999692298,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1945-07-19T18:27:00Z",
+      "jdUT": 2431656.26875,
+      "mode": "KP_New",
+      "swissDegrees": 23.019820469,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1965-07-19T18:27:00Z",
+      "jdUT": 2438961.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 23.3758676735,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1965-07-19T18:27:00Z",
+      "jdUT": 2438961.26875,
+      "mode": "Raman",
+      "swissDegrees": 21.9295663147,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1965-07-19T18:27:00Z",
+      "jdUT": 2438961.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 23.2790153147,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1965-07-19T18:27:00Z",
+      "jdUT": 2438961.26875,
+      "mode": "KP_New",
+      "swissDegrees": 23.2991423688,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1985-07-19T18:27:00Z",
+      "jdUT": 2446266.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 23.655215232,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1985-07-19T18:27:00Z",
+      "jdUT": 2446266.26875,
+      "mode": "Raman",
+      "swissDegrees": 22.2089139005,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1985-07-19T18:27:00Z",
+      "jdUT": 2446266.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 23.5583629005,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "1985-07-19T18:27:00Z",
+      "jdUT": 2446266.26875,
+      "mode": "KP_New",
+      "swissDegrees": 23.5784887586,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2005-07-19T18:27:00Z",
+      "jdUT": 2453571.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 23.9345873547,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2005-07-19T18:27:00Z",
+      "jdUT": 2453571.26875,
+      "mode": "Raman",
+      "swissDegrees": 22.4882860479,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2005-07-19T18:27:00Z",
+      "jdUT": 2453571.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 23.8377350479,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2005-07-19T18:27:00Z",
+      "jdUT": 2453571.26875,
+      "mode": "KP_New",
+      "swissDegrees": 23.8578596309,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2025-07-19T18:27:00Z",
+      "jdUT": 2460876.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 24.213984043,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2025-07-19T18:27:00Z",
+      "jdUT": 2460876.26875,
+      "mode": "Raman",
+      "swissDegrees": 22.7676827581,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2025-07-19T18:27:00Z",
+      "jdUT": 2460876.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 24.1171317581,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2025-07-19T18:27:00Z",
+      "jdUT": 2460876.26875,
+      "mode": "KP_New",
+      "swissDegrees": 24.1372549873,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2045-07-19T18:27:00Z",
+      "jdUT": 2468181.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 24.4934052995,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2045-07-19T18:27:00Z",
+      "jdUT": 2468181.26875,
+      "mode": "Raman",
+      "swissDegrees": 23.0471040338,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2045-07-19T18:27:00Z",
+      "jdUT": 2468181.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 24.3965530338,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2045-07-19T18:27:00Z",
+      "jdUT": 2468181.26875,
+      "mode": "KP_New",
+      "swissDegrees": 24.4166748303,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2065-07-19T18:27:00Z",
+      "jdUT": 2475486.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 24.7728511246,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2065-07-19T18:27:00Z",
+      "jdUT": 2475486.26875,
+      "mode": "Raman",
+      "swissDegrees": 23.3265498756,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2065-07-19T18:27:00Z",
+      "jdUT": 2475486.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 24.6759988756,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2065-07-19T18:27:00Z",
+      "jdUT": 2475486.26875,
+      "mode": "KP_New",
+      "swissDegrees": 24.6961191608,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2085-07-19T18:27:00Z",
+      "jdUT": 2482791.26875,
+      "mode": "Lahiri",
+      "swissDegrees": 25.0523215177,
+      "siderealModeId": 1,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2085-07-19T18:27:00Z",
+      "jdUT": 2482791.26875,
+      "mode": "Raman",
+      "swissDegrees": 23.6060202825,
+      "siderealModeId": 3,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2085-07-19T18:27:00Z",
+      "jdUT": 2482791.26875,
+      "mode": "KP_Old",
+      "swissDegrees": 24.9554692825,
+      "siderealModeId": 5,
+      "returnFlag": 68
+    },
+    {
+      "utc": "2085-07-19T18:27:00Z",
+      "jdUT": 2482791.26875,
+      "mode": "KP_New",
+      "swissDegrees": 24.975587978,
+      "siderealModeId": 45,
+      "returnFlag": 68
+    }
+  ],
+  "publicCaseBirthPositions": [
+    {
+      "caseId": "barack-obama",
+      "utc": "1961-08-05T05:24:00Z",
+      "siderealMode": "Lahiri",
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 109.2295776693
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 40.039263726
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 149.2582515849
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 99.0132690207
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 277.5402501142
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 68.4710254771
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 272.0124237991
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 123.9811486891
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 303.9811486891
+        }
+      ]
+    },
+    {
+      "caseId": "elizabeth-ii",
+      "utc": "1926-04-21T01:40:00Z",
+      "siderealMode": "Lahiri",
+      "planets": [
+        {
+          "id": "sun",
+          "siderealLongitude": 7.3829056779
+        },
+        {
+          "id": "moon",
+          "siderealLongitude": 109.2985694891
+        },
+        {
+          "id": "mars",
+          "siderealLongitude": 298.043144416
+        },
+        {
+          "id": "mercury",
+          "siderealLongitude": 341.839069778
+        },
+        {
+          "id": "jupiter",
+          "siderealLongitude": 299.6866663985
+        },
+        {
+          "id": "venus",
+          "siderealLongitude": 321.1330386123
+        },
+        {
+          "id": "saturn",
+          "siderealLongitude": 211.6220293716
+        },
+        {
+          "id": "rahu",
+          "siderealLongitude": 87.2855722967
+        },
+        {
+          "id": "ketu",
+          "siderealLongitude": 267.2855722967
+        }
+      ]
+    }
+  ]
+}

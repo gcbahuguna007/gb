@@ -1,0 +1,2651 @@
+{
+  "containsPersonalData": false,
+  "count": 132,
+  "engine": "pyswisseph MOSEPH + sidereal Lahiri",
+  "format": "jgb-stage2-independent-swiss-reference-v1",
+  "licenseNote": "Numerical references only; external Swiss library and ephemeris not included.",
+  "samples": [
+    {
+      "id": "SWISS_1800_Delhi",
+      "lagnaLongitudeSidereal": 234.591435109,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 63.4647666,
+        "ketu_mean": 192.181412422,
+        "ketu_true": 193.119280734,
+        "mars": 223.273598713,
+        "mercury": 247.281322784,
+        "moon": 327.405149148,
+        "rahu_mean": 12.181412422,
+        "rahu_true": 13.119280734,
+        "saturn": 107.736956327,
+        "sun": 259.36712241,
+        "venus": 212.565038403
+      },
+      "utc": "1800-01-01T00:00:00Z"
+    },
+    {
+      "id": "SWISS_1800_London",
+      "lagnaLongitudeSidereal": 39.211588684,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 60.488842947,
+        "ketu_mean": 190.355205431,
+        "ketu_true": 189.863909301,
+        "mars": 247.499270831,
+        "mercury": 275.200259208,
+        "moon": 52.636015579,
+        "rahu_mean": 10.355205431,
+        "rahu_true": 9.863909301,
+        "saturn": 105.050325468,
+        "sun": 294.421844051,
+        "venus": 250.994690248
+      },
+      "utc": "1800-02-04T11:05:00Z"
+    },
+    {
+      "id": "SWISS_1800_New_York",
+      "lagnaLongitudeSidereal": 138.246796847,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 60.998877042,
+        "ketu_mean": 188.687975052,
+        "ketu_true": 187.232630167,
+        "mars": 270.099760983,
+        "mercury": 328.987885987,
+        "moon": 103.748251748,
+        "rahu_mean": 8.687975052,
+        "rahu_true": 7.232630167,
+        "saturn": 102.939146296,
+        "sun": 326.082623749,
+        "venus": 288.237602374
+      },
+      "utc": "1800-03-07T22:10:00Z"
+    },
+    {
+      "id": "SWISS_1800_Sydney",
+      "lagnaLongitudeSidereal": 212.816381995,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 64.711264311,
+        "ketu_mean": 186.914760271,
+        "ketu_true": 186.440018718,
+        "mars": 294.498739817,
+        "mercury": 10.897604768,
+        "moon": 189.011584304,
+        "rahu_mean": 6.914760271,
+        "rahu_true": 6.440018718,
+        "saturn": 102.288584604,
+        "sun": 359.185340464,
+        "venus": 328.616064242
+      },
+      "utc": "1800-04-10T09:15:00Z"
+    },
+    {
+      "id": "SWISS_1800_Tokyo",
+      "lagnaLongitudeSidereal": 42.891880882,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 70.638441157,
+        "ketu_mean": 185.141545492,
+        "ketu_true": 186.212615766,
+        "mars": 318.942184929,
+        "mercury": 6.283484904,
+        "moon": 278.45511662,
+        "rahu_mean": 5.141545492,
+        "rahu_true": 6.212615766,
+        "saturn": 103.609416578,
+        "sun": 31.683613107,
+        "venus": 9.264214205
+      },
+      "utc": "1800-05-13T20:20:00Z"
+    },
+    {
+      "id": "SWISS_1800_Kathmandu",
+      "lagnaLongitudeSidereal": 168.594800182,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 77.764642379,
+        "ketu_mean": 183.368330717,
+        "ketu_true": 184.82633022,
+        "mars": 342.785807182,
+        "mercury": 60.025624765,
+        "moon": 358.041109669,
+        "rahu_mean": 3.368330717,
+        "rahu_true": 4.82633022,
+        "saturn": 106.538924456,
+        "sun": 63.744637703,
+        "venus": 50.053891641
+      },
+      "utc": "1800-06-16T07:25:00Z"
+    },
+    {
+      "id": "SWISS_1800_Cape_Town",
+      "lagnaLongitudeSidereal": 308.088396598,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 85.279215006,
+        "ketu_mean": 181.595115944,
+        "ketu_true": 181.696405023,
+        "mars": 4.889106015,
+        "mercury": 121.414724079,
+        "moon": 71.514988778,
+        "rahu_mean": 1.595115944,
+        "rahu_true": 1.696405023,
+        "saturn": 110.46249675,
+        "sun": 95.655737089,
+        "venus": 91.071151686
+      },
+      "utc": "1800-07-19T18:30:00Z"
+    },
+    {
+      "id": "SWISS_1800_Santiago",
+      "lagnaLongitudeSidereal": 40.177689746,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 92.460592303,
+        "ketu_mean": 179.821901175,
+        "ketu_true": 178.361409073,
+        "mars": 23.172574823,
+        "mercury": 132.297772014,
+        "moon": 149.884171555,
+        "rahu_mean": 359.821901175,
+        "rahu_true": 358.361409073,
+        "saturn": 114.731555009,
+        "sun": 127.742802857,
+        "venus": 132.388130623
+      },
+      "utc": "1800-08-22T05:35:00Z"
+    },
+    {
+      "id": "SWISS_1800_Nairobi",
+      "lagnaLongitudeSidereal": 336.135290129,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 94.516172083,
+        "ketu_mean": 179.267507059,
+        "ketu_true": 177.98422112,
+        "mars": 27.527203384,
+        "mercury": 124.879192837,
+        "moon": 296.554983437,
+        "rahu_mean": 359.267507059,
+        "rahu_true": 357.98422112,
+        "saturn": 116.033854978,
+        "sun": 137.85751984,
+        "venus": 145.356000918
+      },
+      "utc": "1800-09-01T16:40:00Z"
+    },
+    {
+      "id": "SWISS_1800_Auckland",
+      "lagnaLongitudeSidereal": 317.280487886,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 99.891098049,
+        "ketu_mean": 177.547284496,
+        "ketu_true": 177.341544458,
+        "mars": 33.950908226,
+        "mercury": 167.653966578,
+        "moon": 4.168565045,
+        "rahu_mean": 357.547284496,
+        "rahu_true": 357.341544458,
+        "saturn": 119.656122017,
+        "sun": 169.593800728,
+        "venus": 185.660502074
+      },
+      "utc": "1800-10-04T03:45:00Z"
+    },
+    {
+      "id": "SWISS_1800_Rome",
+      "lagnaLongitudeSidereal": 359.231402893,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 103.080994747,
+        "ketu_mean": 175.721077532,
+        "ketu_true": 177.024491039,
+        "mars": 25.864696301,
+        "mercury": 222.019836925,
+        "moon": 89.999970015,
+        "rahu_mean": 355.721077532,
+        "rahu_true": 357.024491039,
+        "saturn": 122.251798805,
+        "sun": 203.924818737,
+        "venus": 228.437029702
+      },
+      "utc": "1800-11-07T14:50:00Z"
+    },
+    {
+      "id": "SWISS_1800_Singapore",
+      "lagnaLongitudeSidereal": 277.421631755,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 102.788262396,
+        "ketu_mean": 174.000854974,
+        "ketu_true": 175.24645134,
+        "mars": 18.397581459,
+        "mercury": 238.515217267,
+        "moon": 154.132710871,
+        "rahu_mean": 354.000854974,
+        "rahu_true": 355.24645134,
+        "saturn": 122.926075811,
+        "sun": 236.771908034,
+        "venus": 268.585831928
+      },
+      "utc": "1800-12-10T01:55:00Z"
+    },
+    {
+      "id": "SWISS_1850_Delhi",
+      "lagnaLongitudeSidereal": 40.766547456,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 150.212589511,
+        "ketu_mean": 302.673558077,
+        "ketu_true": 302.036102996,
+        "mars": 56.764398427,
+        "mercury": 301.165212341,
+        "moon": 193.698008063,
+        "rahu_mean": 122.673558077,
+        "rahu_true": 122.036102996,
+        "saturn": 342.549674613,
+        "sun": 292.406890889,
+        "venus": 285.63399525
+      },
+      "utc": "1850-02-03T07:13:00Z"
+    },
+    {
+      "id": "SWISS_1850_London",
+      "lagnaLongitudeSidereal": 150.126559573,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 146.689507133,
+        "ketu_mean": 301.006329168,
+        "ketu_true": 301.796287103,
+        "mars": 64.87059771,
+        "mercury": 296.821509877,
+        "moon": 244.247848117,
+        "rahu_mean": 121.006329168,
+        "rahu_true": 121.796287103,
+        "saturn": 345.977304015,
+        "sun": 324.095378887,
+        "venus": 325.006191033
+      },
+      "utc": "1850-03-06T18:18:00Z"
+    },
+    {
+      "id": "SWISS_1850_New_York",
+      "lagnaLongitudeSidereal": 250.012733269,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 142.770003106,
+        "ketu_mean": 299.233115949,
+        "ketu_true": 300.585543053,
+        "mars": 79.398043606,
+        "mercury": 347.962250624,
+        "moon": 317.576342104,
+        "rahu_mean": 119.233115949,
+        "rahu_true": 120.585543053,
+        "saturn": 350.13102061,
+        "sun": 357.238604829,
+        "venus": 6.588600477
+      },
+      "utc": "1850-04-09T05:23:00Z"
+    },
+    {
+      "id": "SWISS_1850_Sydney",
+      "lagnaLongitudeSidereal": 336.796054995,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 141.348844803,
+        "ketu_mean": 297.459902733,
+        "ketu_true": 297.121950081,
+        "mars": 96.821207517,
+        "mercury": 51.291975481,
+        "moon": 39.444418605,
+        "rahu_mean": 117.459902733,
+        "rahu_true": 117.121950081,
+        "saturn": 354.121348335,
+        "sun": 29.774103009,
+        "venus": 47.759138582
+      },
+      "utc": "1850-05-12T16:28:00Z"
+    },
+    {
+      "id": "SWISS_1850_Tokyo",
+      "lagnaLongitudeSidereal": 163.193205925,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 143.204211548,
+        "ketu_mean": 295.68668952,
+        "ketu_true": 294.228863475,
+        "mars": 115.798280988,
+        "mercury": 54.660454807,
+        "moon": 128.685354436,
+        "rahu_mean": 115.68668952,
+        "rahu_true": 114.228863475,
+        "saturn": 357.290070895,
+        "sun": 61.856898089,
+        "venus": 88.459258977
+      },
+      "utc": "1850-06-15T03:33:00Z"
+    },
+    {
+      "id": "SWISS_1850_Kathmandu",
+      "lagnaLongitudeSidereal": 298.815319298,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 147.700005916,
+        "ketu_mean": 293.91347631,
+        "ketu_true": 293.089136482,
+        "mars": 135.824664575,
+        "mercury": 79.616635735,
+        "moon": 211.496760803,
+        "rahu_mean": 113.91347631,
+        "rahu_true": 113.089136482,
+        "saturn": 359.037082623,
+        "sun": 93.768566675,
+        "venus": 128.532882464
+      },
+      "utc": "1850-07-18T14:38:00Z"
+    },
+    {
+      "id": "SWISS_1850_Cape_Town",
+      "lagnaLongitudeSidereal": 64.81106383,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 153.899404287,
+        "ketu_mean": 292.140263102,
+        "ketu_true": 292.981426861,
+        "mars": 156.755335404,
+        "mercury": 144.219477997,
+        "moon": 286.100902753,
+        "rahu_mean": 112.140263102,
+        "rahu_true": 112.981426861,
+        "saturn": 358.949062111,
+        "sun": 125.835972065,
+        "venus": 167.550262013
+      },
+      "utc": "1850-08-21T01:43:00Z"
+    },
+    {
+      "id": "SWISS_1850_Santiago",
+      "lagnaLongitudeSidereal": 206.976762418,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 161.176657622,
+        "ketu_mean": 290.314057742,
+        "ketu_true": 291.852587061,
+        "mars": 179.265373183,
+        "mercury": 181.954047474,
+        "moon": 14.575965053,
+        "rahu_mean": 110.314057742,
+        "rahu_true": 111.852587061,
+        "saturn": 357.06022985,
+        "sun": 159.325569013,
+        "venus": 205.562853197
+      },
+      "utc": "1850-09-24T12:48:00Z"
+    },
+    {
+      "id": "SWISS_1850_Nairobi",
+      "lagnaLongitudeSidereal": 112.770397041,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 163.22345799,
+        "ketu_mean": 289.812656271,
+        "ketu_true": 291.475026321,
+        "mars": 185.622834079,
+        "mercury": 178.401344509,
+        "moon": 146.683129738,
+        "rahu_mean": 109.812656271,
+        "rahu_true": 111.475026321,
+        "saturn": 356.339662555,
+        "sun": 168.631068643,
+        "venus": 215.278353322
+      },
+      "utc": "1850-10-03T23:53:00Z"
+    },
+    {
+      "id": "SWISS_1850_Auckland",
+      "lagnaLongitudeSidereal": 73.449154219,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 170.243964489,
+        "ketu_mean": 288.039443071,
+        "ketu_true": 287.76869215,
+        "mars": 208.742993491,
+        "mercury": 189.030969579,
+        "moon": 230.593111373,
+        "rahu_mean": 108.039443071,
+        "rahu_true": 107.76869215,
+        "saturn": 353.81412938,
+        "sun": 201.941688729,
+        "venus": 243.668799635
+      },
+      "utc": "1850-11-06T10:58:00Z"
+    },
+    {
+      "id": "SWISS_1850_Rome",
+      "lagnaLongitudeSidereal": 124.275714646,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 176.244235765,
+        "ketu_mean": 286.26843788,
+        "ketu_true": 284.851079304,
+        "mars": 232.822614691,
+        "mercury": 242.060171082,
+        "moon": 304.248490021,
+        "rahu_mean": 106.26843788,
+        "rahu_true": 104.851079304,
+        "saturn": 352.432151314,
+        "sun": 235.737630402,
+        "venus": 246.588868787
+      },
+      "utc": "1850-12-09T21:03:00Z"
+    },
+    {
+      "id": "SWISS_1850_Singapore",
+      "lagnaLongitudeSidereal": 47.742700229,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 151.285939154,
+        "ketu_mean": 303.837361506,
+        "ketu_true": 302.253202803,
+        "mars": 57.044516953,
+        "mercury": 284.535620438,
+        "moon": 257.83713307,
+        "rahu_mean": 123.837361506,
+        "rahu_true": 122.253202803,
+        "saturn": 340.760508411,
+        "sun": 270.083677776,
+        "venus": 258.068071442
+      },
+      "utc": "1850-01-12T08:08:00Z"
+    },
+    {
+      "id": "SWISS_1900_Delhi",
+      "lagnaLongitudeSidereal": 163.335598604,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 227.635650282,
+        "ketu_mean": 53.32556217,
+        "ketu_true": 53.118373797,
+        "mars": 311.217939022,
+        "mercury": 339.888613843,
+        "moon": 19.426390594,
+        "rahu_mean": 233.32556217,
+        "rahu_true": 233.118373797,
+        "saturn": 251.302360909,
+        "sun": 322.117992986,
+        "venus": 1.475546527
+      },
+      "utc": "1900-03-05T14:26:00Z"
+    },
+    {
+      "id": "SWISS_1900_London",
+      "lagnaLongitudeSidereal": 252.669247446,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 228.204838356,
+        "ketu_mean": 51.552350513,
+        "ketu_true": 50.22413791,
+        "mars": 337.451745933,
+        "mercury": 334.062871646,
+        "moon": 98.711801446,
+        "rahu_mean": 231.552350513,
+        "rahu_true": 230.22413791,
+        "saturn": 252.536944903,
+        "sun": 355.301994242,
+        "venus": 39.587945034
+      },
+      "utc": "1900-04-08T01:31:00Z"
+    },
+    {
+      "id": "SWISS_1900_New_York",
+      "lagnaLongitudeSidereal": 72.707986548,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 225.540149296,
+        "ketu_mean": 49.779138859,
+        "ketu_true": 48.616703215,
+        "mars": 3.124266683,
+        "mercury": 8.407306821,
+        "moon": 172.252710716,
+        "rahu_mean": 229.779138859,
+        "rahu_true": 228.616703215,
+        "saturn": 251.981324432,
+        "sun": 27.872722443,
+        "venus": 72.735136291
+      },
+      "utc": "1900-05-11T12:36:00Z"
+    },
+    {
+      "id": "SWISS_1900_Sydney",
+      "lagnaLongitudeSidereal": 100.792171622,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 221.298863216,
+        "ketu_mean": 47.952935097,
+        "ketu_true": 48.507154876,
+        "mars": 28.627684924,
+        "mercury": 78.239520176,
+        "moon": 264.186064455,
+        "rahu_mean": 227.952935097,
+        "rahu_true": 228.507154876,
+        "saturn": 249.915072577,
+        "sun": 60.929634539,
+        "venus": 91.456974936
+      },
+      "utc": "1900-06-14T23:41:00Z"
+    },
+    {
+      "id": "SWISS_1900_Tokyo",
+      "lagnaLongitudeSidereal": 287.804333586,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 218.748994478,
+        "ketu_mean": 46.232715555,
+        "ketu_true": 47.583812906,
+        "mars": 51.576157482,
+        "mercury": 112.731357737,
+        "moon": 338.20932692,
+        "rahu_mean": 226.232715555,
+        "rahu_true": 227.583812906,
+        "saturn": 247.608060777,
+        "sun": 91.885698827,
+        "venus": 78.141096643
+      },
+      "utc": "1900-07-17T10:46:00Z"
+    },
+    {
+      "id": "SWISS_1900_Kathmandu",
+      "lagnaLongitudeSidereal": 98.194531069,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 219.323444865,
+        "ketu_mean": 44.406511798,
+        "ketu_true": 45.252353015,
+        "mars": 74.636442854,
+        "mercury": 106.462796292,
+        "moon": 76.525669363,
+        "rahu_mean": 224.406511798,
+        "rahu_true": 225.252353015,
+        "saturn": 246.089917656,
+        "sun": 124.895387427,
+        "venus": 82.715075721
+      },
+      "utc": "1900-08-20T21:51:00Z"
+    },
+    {
+      "id": "SWISS_1900_Cape_Town",
+      "lagnaLongitudeSidereal": 239.184798237,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 223.002369087,
+        "ketu_mean": 42.633300151,
+        "ketu_true": 41.463665128,
+        "mars": 95.513249477,
+        "mercury": 165.178293683,
+        "moon": 152.392572434,
+        "rahu_mean": 222.633300151,
+        "rahu_true": 221.463665128,
+        "saturn": 246.305343247,
+        "sun": 157.386060996,
+        "venus": 111.468854101
+      },
+      "utc": "1900-09-23T08:56:00Z"
+    },
+    {
+      "id": "SWISS_1900_Santiago",
+      "lagnaLongitudeSidereal": 300.236156707,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 224.478615813,
+        "ketu_mean": 42.134107125,
+        "ketu_true": 40.862384952,
+        "mars": 101.060835262,
+        "mercury": 180.542623456,
+        "moon": 267.829269955,
+        "rahu_mean": 222.134107125,
+        "rahu_true": 220.862384952,
+        "saturn": 246.688061787,
+        "sun": 166.640104212,
+        "venus": 121.285880373
+      },
+      "utc": "1900-10-02T19:01:00Z"
+    },
+    {
+      "id": "SWISS_1900_Nairobi",
+      "lagnaLongitudeSidereal": 240.99429291,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 230.819780405,
+        "ketu_mean": 40.360895482,
+        "ketu_true": 39.392289258,
+        "mars": 119.170565416,
+        "mercury": 222.352786097,
+        "moon": 356.033282655,
+        "rahu_mean": 220.360895482,
+        "rahu_true": 219.392289258,
+        "saturn": 249.037098369,
+        "sun": 199.907879968,
+        "venus": 159.12096976
+      },
+      "utc": "1900-11-05T06:06:00Z"
+    },
+    {
+      "id": "SWISS_1900_Auckland",
+      "lagnaLongitudeSidereal": 236.544218237,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 238.192794127,
+        "ketu_mean": 38.58768384,
+        "ketu_true": 39.295224577,
+        "mars": 133.396987906,
+        "mercury": 213.008225399,
+        "moon": 83.032532532,
+        "rahu_mean": 218.58768384,
+        "rahu_true": 219.295224577,
+        "saturn": 252.504195235,
+        "sun": 233.718142582,
+        "venus": 199.507393841
+      },
+      "utc": "1900-12-08T17:11:00Z"
+    },
+    {
+      "id": "SWISS_1900_Rome",
+      "lagnaLongitudeSidereal": 233.414411953,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 220.596856508,
+        "ketu_mean": 56.156592013,
+        "ketu_true": 57.586684804,
+        "mars": 269.273388357,
+        "mercury": 250.535256674,
+        "moon": 34.629768394,
+        "rahu_mean": 236.156592013,
+        "rahu_true": 237.586684804,
+        "saturn": 246.417441356,
+        "sun": 268.063193184,
+        "venus": 296.54308845
+      },
+      "utc": "1900-01-11T04:16:00Z"
+    },
+    {
+      "id": "SWISS_1900_Singapore",
+      "lagnaLongitudeSidereal": 187.60975811,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 225.865279796,
+        "ketu_mean": 54.330388243,
+        "ketu_true": 55.391181021,
+        "mars": 296.266199241,
+        "mercury": 306.86468035,
+        "moon": 123.737070702,
+        "rahu_mean": 234.330388243,
+        "rahu_true": 235.391181021,
+        "saturn": 249.893705777,
+        "sun": 303.049989467,
+        "venus": 338.804072498
+      },
+      "utc": "1900-02-14T15:21:00Z"
+    },
+    {
+      "id": "SWISS_1947_Delhi",
+      "lagnaLongitudeSidereal": 292.619803146,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 213.530553471,
+        "ketu_mean": 221.898745564,
+        "ketu_true": 220.167416294,
+        "mars": 333.724813428,
+        "mercury": 326.50947741,
+        "moon": 201.081081554,
+        "rahu_mean": 41.898745564,
+        "rahu_true": 40.167416294,
+        "saturn": 98.848532669,
+        "sun": 354.109331174,
+        "venus": 316.331544302
+      },
+      "utc": "1947-04-07T21:39:00Z"
+    },
+    {
+      "id": "SWISS_1947_London",
+      "lagnaLongitudeSidereal": 92.126204014,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 210.087173278,
+        "ketu_mean": 220.178527535,
+        "ketu_true": 219.456353227,
+        "mars": 358.732417879,
+        "mercury": 19.177492699,
+        "moon": 263.087449691,
+        "rahu_mean": 40.178527535,
+        "rahu_true": 39.456353227,
+        "saturn": 100.01255747,
+        "sun": 25.738094411,
+        "venus": 355.170205095
+      },
+      "utc": "1947-05-10T08:44:00Z"
+    },
+    {
+      "id": "SWISS_1947_New_York",
+      "lagnaLongitudeSidereal": 184.174255657,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 206.083622584,
+        "ketu_mean": 218.352325384,
+        "ketu_true": 219.307377826,
+        "mars": 24.405156568,
+        "mercury": 83.100477283,
+        "moon": 351.14991222,
+        "rahu_mean": 38.352325384,
+        "rahu_true": 39.307377826,
+        "saturn": 102.942946091,
+        "sun": 58.823725731,
+        "venus": 36.791952343
+      },
+      "utc": "1947-06-13T19:49:00Z"
+    },
+    {
+      "id": "SWISS_1947_Sydney",
+      "lagnaLongitudeSidereal": 268.598186514,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 204.571969685,
+        "ketu_mean": 216.632107361,
+        "ketu_true": 218.3001458,
+        "mars": 47.517698898,
+        "mercury": 87.370656255,
+        "moon": 62.912536266,
+        "rahu_mean": 36.632107361,
+        "rahu_true": 38.3001458,
+        "saturn": 106.71176008,
+        "sun": 89.785642873,
+        "venus": 76.320828629
+      },
+      "utc": "1947-07-16T06:54:00Z"
+    },
+    {
+      "id": "SWISS_1947_Tokyo",
+      "lagnaLongitudeSidereal": 96.663466848,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 206.334530333,
+        "ketu_mean": 214.805905217,
+        "ketu_true": 214.930726157,
+        "mars": 70.713495631,
+        "mercury": 113.154173758,
+        "moon": 167.344807134,
+        "rahu_mean": 34.805905217,
+        "rahu_true": 34.930726157,
+        "saturn": 111.106965437,
+        "sun": 122.777260328,
+        "venus": 118.714163657
+      },
+      "utc": "1947-08-19T17:59:00Z"
+    },
+    {
+      "id": "SWISS_1947_Kathmandu",
+      "lagnaLongitudeSidereal": 206.253419801,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 210.839329129,
+        "ketu_mean": 213.034903141,
+        "ketu_true": 212.067522215,
+        "mars": 91.616820772,
+        "mercury": 173.341018186,
+        "moon": 244.441666178,
+        "rahu_mean": 33.034903141,
+        "rahu_true": 32.067522215,
+        "saturn": 115.093426347,
+        "sun": 155.188447352,
+        "venus": 160.199881939
+      },
+      "utc": "1947-09-22T04:04:00Z"
+    },
+    {
+      "id": "SWISS_1947_Cape_Town",
+      "lagnaLongitudeSidereal": 324.385387212,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 212.487881866,
+        "ketu_mean": 212.533502553,
+        "ketu_true": 211.076145042,
+        "mars": 97.181998093,
+        "mercury": 186.861274213,
+        "moon": 0.764000094,
+        "rahu_mean": 32.533502553,
+        "rahu_true": 31.076145042,
+        "saturn": 116.077443972,
+        "sun": 164.466273187,
+        "venus": 171.985022409
+      },
+      "utc": "1947-10-01T15:09:00Z"
+    },
+    {
+      "id": "SWISS_1947_Santiago",
+      "lagnaLongitudeSidereal": 56.74987492,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 219.193461044,
+        "ketu_mean": 210.760292478,
+        "ketu_true": 210.349971201,
+        "mars": 115.152664351,
+        "mercury": 201.954988125,
+        "moon": 86.295997303,
+        "rahu_mean": 30.760292478,
+        "rahu_true": 30.349971201,
+        "saturn": 118.705739728,
+        "sun": 197.688668366,
+        "venus": 213.718306804
+      },
+      "utc": "1947-11-04T02:14:00Z"
+    },
+    {
+      "id": "SWISS_1947_Nairobi",
+      "lagnaLongitudeSidereal": 21.001525468,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 226.615704146,
+        "ketu_mean": 208.987082406,
+        "ketu_true": 210.221395933,
+        "mars": 128.920441583,
+        "mercury": 216.923405076,
+        "moon": 173.143132612,
+        "rahu_mean": 28.987082406,
+        "rahu_true": 30.221395933,
+        "saturn": 119.541617203,
+        "sun": 231.466904331,
+        "venus": 255.433072945
+      },
+      "utc": "1947-12-07T13:19:00Z"
+    },
+    {
+      "id": "SWISS_1947_Auckland",
+      "lagnaLongitudeSidereal": 352.863790348,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 208.780683768,
+        "ketu_mean": 226.555975071,
+        "ketu_true": 228.032056258,
+        "mars": 264.881937662,
+        "mercury": 257.651950094,
+        "moon": 124.887477363,
+        "rahu_mean": 46.555975071,
+        "rahu_true": 48.032056258,
+        "saturn": 103.625037109,
+        "sun": 265.805003577,
+        "venus": 220.403286522
+      },
+      "utc": "1947-01-10T00:24:00Z"
+    },
+    {
+      "id": "SWISS_1947_Rome",
+      "lagnaLongitudeSidereal": 57.63709859,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 213.16722808,
+        "ketu_mean": 224.729772909,
+        "ketu_true": 225.476855689,
+        "mars": 291.75496242,
+        "mercury": 316.171215451,
+        "moon": 216.997522876,
+        "rahu_mean": 44.729772909,
+        "rahu_true": 45.476855689,
+        "saturn": 100.874619527,
+        "sun": 300.810960602,
+        "venus": 254.706742628
+      },
+      "utc": "1947-02-13T11:29:00Z"
+    },
+    {
+      "id": "SWISS_1947_Singapore",
+      "lagnaLongitudeSidereal": 321.511712176,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 214.438111989,
+        "ketu_mean": 223.062546938,
+        "ketu_true": 222.317630176,
+        "mars": 316.520076233,
+        "mercury": 317.570191364,
+        "moon": 265.900495531,
+        "rahu_mean": 43.062546938,
+        "rahu_true": 42.317630176,
+        "saturn": 99.123948068,
+        "sun": 332.382707329,
+        "venus": 290.455912399
+      },
+      "utc": "1947-03-16T22:34:00Z"
+    },
+    {
+      "id": "SWISS_1975_Delhi",
+      "lagnaLongitudeSidereal": 93.044253143,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 348.563981124,
+        "ketu_mean": 38.290367669,
+        "ketu_true": 37.413624916,
+        "mars": 327.320091137,
+        "mercury": 44.18990027,
+        "moon": 0.194912105,
+        "rahu_mean": 218.290367669,
+        "rahu_true": 217.413624916,
+        "saturn": 81.126117409,
+        "sun": 24.444534495,
+        "venus": 65.761159953
+      },
+      "utc": "1975-05-09T04:52:00Z"
+    },
+    {
+      "id": "SWISS_1975_London",
+      "lagnaLongitudeSidereal": 191.216878586,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 355.315899136,
+        "ketu_mean": 36.464166413,
+        "ketu_true": 37.313305413,
+        "mars": 353.090364518,
+        "mercury": 54.674117579,
+        "moon": 94.825569887,
+        "rahu_mean": 216.464166413,
+        "rahu_true": 217.313305413,
+        "saturn": 84.811293182,
+        "sun": 57.55087458,
+        "venus": 102.78312683
+      },
+      "utc": "1975-06-12T15:57:00Z"
+    },
+    {
+      "id": "SWISS_1975_New_York",
+      "lagnaLongitudeSidereal": 301.309328912,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 359.677319175,
+        "ketu_mean": 34.746157235,
+        "ketu_true": 36.031141955,
+        "mars": 16.250354198,
+        "mercury": 70.710111353,
+        "moon": 168.780781387,
+        "rahu_mean": 214.746157235,
+        "rahu_true": 216.031141955,
+        "saturn": 88.914546221,
+        "sun": 88.476972738,
+        "venus": 130.337777296
+      },
+      "utc": "1975-07-15T02:02:00Z"
+    },
+    {
+      "id": "SWISS_1975_Sydney",
+      "lagnaLongitudeSidereal": 13.522207173,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 1.159651476,
+        "ketu_mean": 32.919955984,
+        "ketu_true": 33.328344068,
+        "mars": 38.733686983,
+        "mercury": 137.606485543,
+        "moon": 264.629232337,
+        "rahu_mean": 212.919955984,
+        "rahu_true": 213.328344068,
+        "saturn": 93.271398629,
+        "sun": 121.454977125,
+        "venus": 135.236593313
+      },
+      "utc": "1975-08-18T13:07:00Z"
+    },
+    {
+      "id": "SWISS_1975_Tokyo",
+      "lagnaLongitudeSidereal": 199.221706283,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 358.996735565,
+        "ketu_mean": 31.146746773,
+        "ketu_true": 29.639143326,
+        "mars": 56.855051394,
+        "mercury": 179.130032499,
+        "moon": 339.483033118,
+        "rahu_mean": 211.146746773,
+        "rahu_true": 209.639143326,
+        "saturn": 96.826566544,
+        "sun": 153.882078293,
+        "venus": 122.073482411
+      },
+      "utc": "1975-09-21T00:12:00Z"
+    },
+    {
+      "id": "SWISS_1975_Kathmandu",
+      "lagnaLongitudeSidereal": 359.852565654,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 354.690030425,
+        "ketu_mean": 29.373537564,
+        "ketu_true": 28.311841214,
+        "mars": 67.985063345,
+        "mercury": 168.626636597,
+        "moon": 54.940759485,
+        "rahu_mean": 209.373537564,
+        "rahu_true": 208.311841214,
+        "saturn": 99.028815988,
+        "sun": 186.899845961,
+        "venus": 141.085263194
+      },
+      "utc": "1975-10-24T11:17:00Z"
+    },
+    {
+      "id": "SWISS_1975_Cape_Town",
+      "lagnaLongitudeSidereal": 85.539273757,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 353.422864313,
+        "ketu_mean": 28.819145187,
+        "ketu_true": 28.237802354,
+        "mars": 69.094985097,
+        "mercury": 182.619407557,
+        "moon": 202.665677603,
+        "rahu_mean": 208.819145187,
+        "rahu_true": 208.237802354,
+        "saturn": 99.341756782,
+        "sun": 197.352476034,
+        "venus": 150.825956461
+      },
+      "utc": "1975-11-03T22:22:00Z"
+    },
+    {
+      "id": "SWISS_1975_Santiago",
+      "lagnaLongitudeSidereal": 229.295889386,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 351.252064702,
+        "ketu_mean": 27.098928017,
+        "ketu_true": 28.10621069,
+        "mars": 62.996325909,
+        "mercury": 234.271612437,
+        "moon": 272.302245386,
+        "rahu_mean": 207.098928017,
+        "rahu_true": 208.10621069,
+        "saturn": 99.021521811,
+        "sun": 230.107937179,
+        "venus": 185.757620867
+      },
+      "utc": "1975-12-06T09:27:00Z"
+    },
+    {
+      "id": "SWISS_1975_Nairobi",
+      "lagnaLongitudeSidereal": 160.417366736,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 321.362558579,
+        "ketu_mean": 44.614820041,
+        "ketu_true": 46.344444261,
+        "mars": 237.820493642,
+        "mercury": 278.024807307,
+        "moon": 236.430790477,
+        "rahu_mean": 224.614820041,
+        "rahu_true": 226.344444261,
+        "saturn": 81.630706138,
+        "sun": 265.447487921,
+        "venus": 280.973314114
+      },
+      "utc": "1975-01-09T20:32:00Z"
+    },
+    {
+      "id": "SWISS_1975_Auckland",
+      "lagnaLongitudeSidereal": 126.354693914,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 328.337446992,
+        "ketu_mean": 42.841610811,
+        "ketu_true": 43.389175772,
+        "mars": 262.348867911,
+        "mercury": 290.91166634,
+        "moon": 311.363254582,
+        "rahu_mean": 222.841610811,
+        "rahu_true": 223.389175772,
+        "saturn": 79.24580653,
+        "sun": 299.447781539,
+        "venus": 322.74691918
+      },
+      "utc": "1975-02-12T07:37:00Z"
+    },
+    {
+      "id": "SWISS_1975_Rome",
+      "lagnaLongitudeSidereal": 168.82650943,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 335.777801958,
+        "ketu_mean": 41.174385658,
+        "ketu_true": 39.692693463,
+        "mars": 285.953158691,
+        "mercury": 305.528503245,
+        "moon": 1.821117599,
+        "rahu_mean": 221.174385658,
+        "rahu_true": 219.692693463,
+        "saturn": 78.430110943,
+        "sun": 331.043835817,
+        "venus": 1.469172894
+      },
+      "utc": "1975-03-15T18:42:00Z"
+    },
+    {
+      "id": "SWISS_1975_Singapore",
+      "lagnaLongitudeSidereal": 100.915531875,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 343.80922429,
+        "ketu_mean": 39.401176434,
+        "ketu_true": 37.825310623,
+        "mars": 311.388310704,
+        "mercury": 3.357784473,
+        "moon": 81.841401608,
+        "rahu_mean": 219.401176434,
+        "rahu_true": 217.825310623,
+        "saturn": 79.529332285,
+        "sun": 4.068695514,
+        "venus": 41.559094384
+      },
+      "utc": "1975-04-18T05:47:00Z"
+    },
+    {
+      "id": "SWISS_1999_Delhi",
+      "lagnaLongitudeSidereal": 202.067015463,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 3.199747225,
+        "ketu_mean": 291.999817994,
+        "ketu_true": 290.594119267,
+        "mars": 180.935049397,
+        "mercury": 74.407036428,
+        "moon": 23.098982525,
+        "rahu_mean": 111.999817994,
+        "rahu_true": 110.594119267,
+        "saturn": 18.393834092,
+        "sun": 56.253875039,
+        "venus": 101.598015173
+      },
+      "utc": "1999-06-11T11:05:00Z"
+    },
+    {
+      "id": "SWISS_1999_London",
+      "lagnaLongitudeSidereal": 323.561411672,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 8.489585113,
+        "ketu_mean": 290.226609588,
+        "ketu_true": 289.144182099,
+        "mars": 189.744755415,
+        "mercury": 105.492594735,
+        "moon": 112.621543449,
+        "rahu_mean": 110.226609588,
+        "rahu_true": 109.144182099,
+        "saturn": 21.533247789,
+        "sun": 88.17747046,
+        "venus": 127.325989859
+      },
+      "utc": "1999-07-14T22:10:00Z"
+    },
+    {
+      "id": "SWISS_1999_New_York",
+      "lagnaLongitudeSidereal": 108.96141921,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 11.03979976,
+        "ketu_mean": 288.453401185,
+        "ketu_true": 289.039557292,
+        "mars": 206.312757553,
+        "mercury": 101.779472307,
+        "moon": 191.530045806,
+        "rahu_mean": 108.453401185,
+        "rahu_true": 109.039557292,
+        "saturn": 23.190373312,
+        "sun": 120.192565836,
+        "venus": 125.09940765
+      },
+      "utc": "1999-08-17T09:15:00Z"
+    },
+    {
+      "id": "SWISS_1999_Sydney",
+      "lagnaLongitudeSidereal": 164.566219944,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 9.967765991,
+        "ketu_mean": 286.627200774,
+        "ketu_true": 288.27656146,
+        "mars": 227.858282342,
+        "mercury": 163.569655768,
+        "moon": 277.029131769,
+        "rahu_mean": 106.627200774,
+        "rahu_true": 108.27656146,
+        "saturn": 22.915006398,
+        "sun": 153.576362357,
+        "venus": 116.703783721
+      },
+      "utc": "1999-09-20T20:20:00Z"
+    },
+    {
+      "id": "SWISS_1999_Tokyo",
+      "lagnaLongitudeSidereal": 355.182207383,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 6.140593696,
+        "ketu_mean": 284.90698439,
+        "ketu_true": 285.645014013,
+        "mars": 250.680606983,
+        "mercury": 209.654024843,
+        "moon": 344.265385905,
+        "rahu_mean": 104.90698439,
+        "rahu_true": 105.645014013,
+        "saturn": 20.980864026,
+        "sun": 185.591896533,
+        "venus": 139.322345395
+      },
+      "utc": "1999-10-23T07:25:00Z"
+    },
+    {
+      "id": "SWISS_1999_Kathmandu",
+      "lagnaLongitudeSidereal": 116.138392274,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 4.740647455,
+        "ketu_mean": 284.352592267,
+        "ketu_true": 284.654749076,
+        "mars": 258.389008536,
+        "mercury": 217.504327214,
+        "moon": 133.996257421,
+        "rahu_mean": 104.352592267,
+        "rahu_true": 104.654749076,
+        "saturn": 20.15678428,
+        "sun": 196.03320928,
+        "venus": 149.569503287
+      },
+      "utc": "1999-11-02T18:30:00Z"
+    },
+    {
+      "id": "SWISS_1999_Cape_Town",
+      "lagnaLongitudeSidereal": 257.466961919,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 1.569338856,
+        "ketu_mean": 282.632375887,
+        "ketu_true": 281.296638807,
+        "mars": 283.009775744,
+        "mercury": 208.675242779,
+        "moon": 199.255064711,
+        "rahu_mean": 102.632375887,
+        "rahu_true": 101.296638807,
+        "saturn": 17.707737205,
+        "sun": 228.770022722,
+        "venus": 185.319921426
+      },
+      "utc": "1999-12-05T05:35:00Z"
+    },
+    {
+      "id": "SWISS_1999_Santiago",
+      "lagnaLongitudeSidereal": 350.641956257,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 329.292828389,
+        "ketu_mean": 300.148259909,
+        "ketu_true": 298.845643482,
+        "mars": 178.272120388,
+        "mercury": 248.533545277,
+        "moon": 164.16454702,
+        "rahu_mean": 120.148259909,
+        "rahu_true": 118.845643482,
+        "saturn": 3.020310293,
+        "sun": 264.104973968,
+        "venus": 281.182572398
+      },
+      "utc": "1999-01-08T16:40:00Z"
+    },
+    {
+      "id": "SWISS_1999_Nairobi",
+      "lagnaLongitudeSidereal": 297.950365285,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 335.744043834,
+        "ketu_mean": 298.375051486,
+        "ketu_true": 298.303780805,
+        "mars": 191.941519905,
+        "mercury": 303.446881421,
+        "moon": 237.264437787,
+        "rahu_mean": 118.375051486,
+        "rahu_true": 118.303780805,
+        "saturn": 4.614449996,
+        "sun": 298.113737483,
+        "venus": 322.91267992
+      },
+      "utc": "1999-02-11T03:45:00Z"
+    },
+    {
+      "id": "SWISS_1999_Auckland",
+      "lagnaLongitudeSidereal": 286.537725902,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 342.976868564,
+        "ketu_mean": 296.707827091,
+        "ketu_true": 298.029322313,
+        "mars": 198.265447719,
+        "mercury": 338.953074333,
+        "moon": 288.8550564,
+        "rahu_mean": 116.707827091,
+        "rahu_true": 118.029322313,
+        "saturn": 7.563731104,
+        "sun": 329.729688311,
+        "venus": 1.553121278
+      },
+      "utc": "1999-03-14T14:50:00Z"
+    },
+    {
+      "id": "SWISS_1999_Rome",
+      "lagnaLongitudeSidereal": 295.963849554,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 351.045770953,
+        "ketu_mean": 294.934618675,
+        "ketu_true": 295.870615997,
+        "mars": 193.01194546,
+        "mercury": 335.291818927,
+        "moon": 15.505668811,
+        "rahu_mean": 114.934618675,
+        "rahu_true": 115.870615997,
+        "saturn": 11.585366583,
+        "sun": 2.781053188,
+        "venus": 41.455864341
+      },
+      "utc": "1999-04-17T01:55:00Z"
+    },
+    {
+      "id": "SWISS_1999_Singapore",
+      "lagnaLongitudeSidereal": 228.591657273,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 358.728033653,
+        "ketu_mean": 293.163618263,
+        "ketu_true": 292.413510048,
+        "mars": 182.061020089,
+        "mercury": 28.854698064,
+        "moon": 103.850416589,
+        "rahu_mean": 113.163618263,
+        "rahu_true": 112.413510048,
+        "saturn": 15.81800055,
+        "sun": 35.197697251,
+        "venus": 79.120342668
+      },
+      "utc": "1999-05-20T12:00:00Z"
+    },
+    {
+      "id": "SWISS_2000_Delhi",
+      "lagnaLongitudeSidereal": 355.407294315,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 38.840270841,
+        "ketu_mean": 270.893062983,
+        "ketu_true": 270.767854603,
+        "mars": 84.215710975,
+        "mercury": 77.140016535,
+        "moon": 237.179487481,
+        "rahu_mean": 90.893062983,
+        "rahu_true": 90.767854603,
+        "saturn": 34.056990447,
+        "sun": 87.776588398,
+        "venus": 96.665479254
+      },
+      "utc": "2000-07-13T18:18:00Z"
+    },
+    {
+      "id": "SWISS_2000_London",
+      "lagnaLongitudeSidereal": 124.902197957,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 44.314235085,
+        "ketu_mean": 269.119854618,
+        "ketu_true": 270.579206582,
+        "mars": 105.914994989,
+        "mercury": 113.634044203,
+        "moon": 311.074782938,
+        "rahu_mean": 89.119854618,
+        "rahu_true": 90.579206582,
+        "saturn": 36.458297584,
+        "sun": 119.786781489,
+        "venus": 137.807750347
+      },
+      "utc": "2000-08-16T05:23:00Z"
+    },
+    {
+      "id": "SWISS_2000_New_York",
+      "lagnaLongitudeSidereal": 220.647128346,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 47.209271916,
+        "ketu_mean": 267.293654245,
+        "ketu_true": 268.389594214,
+        "mars": 127.823236631,
+        "mercury": 174.233147463,
+        "moon": 45.36650295,
+        "rahu_mean": 87.293654245,
+        "rahu_true": 88.389594214,
+        "saturn": 37.06939292,
+        "sun": 153.163325433,
+        "venus": 180.07671975
+      },
+      "utc": "2000-09-19T16:28:00Z"
+    },
+    {
+      "id": "SWISS_2000_Sydney",
+      "lagnaLongitudeSidereal": 307.029013337,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 46.522928138,
+        "ketu_mean": 265.573437897,
+        "ketu_true": 265.449702076,
+        "mars": 148.131499577,
+        "mercury": 201.059035517,
+        "moon": 118.924508965,
+        "rahu_mean": 85.573437897,
+        "rahu_true": 85.449702076,
+        "saturn": 35.770104246,
+        "sun": 185.172273693,
+        "venus": 219.638010164
+      },
+      "utc": "2000-10-22T03:33:00Z"
+    },
+    {
+      "id": "SWISS_2000_Tokyo",
+      "lagnaLongitudeSidereal": 115.219363353,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 45.595230363,
+        "ketu_mean": 265.019045785,
+        "ketu_true": 264.021314763,
+        "mars": 154.609918937,
+        "mercury": 190.001024719,
+        "moon": 256.410789021,
+        "rahu_mean": 85.019045785,
+        "rahu_true": 84.021314763,
+        "saturn": 35.043924201,
+        "sun": 195.616778324,
+        "venus": 232.30550794
+      },
+      "utc": "2000-11-01T14:38:00Z"
+    },
+    {
+      "id": "SWISS_2000_Kathmandu",
+      "lagnaLongitudeSidereal": 238.093796961,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 41.47339148,
+        "ketu_mean": 263.298829442,
+        "ketu_true": 262.15283823,
+        "mars": 174.448421017,
+        "mercury": 216.474295585,
+        "moon": 317.325979673,
+        "rahu_mean": 83.298829442,
+        "rahu_true": 82.15283823,
+        "saturn": 32.462291864,
+        "sun": 228.348057898,
+        "venus": 271.095806694
+      },
+      "utc": "2000-12-04T01:43:00Z"
+    },
+    {
+      "id": "SWISS_2000_Cape_Town",
+      "lagnaLongitudeSidereal": 15.313348591,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 1.706212364,
+        "ketu_mean": 280.867705101,
+        "ketu_true": 279.801756783,
+        "mars": 308.789489834,
+        "mercury": 257.527869266,
+        "moon": 271.111847292,
+        "rahu_mean": 100.867705101,
+        "rahu_true": 99.801756783,
+        "saturn": 16.455353268,
+        "sun": 262.666876823,
+        "venus": 225.025786845
+      },
+      "utc": "2000-01-07T12:48:00Z"
+    },
+    {
+      "id": "SWISS_2000_Santiago",
+      "lagnaLongitudeSidereal": 123.574324675,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 5.524354085,
+        "ketu_mean": 279.041504705,
+        "ketu_true": 279.713285151,
+        "mars": 335.344257215,
+        "mercury": 314.990887068,
+        "moon": 2.49694926,
+        "rahu_mean": 99.041504705,
+        "rahu_true": 99.713285151,
+        "saturn": 17.250888151,
+        "sun": 297.698742591,
+        "venus": 267.2637259
+      },
+      "utc": "2000-02-10T23:53:00Z"
+    },
+    {
+      "id": "SWISS_2000_Nairobi",
+      "lagnaLongitudeSidereal": 77.320784692,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 11.295515812,
+        "ketu_mean": 277.374280347,
+        "ketu_true": 278.560219199,
+        "mars": 359.049804717,
+        "mercury": 309.024761514,
+        "moon": 61.499661679,
+        "rahu_mean": 97.374280347,
+        "rahu_true": 98.560219199,
+        "saturn": 19.672202432,
+        "sun": 329.318655749,
+        "venus": 306.111536367
+      },
+      "utc": "2000-03-13T10:58:00Z"
+    },
+    {
+      "id": "SWISS_2000_Auckland",
+      "lagnaLongitudeSidereal": 29.689776614,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 18.974675138,
+        "ketu_mean": 275.550287959,
+        "ketu_true": 275.707571424,
+        "mars": 24.146324794,
+        "mercury": 342.19483385,
+        "moon": 160.82743821,
+        "rahu_mean": 95.550287959,
+        "rahu_true": 95.707571424,
+        "saturn": 23.539302016,
+        "sun": 3.310180646,
+        "venus": 348.601196854
+      },
+      "utc": "2000-04-16T21:03:00Z"
+    },
+    {
+      "id": "SWISS_2000_Rome",
+      "lagnaLongitudeSidereal": 95.228611606,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 26.670310944,
+        "ketu_mean": 273.830071596,
+        "ketu_true": 272.203471349,
+        "mars": 46.958674235,
+        "mercury": 46.720175606,
+        "moon": 226.255942429,
+        "rahu_mean": 93.830071596,
+        "rahu_true": 92.203471349,
+        "saturn": 27.676478302,
+        "sun": 34.791734306,
+        "venus": 28.557304732
+      },
+      "utc": "2000-05-19T08:08:00Z"
+    },
+    {
+      "id": "SWISS_2000_Singapore",
+      "lagnaLongitudeSidereal": 12.117463818,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 34.540950376,
+        "ketu_mean": 272.003871214,
+        "ketu_true": 270.889294333,
+        "mars": 70.344586166,
+        "mercury": 86.090691195,
+        "moon": 311.885452465,
+        "rahu_mean": 92.003871214,
+        "rahu_true": 90.889294333,
+        "saturn": 31.885022111,
+        "sun": 67.786912616,
+        "venus": 70.899751229
+      },
+      "utc": "2000-06-22T19:13:00Z"
+    },
+    {
+      "id": "SWISS_2010_Delhi",
+      "lagnaLongitudeSidereal": 132.573290372,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 338.567229907,
+        "ketu_mean": 75.654578344,
+        "ketu_true": 77.164734411,
+        "mars": 165.950659769,
+        "mercury": 143.612353858,
+        "moon": 186.619614533,
+        "rahu_mean": 255.654578344,
+        "rahu_true": 257.164734411,
+        "saturn": 158.244685316,
+        "sun": 118.135847681,
+        "venus": 164.003307157
+      },
+      "utc": "2010-08-15T01:31:00Z"
+    },
+    {
+      "id": "SWISS_2010_London",
+      "lagnaLongitudeSidereal": 224.016304636,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 334.771808891,
+        "ketu_mean": 73.828378303,
+        "ketu_true": 74.946030539,
+        "mars": 188.386963281,
+        "mercury": 133.713040384,
+        "moon": 278.48851094,
+        "rahu_mean": 253.828378303,
+        "rahu_true": 254.946030539,
+        "saturn": 162.195461232,
+        "sun": 151.488032104,
+        "venus": 192.745932998
+      },
+      "utc": "2010-09-18T12:36:00Z"
+    },
+    {
+      "id": "SWISS_2010_New_York",
+      "lagnaLongitudeSidereal": 38.554566593,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 330.767619106,
+        "ketu_mean": 72.055170267,
+        "ketu_true": 71.132627044,
+        "mars": 211.499736511,
+        "mercury": 187.799351574,
+        "moon": 352.270547129,
+        "rahu_mean": 252.055170267,
+        "rahu_true": 251.132627044,
+        "saturn": 166.290430633,
+        "sun": 184.458086741,
+        "venus": 195.560497496
+      },
+      "utc": "2010-10-21T23:41:00Z"
+    },
+    {
+      "id": "SWISS_2010_Sydney",
+      "lagnaLongitudeSidereal": 65.147441708,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 329.537850732,
+        "ketu_mean": 70.281962234,
+        "ketu_true": 68.91314989,
+        "mars": 235.827931767,
+        "mercury": 238.069868947,
+        "moon": 71.343096041,
+        "rahu_mean": 250.281962234,
+        "rahu_true": 248.91314989,
+        "saturn": 169.946542421,
+        "sun": 218.028864447,
+        "venus": 184.252534177
+      },
+      "utc": "2010-11-24T10:46:00Z"
+    },
+    {
+      "id": "SWISS_2010_Tokyo",
+      "lagnaLongitudeSidereal": 230.06267099,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 329.875957293,
+        "ketu_mean": 69.780562225,
+        "ketu_true": 68.800832438,
+        "mars": 242.906522044,
+        "mercury": 248.783247509,
+        "moon": 204.302184225,
+        "rahu_mean": 249.780562225,
+        "rahu_true": 248.800832438,
+        "saturn": 170.801919044,
+        "sun": 227.610735001,
+        "venus": 187.7653993
+      },
+      "utc": "2010-12-03T21:51:00Z"
+    },
+    {
+      "id": "SWISS_2010_Kathmandu",
+      "lagnaLongitudeSidereal": 44.993042629,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 303.463349989,
+        "ketu_mean": 87.349434677,
+        "ketu_true": 87.116362319,
+        "mars": 113.791759064,
+        "mercury": 258.200266842,
+        "moon": 158.305473076,
+        "rahu_mean": 267.349434677,
+        "rahu_true": 267.116362319,
+        "saturn": 160.602393611,
+        "sun": 261.923464864,
+        "venus": 260.607649883
+      },
+      "utc": "2010-01-06T08:56:00Z"
+    },
+    {
+      "id": "SWISS_2010_Cape_Town",
+      "lagnaLongitudeSidereal": 145.932503037,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 311.24600618,
+        "ketu_mean": 85.525442616,
+        "ketu_true": 86.915165805,
+        "mars": 101.597440373,
+        "mercury": 275.173812229,
+        "moon": 250.13534253,
+        "rahu_mean": 265.525442616,
+        "rahu_true": 266.915165805,
+        "saturn": 160.00147647,
+        "sun": 296.91704915,
+        "venus": 303.848259079
+      },
+      "utc": "2010-02-09T19:01:00Z"
+    },
+    {
+      "id": "SWISS_2010_Santiago",
+      "lagnaLongitudeSidereal": 269.714387692,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 318.577643153,
+        "ketu_mean": 83.911210565,
+        "ketu_true": 85.327937838,
+        "mars": 96.305133198,
+        "mercury": 325.407603695,
+        "moon": 287.960138199,
+        "rahu_mean": 263.911210565,
+        "rahu_true": 265.327937838,
+        "saturn": 158.045797352,
+        "sun": 327.551349277,
+        "venus": 341.880459766
+      },
+      "utc": "2010-03-12T06:06:00Z"
+    },
+    {
+      "id": "SWISS_2010_Nairobi",
+      "lagnaLongitudeSidereal": 207.165543094,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 326.560921899,
+        "ketu_mean": 82.08501051,
+        "ketu_true": 81.300942462,
+        "mars": 102.870246074,
+        "mercury": 18.317050364,
+        "moon": 15.805311128,
+        "rahu_mean": 262.08501051,
+        "rahu_true": 261.300942462,
+        "saturn": 155.441502565,
+        "sun": 1.621767492,
+        "venus": 24.401746376
+      },
+      "utc": "2010-04-15T17:11:00Z"
+    },
+    {
+      "id": "SWISS_2010_Auckland",
+      "lagnaLongitudeSidereal": 193.70386017,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 333.015321594,
+        "ketu_mean": 80.364794462,
+        "ketu_true": 78.730616224,
+        "mars": 116.029784438,
+        "mercury": 10.135887881,
+        "moon": 86.110721428,
+        "rahu_mean": 260.364794462,
+        "rahu_true": 258.730616224,
+        "saturn": 153.960401557,
+        "sun": 33.133155635,
+        "venus": 63.755044206
+      },
+      "utc": "2010-05-18T04:16:00Z"
+    },
+    {
+      "id": "SWISS_2010_Rome",
+      "lagnaLongitudeSidereal": 204.616413713,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 337.792647166,
+        "ketu_mean": 78.538594413,
+        "ketu_true": 77.991818735,
+        "mars": 133.702791234,
+        "mercury": 57.815350208,
+        "moon": 187.761359201,
+        "rahu_mean": 258.538594413,
+        "rahu_true": 257.991818735,
+        "saturn": 154.228688573,
+        "sun": 66.14614887,
+        "venus": 104.463381076
+      },
+      "utc": "2010-06-21T15:21:00Z"
+    },
+    {
+      "id": "SWISS_2010_Singapore",
+      "lagnaLongitudeSidereal": 147.405831987,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 339.391749235,
+        "ketu_mean": 76.818378371,
+        "ketu_true": 77.963495629,
+        "mars": 152.426902117,
+        "mercury": 120.608357258,
+        "moon": 255.136024458,
+        "rahu_mean": 256.818378371,
+        "rahu_true": 257.963495629,
+        "saturn": 156.189381286,
+        "sun": 97.107288672,
+        "venus": 141.066920039
+      },
+      "utc": "2010-07-24T02:26:00Z"
+    },
+    {
+      "id": "SWISS_2026_Delhi",
+      "lagnaLongitudeSidereal": 255.965636587,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 112.797560567,
+        "ketu_mean": 124.20469943,
+        "ketu_true": 125.294249312,
+        "mars": 89.333289764,
+        "mercury": 166.661488291,
+        "moon": 223.835362328,
+        "rahu_mean": 304.20469943,
+        "rahu_true": 305.294249312,
+        "saturn": 348.382486963,
+        "sun": 150.258117463,
+        "venus": 189.88364747
+      },
+      "utc": "2026-09-17T08:44:00Z"
+    },
+    {
+      "id": "SWISS_2026_London",
+      "lagnaLongitudeSidereal": 65.254253059,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 118.59423488,
+        "ketu_mean": 122.431491931,
+        "ketu_true": 123.820834023,
+        "mars": 108.57213039,
+        "mercury": 206.011879201,
+        "moon": 297.063413138,
+        "rahu_mean": 302.431491931,
+        "rahu_true": 303.820834023,
+        "saturn": 345.816102806,
+        "sun": 183.204829426,
+        "venus": 188.526310472
+      },
+      "utc": "2026-10-20T19:49:00Z"
+    },
+    {
+      "id": "SWISS_2026_New_York",
+      "lagnaLongitudeSidereal": 157.16307868,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 122.162624679,
+        "ketu_mean": 120.658284434,
+        "ketu_true": 120.428218159,
+        "mars": 124.669795308,
+        "mercury": 197.467993811,
+        "moon": 18.279529444,
+        "rahu_mean": 300.658284434,
+        "rahu_true": 300.428218159,
+        "saturn": 343.977421159,
+        "sun": 216.754278191,
+        "venus": 180.259152299
+      },
+      "utc": "2026-11-23T06:54:00Z"
+    },
+    {
+      "id": "SWISS_2026_Sydney",
+      "lagnaLongitudeSidereal": 214.604885384,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 122.616405496,
+        "ketu_mean": 120.156884576,
+        "ketu_true": 119.595961811,
+        "mars": 128.338681941,
+        "mercury": 210.370189175,
+        "moon": 154.633964645,
+        "rahu_mean": 300.156884576,
+        "rahu_true": 299.595961811,
+        "saturn": 343.757329711,
+        "sun": 226.329212972,
+        "venus": 184.778713957
+      },
+      "utc": "2026-12-02T17:59:00Z"
+    },
+    {
+      "id": "SWISS_2026_Tokyo",
+      "lagnaLongitudeSidereal": 27.213554518,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 86.584319375,
+        "ketu_mean": 137.727959701,
+        "ketu_true": 136.150245965,
+        "mars": 261.666995105,
+        "mercury": 250.841137598,
+        "moon": 104.381998324,
+        "rahu_mean": 317.727959701,
+        "rahu_true": 316.150245965,
+        "saturn": 332.20151624,
+        "sun": 260.594445291,
+        "venus": 260.230305081
+      },
+      "utc": "2026-01-05T04:04:00Z"
+    },
+    {
+      "id": "SWISS_2026_Kathmandu",
+      "lagnaLongitudeSidereal": 156.942221231,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 82.350387927,
+        "ketu_mean": 135.901760195,
+        "ketu_true": 134.906550026,
+        "mars": 288.486619873,
+        "mercury": 308.709067182,
+        "moon": 195.806899001,
+        "rahu_mean": 315.901760195,
+        "rahu_true": 314.906550026,
+        "saturn": 335.196216506,
+        "sun": 295.636094851,
+        "venus": 303.522967143
+      },
+      "utc": "2026-02-08T15:09:00Z"
+    },
+    {
+      "id": "SWISS_2026_Cape_Town",
+      "lagnaLongitudeSidereal": 294.559400032,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 80.862588707,
+        "ketu_mean": 134.287528635,
+        "ketu_true": 134.66438333,
+        "mars": 312.470661031,
+        "mercury": 319.054680829,
+        "moon": 232.924631332,
+        "rahu_mean": 314.287528635,
+        "rahu_true": 314.66438333,
+        "saturn": 338.722399422,
+        "sun": 326.286109475,
+        "venus": 341.550031161
+      },
+      "utc": "2026-03-11T02:14:00Z"
+    },
+    {
+      "id": "SWISS_2026_Santiago",
+      "lagnaLongitudeSidereal": 27.47123132,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 82.692667615,
+        "ketu_mean": 132.461329135,
+        "ketu_true": 133.899198975,
+        "mars": 339.458750786,
+        "mercury": 334.956507847,
+        "moon": 321.533133033,
+        "rahu_mean": 312.461329135,
+        "rahu_true": 313.899198975,
+        "saturn": 342.990250268,
+        "sun": 0.378630294,
+        "venus": 24.047941998
+      },
+      "utc": "2026-04-14T13:19:00Z"
+    },
+    {
+      "id": "SWISS_2026_Nairobi",
+      "lagnaLongitudeSidereal": 343.90761816,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 87.159101548,
+        "ketu_mean": 130.741113608,
+        "ketu_true": 131.071145688,
+        "mars": 4.327574379,
+        "mercury": 34.859046459,
+        "moon": 34.513733891,
+        "rahu_mean": 310.741113608,
+        "rahu_true": 311.071145688,
+        "saturn": 346.630328847,
+        "sun": 31.910478862,
+        "venus": 63.345883875
+      },
+      "utc": "2026-05-17T00:24:00Z"
+    },
+    {
+      "id": "SWISS_2026_Auckland",
+      "lagnaLongitudeSidereal": 324.025308321,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 93.712087475,
+        "ketu_mean": 128.914914114,
+        "ketu_true": 127.679846185,
+        "mars": 29.789104874,
+        "mercury": 88.816574259,
+        "moon": 137.558371355,
+        "rahu_mean": 308.914914114,
+        "rahu_true": 307.679846185,
+        "saturn": 349.42085349,
+        "sun": 64.938772988,
+        "venus": 103.923526394
+      },
+      "utc": "2026-06-20T11:29:00Z"
+    },
+    {
+      "id": "SWISS_2026_Rome",
+      "lagnaLongitudeSidereal": 13.979242505,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 100.946438394,
+        "ketu_mean": 127.141706607,
+        "ketu_true": 125.974575072,
+        "mars": 53.3534819,
+        "mercury": 82.085943158,
+        "moon": 214.502592711,
+        "rahu_mean": 307.141706607,
+        "rahu_true": 305.974575072,
+        "saturn": 350.512239246,
+        "sun": 96.857443121,
+        "venus": 141.324073786
+      },
+      "utc": "2026-07-23T22:34:00Z"
+    },
+    {
+      "id": "SWISS_2026_Singapore",
+      "lagnaLongitudeSidereal": 263.317907957,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 103.04092964,
+        "ketu_mean": 126.640306747,
+        "ketu_true": 125.611482339,
+        "mars": 59.783595729,
+        "mercury": 86.510478706,
+        "moon": 329.83833109,
+        "rahu_mean": 306.640306747,
+        "rahu_true": 305.611482339,
+        "saturn": 350.481997739,
+        "sun": 105.899011646,
+        "venus": 151.279114149
+      },
+      "utc": "2026-08-02T09:39:00Z"
+    },
+    {
+      "id": "SWISS_2050_Delhi",
+      "lagnaLongitudeSidereal": 64.013280264,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 125.61600101,
+        "ketu_mean": 17.965377776,
+        "ketu_true": 17.17898257,
+        "mars": 300.06718903,
+        "mercury": 190.467445446,
+        "moon": 224.951691441,
+        "rahu_mean": 197.965377776,
+        "rahu_true": 197.17898257,
+        "saturn": 277.846191926,
+        "sun": 181.898253101,
+        "venus": 177.371365722
+      },
+      "utc": "2050-10-19T15:57:00Z"
+    },
+    {
+      "id": "SWISS_2050_London",
+      "lagnaLongitudeSidereal": 156.585214529,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 129.930903211,
+        "ketu_mean": 16.194379034,
+        "ketu_true": 17.054975818,
+        "mars": 316.570732656,
+        "mercury": 237.402788756,
+        "moon": 308.446128561,
+        "rahu_mean": 196.194379034,
+        "rahu_true": 197.054975818,
+        "saturn": 279.459355876,
+        "sun": 215.383927975,
+        "venus": 175.369178579
+      },
+      "utc": "2050-11-22T02:02:00Z"
+    },
+    {
+      "id": "SWISS_2050_New_York",
+      "lagnaLongitudeSidereal": 237.78856524,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 130.653945442,
+        "ketu_mean": 15.69297939,
+        "ketu_true": 16.918716528,
+        "mars": 322.051972138,
+        "mercury": 243.216948033,
+        "moon": 81.445809297,
+        "rahu_mean": 195.69297939,
+        "rahu_true": 196.918716528,
+        "saturn": 280.201544478,
+        "sun": 224.953281107,
+        "venus": 181.272249692
+      },
+      "utc": "2050-12-01T13:07:00Z"
+    },
+    {
+      "id": "SWISS_2050_Sydney",
+      "lagnaLongitudeSidereal": 325.335828618,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 96.768378942,
+        "ketu_mean": 33.26183904,
+        "ketu_true": 34.999836563,
+        "mars": 205.065925613,
+        "mercury": 243.372185955,
+        "moon": 33.356299351,
+        "rahu_mean": 213.26183904,
+        "rahu_true": 214.999836563,
+        "saturn": 273.363811671,
+        "sun": 259.254130961,
+        "venus": 260.473338637
+      },
+      "utc": "2050-01-04T00:12:00Z"
+    },
+    {
+      "id": "SWISS_2050_Tokyo",
+      "lagnaLongitudeSidereal": 152.680524103,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 92.311863992,
+        "ketu_mean": 31.43564031,
+        "ketu_true": 31.700881928,
+        "mars": 226.866489181,
+        "mercury": 276.580564335,
+        "moon": 120.865008044,
+        "rahu_mean": 211.43564031,
+        "rahu_true": 211.700881928,
+        "saturn": 277.432286877,
+        "sun": 294.304444369,
+        "venus": 303.761952487
+      },
+      "utc": "2050-02-07T11:17:00Z"
+    },
+    {
+      "id": "SWISS_2050_Kathmandu",
+      "lagnaLongitudeSidereal": 282.535585384,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 89.890218801,
+        "ketu_mean": 29.768417473,
+        "ketu_true": 28.091271985,
+        "mars": 246.441607837,
+        "mercury": 331.22481353,
+        "moon": 171.365536671,
+        "rahu_mean": 209.768417473,
+        "rahu_true": 208.091271985,
+        "saturn": 280.798249358,
+        "sun": 325.972707871,
+        "venus": 343.015909938
+      },
+      "utc": "2050-03-10T22:22:00Z"
+    },
+    {
+      "id": "SWISS_2050_Cape_Town",
+      "lagnaLongitudeSidereal": 52.13482254,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 90.649787234,
+        "ketu_mean": 27.995210712,
+        "ketu_true": 26.563087328,
+        "mars": 266.45147197,
+        "mercury": 7.028840834,
+        "moon": 251.461267448,
+        "rahu_mean": 207.995210712,
+        "rahu_true": 206.563087328,
+        "saturn": 283.364651408,
+        "sun": 359.091446301,
+        "venus": 24.223533874
+      },
+      "utc": "2050-04-13T09:27:00Z"
+    },
+    {
+      "id": "SWISS_2050_Santiago",
+      "lagnaLongitudeSidereal": 188.051973302,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 94.490544218,
+        "ketu_mean": 26.222003954,
+        "ketu_true": 26.337107774,
+        "mars": 284.551339082,
+        "mercury": 5.855355248,
+        "moon": 339.538834404,
+        "rahu_mean": 206.222003954,
+        "rahu_true": 206.337107774,
+        "saturn": 284.357175798,
+        "sun": 31.608947864,
+        "venus": 64.60545813
+      },
+      "utc": "2050-05-16T20:32:00Z"
+    },
+    {
+      "id": "SWISS_2050_Nairobi",
+      "lagnaLongitudeSidereal": 121.708482416,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 100.388531432,
+        "ketu_mean": 24.448797199,
+        "ketu_true": 25.920560446,
+        "mars": 298.122481826,
+        "mercury": 62.729497904,
+        "moon": 63.316982901,
+        "rahu_mean": 204.448797199,
+        "rahu_true": 205.920560446,
+        "saturn": 283.572289922,
+        "sun": 63.686130819,
+        "venus": 103.74410325
+      },
+      "utc": "2050-06-19T07:37:00Z"
+    },
+    {
+      "id": "SWISS_2050_Auckland",
+      "lagnaLongitudeSidereal": 82.021273895,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 107.397650208,
+        "ketu_mean": 22.675590447,
+        "ketu_true": 23.220660294,
+        "mars": 301.771418613,
+        "mercury": 122.032858569,
+        "moon": 138.702680737,
+        "rahu_mean": 202.675590447,
+        "rahu_true": 203.220660294,
+        "saturn": 281.440623832,
+        "sun": 95.605534362,
+        "venus": 140.599798069
+      },
+      "utc": "2050-07-22T18:42:00Z"
+    },
+    {
+      "id": "SWISS_2050_Rome",
+      "lagnaLongitudeSidereal": 123.641895549,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 109.471192096,
+        "ketu_mean": 22.1741908,
+        "ketu_true": 22.700629596,
+        "mars": 300.34788204,
+        "mercury": 131.33784482,
+        "moon": 258.877903329,
+        "rahu_mean": 202.1741908,
+        "rahu_true": 202.700629596,
+        "saturn": 280.737427128,
+        "sun": 104.646792092,
+        "venus": 150.289856792
+      },
+      "utc": "2050-08-01T05:47:00Z"
+    },
+    {
+      "id": "SWISS_2050_Singapore",
+      "lagnaLongitudeSidereal": 48.258016289,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 116.987954854,
+        "ketu_mean": 20.34799209,
+        "ketu_true": 19.050843699,
+        "mars": 292.648014476,
+        "mercury": 122.308304916,
+        "moon": 4.288683104,
+        "rahu_mean": 200.34799209,
+        "rahu_true": 199.050843699,
+        "saturn": 278.509746751,
+        "sun": 137.799945687,
+        "venus": 179.527536473
+      },
+      "utc": "2050-09-04T16:52:00Z"
+    },
+    {
+      "id": "SWISS_2100_Delhi",
+      "lagnaLongitudeSidereal": 172.936834841,
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "planets": {
+        "jupiter": 193.968222965,
+        "ketu_mean": 128.464139967,
+        "ketu_true": 128.450816675,
+        "mars": 200.764884259,
+        "mercury": 210.73248468,
+        "moon": 89.603206816,
+        "rahu_mean": 308.464139967,
+        "rahu_true": 308.450816675,
+        "saturn": 187.828297946,
+        "sun": 214.394529085,
+        "venus": 190.349469145
+      },
+      "utc": "2100-11-21T22:10:00Z"
+    },
+    {
+      "id": "SWISS_2100_London",
+      "lagnaLongitudeSidereal": 264.180996769,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "planets": {
+        "jupiter": 200.404309981,
+        "ketu_mean": 126.743926753,
+        "ketu_true": 125.452252175,
+        "mars": 223.339751642,
+        "mercury": 261.668379501,
+        "moon": 157.57504054,
+        "rahu_mean": 306.743926753,
+        "rahu_true": 305.452252175,
+        "saturn": 191.079613668,
+        "sun": 247.333698109,
+        "venus": 230.983996308
+      },
+      "utc": "2100-12-24T09:15:00Z"
+    },
+    {
+      "id": "SWISS_2100_New_York",
+      "lagnaLongitudeSidereal": 61.429140766,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "planets": {
+        "jupiter": 176.243672881,
+        "ketu_mean": 145.53158447,
+        "ketu_true": 144.579456197,
+        "mars": 5.449145896,
+        "mercury": 267.384427386,
+        "moon": 172.199704898,
+        "rahu_mean": 325.53158447,
+        "rahu_true": 324.579456197,
+        "saturn": 180.535253496,
+        "sun": 258.250630745,
+        "venus": 298.234995913
+      },
+      "utc": "2100-01-03T20:20:00Z"
+    },
+    {
+      "id": "SWISS_2100_Sydney",
+      "lagnaLongitudeSidereal": 86.511131249,
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "planets": {
+        "jupiter": 177.97102912,
+        "ketu_mean": 143.758379314,
+        "ketu_true": 142.42903328,
+        "mars": 21.708774993,
+        "mercury": 296.371974625,
+        "moon": 258.021247386,
+        "rahu_mean": 323.758379314,
+        "rahu_true": 322.42903328,
+        "saturn": 181.386080357,
+        "sun": 292.295597774,
+        "venus": 337.297816912
+      },
+      "utc": "2100-02-06T07:25:00Z"
+    },
+    {
+      "id": "SWISS_2100_Tokyo",
+      "lagnaLongitudeSidereal": 271.584650679,
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "planets": {
+        "jupiter": 176.476567111,
+        "ketu_mean": 142.091157991,
+        "ketu_true": 142.139108443,
+        "mars": 39.309726879,
+        "mercury": 297.127986702,
+        "moon": 311.085448235,
+        "rahu_mean": 322.091157991,
+        "rahu_true": 322.139108443,
+        "saturn": 180.438435221,
+        "sun": 323.994285896,
+        "venus": 10.195008914
+      },
+      "utc": "2100-03-09T18:30:00Z"
+    },
+    {
+      "id": "SWISS_2100_Kathmandu",
+      "lagnaLongitudeSidereal": 84.890450986,
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "planets": {
+        "jupiter": 172.548741362,
+        "ketu_mean": 140.317952841,
+        "ketu_true": 141.641579348,
+        "mars": 59.071801202,
+        "mercury": 350.231713619,
+        "moon": 24.899838665,
+        "rahu_mean": 320.317952841,
+        "rahu_true": 321.641579348,
+        "saturn": 178.133197136,
+        "sun": 357.154954605,
+        "venus": 33.385924061
+      },
+      "utc": "2100-04-12T05:35:00Z"
+    },
+    {
+      "id": "SWISS_2100_Cape_Town",
+      "lagnaLongitudeSidereal": 223.977339167,
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "planets": {
+        "jupiter": 168.974071291,
+        "ketu_mean": 138.544747693,
+        "ketu_true": 139.15618457,
+        "mars": 79.305676489,
+        "mercury": 51.402132464,
+        "moon": 102.192736904,
+        "rahu_mean": 318.544747693,
+        "rahu_true": 319.15618457,
+        "saturn": 175.780325589,
+        "sun": 29.707750151,
+        "venus": 24.6610056
+      },
+      "utc": "2100-05-15T16:40:00Z"
+    },
+    {
+      "id": "SWISS_2100_Santiago",
+      "lagnaLongitudeSidereal": 319.564189642,
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "planets": {
+        "jupiter": 168.147860372,
+        "ketu_mean": 136.771542549,
+        "ketu_true": 136.169553188,
+        "mars": 99.797181874,
+        "mercury": 50.562210886,
+        "moon": 188.434052228,
+        "rahu_mean": 316.771542549,
+        "rahu_true": 316.169553188,
+        "saturn": 174.660885828,
+        "sun": 61.802602799,
+        "venus": 22.427299408
+      },
+      "utc": "2100-06-18T03:45:00Z"
+    },
+    {
+      "id": "SWISS_2100_Nairobi",
+      "lagnaLongitudeSidereal": 262.556189979,
+      "latitude": -1.2864,
+      "longitude": 36.8172,
+      "planets": {
+        "jupiter": 170.519894136,
+        "ketu_mean": 134.998337408,
+        "ketu_true": 133.520915045,
+        "mars": 120.533716578,
+        "mercury": 81.737803619,
+        "moon": 276.141829985,
+        "rahu_mean": 314.998337408,
+        "rahu_true": 313.520915045,
+        "saturn": 175.333578153,
+        "sun": 93.718585412,
+        "venus": 48.096846694
+      },
+      "utc": "2100-07-21T14:50:00Z"
+    },
+    {
+      "id": "SWISS_2100_Auckland",
+      "lagnaLongitudeSidereal": 257.901385616,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "planets": {
+        "jupiter": 175.383690297,
+        "ketu_mean": 133.225132269,
+        "ketu_true": 133.019120188,
+        "mars": 141.601863463,
+        "mercury": 145.806764384,
+        "moon": 353.517201984,
+        "rahu_mean": 313.225132269,
+        "rahu_true": 313.019120188,
+        "saturn": 177.655369939,
+        "sun": 125.781961636,
+        "venus": 82.948577578
+      },
+      "utc": "2100-08-24T01:55:00Z"
+    },
+    {
+      "id": "SWISS_2100_Rome",
+      "lagnaLongitudeSidereal": 221.230734042,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "planets": {
+        "jupiter": 177.261708648,
+        "ketu_mean": 132.672949161,
+        "ketu_true": 133.039558904,
+        "mars": 148.250039102,
+        "mercury": 160.770142973,
+        "moon": 124.327595667,
+        "rahu_mean": 312.672949161,
+        "rahu_true": 313.039558904,
+        "saturn": 178.641298012,
+        "sun": 135.845778169,
+        "venus": 94.657874776
+      },
+      "utc": "2100-09-03T12:00:00Z"
+    },
+    {
+      "id": "SWISS_2100_Singapore",
+      "lagnaLongitudeSidereal": 171.66796201,
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "planets": {
+        "jupiter": 184.025046697,
+        "ketu_mean": 130.899744026,
+        "ketu_true": 132.488503635,
+        "mars": 169.945213058,
+        "mercury": 173.531363914,
+        "moon": 213.601935967,
+        "rahu_mean": 310.899744026,
+        "rahu_true": 312.488503635,
+        "saturn": 182.349760989,
+        "sun": 168.522685121,
+        "venus": 133.906451759
+      },
+      "utc": "2100-10-06T23:05:00Z"
+    }
+  ],
+  "swissVersion": "2.10.03",
+  "validationScope": "INDPENDENT_REFERENCE_ONLY_NOT_APPLICATION_REGRESSION"
+}

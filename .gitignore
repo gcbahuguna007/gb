@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+APK_READY/
+android/local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# User-installed offline optional fonts (keep out of source distribution)
+public/assets/fonts/VesperLibre-*.ttf
+public/assets/fonts/Sumana-*.ttf
+
+# Required Noto font binaries are installed by release bootstrap, not committed
+public/fonts/NotoSansDevanagari-Regular.ttf
+public/assets/fonts/NotoSansDevanagari-Variable.woff2
+public/assets/fonts/NotoSansDevanagari-Latin-Variable.woff2
+
+# Owner-local font-inclusive source export (never distribute from source-only ZIP)
+FONT_READY_OUTPUT/

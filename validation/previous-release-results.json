@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-06",
+  "roadmap": [
+    {
+      "phase": "Crash recovery",
+      "status": "implemented",
+      "detail": "App and per-screen error boundaries, home/retry/reload, pre-JavaScript loading fallback."
+    },
+    {
+      "phase": "Startup loading",
+      "status": "implemented",
+      "detail": "22 heavy screens use React.lazy and Suspense. Main JS 1239258 bytes versus approximately 3386170 previously; other shared/lazy chunks still load as required."
+    },
+    {
+      "phase": "Panchang responsiveness",
+      "status": "implemented",
+      "detail": "Monthly and daily tasks use existing Worker dispatcher. Removed automatic computation of four adjacent days and two adjacent months. Request keys include full parameters; completed resource entries bounded to 32. Worker timeout 30 seconds. Non-Worker environments retain synchronous fallback."
+    },
+    {
+      "phase": "Offline updates",
+      "status": "implemented",
+      "detail": "Explicit update button, atomic core installation, optional media failures tolerated, online retry after registration failure."
+    },
+    {
+      "phase": "Validation",
+      "status": "partial",
+      "detail": "TypeScript and production build pass. 315 tests: 300 pass, 15 fail. Seven new regressions pass. Browser install failed with invalid downloaded archive, so browser/mobile E2E unverified."
+    },
+    {
+      "phase": "Delivery",
+      "status": "complete",
+      "detail": "Source, lockfile, roadmap, validation report and test output packaged."
+    }
+  ],
+  "remaining": [
+    "No Android project or APK build verified",
+    "Browser rendering, device responsiveness and real service-worker update lifecycle require device/browser testing",
+    "15 existing suite failures remain; see validation/stability-tests.log",
+    "Main bundle still exceeds 500 kB warning threshold",
+    "Some original calendar festival dates are hardcoded for November 2026; astronomical correctness across locations has not been independently certified"
+  ],
+  "validation": {
+    "build": "PASS",
+    "typescript": "PASS",
+    "tests": {
+      "total": 315,
+      "pass": 300,
+      "fail": 15
+    },
+    "new_regressions": 7,
+    "browser": "BLOCKED: browser binary download invalid"
+  }
+}

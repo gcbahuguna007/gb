@@ -1,0 +1,7 @@
+GeoNames India populated places (IN.zip) — https://www.geonames.org/
+Source extract: https://download.geonames.org/export/dump/IN.zip
+Downloaded: 2026-11-08. Adapted for offline search with compact per-letter shards.
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+GeoNames provides data "as is", without warranty of accuracy, completeness or timeliness.
+Coordinates are reference points for named settlements, NOT exact birth addresses.

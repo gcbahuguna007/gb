@@ -1,0 +1,1807 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('/assets/fonts/NotoSansDevanagari-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans Devanagari Latin';
+  src: url('/assets/fonts/NotoSansDevanagari-Latin-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Phase 230: one offline bilingual family. The two existing locally bundled
+   Noto variable assets cover different Unicode scripts: Android never needs
+   a network font, and Latin digits stay visually consistent with Hindi. */
+@font-face {
+  font-family: 'Jyotish Bilingual';
+  src: url('/assets/fonts/NotoSansDevanagari-Variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D;
+}
+@font-face {
+  font-family: 'Jyotish Bilingual';
+  src: url('/assets/fonts/NotoSansDevanagari-Latin-Variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-024F, U+1E00-1EFF, U+2000-206F, U+20B9;
+}
+
+/* Phase290: optional, user-supplied OFL fonts. Assets are installed locally
+   from the two original ZIPs; no network access or font binary in source ZIP.
+   Keep Noto as the default and fallback when an optional file is unavailable. */
+@font-face {
+  font-family: 'JGB Vesper Libre';
+  src: url('/assets/fonts/VesperLibre-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JGB Vesper Libre';
+  src: url('/assets/fonts/VesperLibre-Medium.ttf') format('truetype');
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JGB Vesper Libre';
+  src: url('/assets/fonts/VesperLibre-Bold.ttf') format('truetype');
+  font-weight: 700 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JGB Vesper Libre';
+  src: url('/assets/fonts/VesperLibre-Heavy.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JGB Sumana';
+  src: url('/assets/fonts/Sumana-Regular.ttf') format('truetype');
+  font-weight: 400 500 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JGB Sumana';
+  src: url('/assets/fonts/Sumana-Bold.ttf') format('truetype');
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Preserve printed Kundli page metrics independently of the UI font choice. */
+.kundli-document-page, .kundli-document-page .font-devanagari {
+  font-family: 'Jyotish Bilingual', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari, 'Jyotish Bilingual', 'Noto Sans Devanagari', system-ui, sans-serif);
+  line-height: 1.45;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+/* Use balanced bilingual typography on UI only; never resize Kundli SVG or
+   the fixed-geometry PDF canvas. */
+.app-readable-shell :where(h1, h2, h3) {
+  line-height: 1.4;
+  font-kerning: normal;
+}
+.app-readable-shell :where(p, label, button, input, select, textarea) {
+  font-kerning: normal;
+}
+.app-readable-shell :lang(en) {
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Shared interaction, safe-area and readability rules. */
+html { scroll-padding-top: 100px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; }
+button, input, select, textarea { font-family: inherit; }
+button:not(:disabled) { cursor: pointer; }
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #0f766e; outline-offset: 3px;
+}
+.skip-link { position: fixed; top: -100px; left: 12px; z-index: 10000; padding: 12px; background: white; color: #163b39; border-radius: 8px; }
+.skip-link:focus { top: 12px; }
+#main-content { padding-bottom: calc(var(--jgb-bottom-nav-height, 86px) + 16px); }
+/* On Android SystemBars + viewport-fit=contain reserve the entire status strip
+   outside the WebView. Keep sticky header at top:0 inside the safe viewport.
+   On mobile browsers the contain viewport similarly avoids double spacing. */
+[data-testid="app-main-header"] { margin-top: 0; }
+[data-testid="app-main-header"] button { min-width: 44px; min-height: 44px; }
+[data-testid="home-primary-grid"] button { min-height: 112px; }
+[data-testid="home-primary-grid"] button span { white-space: normal; line-height: 1.6; }
+.app-readable-shell { font-size: calc(16px * var(--appearance-text-scale, 1)); }
+
+/* Phase 225: palette variables are consumed by visible app surfaces, not merely saved.
+   Scope to the app shell; never recolor SVG chart lines, reports or PDF pages. */
+:root {
+  --appearance-accent: #0F766E;
+  --appearance-surface: #F6FBF9;
+  --appearance-panel: #FFFFFF;
+  --appearance-ink: #163B39;
+  --appearance-muted: #4A6B68;
+  --appearance-border: #DCEBE5;
+  --appearance-active: #E2F6EF;
+}
+@media screen {
+  .app-readable-shell { background-color: var(--appearance-surface) !important; color: var(--appearance-ink); }
+  [data-testid="app-main-header"], [data-testid="bottom-navigation-bar"],
+  [data-testid="setting-fullscreen-page"] > header {
+    background-color: color-mix(in srgb, var(--appearance-panel) 80%, transparent) !important;
+    border-color: var(--appearance-border) !important;
+  }
+  [data-testid="home-screen-hub"] .home-overview,
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"],
+  [data-testid="home-secondary-tools"] {
+    background-color: transparent !important;
+    border-color: var(--appearance-border) !important;
+    color: var(--appearance-ink);
+  }
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"]:is(:focus-visible, :hover) {
+    border-color: var(--appearance-accent) !important;
+  }
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"] > span,
+  [data-testid="app-main-header"] h1,
+  [data-testid="home-secondary-tools"] h2 { color: var(--appearance-ink) !important; }
+  /* Shared primary buttons/tabs across content screens. Print, charts, and
+     fullscreen sensor dial are intentionally excluded from recoloring. */
+  #main-content:not([data-app-screen="pdf"]):not([data-app-screen="disha"]) :is(button, [role="tab"])[class~="bg-[#0F766E]"] {
+    background-color: var(--appearance-accent) !important;
+  }
+  #main-content:not([data-app-screen="pdf"]):not([data-app-screen="disha"]) :is(button, [role="tab"])[class~="text-[#0F766E]"] {
+    color: var(--appearance-accent) !important;
+  }
+  [data-testid="app-main-header"] :is(button, svg)[class~="text-[#0F766E]"] {
+    color: var(--appearance-accent) !important;
+  }
+  [data-testid="bottom-navigation-bar"] button[aria-current="page"] {
+    background-color: var(--appearance-active) !important;
+    color: var(--appearance-accent) !important;
+  }
+  [data-testid="bottom-navigation-bar"] button[aria-current="page"] :is(svg, span) {
+    color: var(--appearance-accent) !important;
+  }
+  [data-testid="bottom-navigation-bar"] button:not([aria-current="page"]):is(:focus-visible, :hover) {
+    background-color: var(--appearance-active) !important;
+  }
+  [data-testid="setting-fullscreen-page"] { background-color: var(--appearance-surface) !important; }
+  [data-testid="setting-fullscreen-page"] [data-testid="home-secondary-tools"] { border-color: var(--appearance-border) !important; }
+  :where([data-testid="app-main-header"], [data-testid="home-secondary-tools"], [data-testid="bottom-navigation-bar"]) button:focus-visible {
+    outline-color: var(--appearance-accent);
+  }
+  html[data-appearance-motion="reduced"] .app-readable-shell *,
+  html[data-appearance-motion="reduced"] .app-readable-shell *::before,
+  html[data-appearance-motion="reduced"] .app-readable-shell *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Phase 231: watermark-first screen design. Keep every feature button functional,
+   remove opaque decorative shells that previously hid the centered brand image.
+   Never flatten a print/document sheet, input, chart canvas, dialog or safety notice. */
+:root { --brand-screen-opacity: 0.10; }
+@media screen {
+  .brand-global-watermark {
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .brand-global-watermark img {
+    object-fit: contain;
+    object-position: center center;
+    max-width: 94vw;
+    max-height: 82dvh;
+  }
+  [data-testid="home-screen-hub"] .home-overview,
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"],
+  [data-testid="home-secondary-tools"] {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  [data-testid="home-screen-hub"] .home-overview { border: 0 !important; }
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"] {
+    border-color: color-mix(in srgb, var(--appearance-border) 75%, transparent) !important;
+  }
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"]:is(:hover, :focus-visible) {
+    border-color: var(--appearance-accent) !important;
+    background-color: color-mix(in srgb, var(--appearance-panel) 22%, transparent) !important;
+  }
+  /* Phase289: the old global white-card flattening rules are retired.
+     Their near-transparent surfaces made Muhurat, Sankalp, Panchang and
+     research pages hard to scan. Keep those components' own backgrounds,
+     accessible warnings, input fields, charts and PDF sheets intact. */
+  /* The settings/tools directory is a required navigable page. Its own watermark
+     is visible even while the directory is portalled outside the app shell. */
+  .page-hub-watermark-surface { isolation: isolate; }
+  .page-hub-watermark-surface > div { position: relative; z-index: 1; }
+  .page-hub-watermark-surface::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url('/assets/aistudio/IMG_20261019_200609_b2560f1b.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: min(94vw, 960px) auto;
+    opacity: var(--brand-screen-opacity);
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
+  [data-testid="setting-fullscreen-page"] > header {
+    background-color: color-mix(in srgb, var(--appearance-panel) 80%, transparent) !important;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid="home-secondary-tools"] {
+    border: 0 !important;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="home-tool-"] {
+    background-color: transparent !important;
+    border-color: var(--appearance-border);
+  }
+}
+@media (max-width: 480px) {
+  .brand-global-watermark img { max-width: 96vw; max-height: 78dvh; }
+}
+
+/* Print preview (Kundli pages): exactly one logo per sheet, behind all text. */
+:root { --brand-print-opacity: 0.055; }
+.kundli-document-page:not([data-brand-cover-page])::before {
+  content: "";
+  position: absolute;
+  inset: 25% 14%;
+  background: url('/assets/aistudio/IMG_20261019_200609_b2560f1b.png') center center / contain no-repeat;
+  opacity: var(--brand-print-opacity);
+  /* Keep it visible even on opaque table/chart cards while leaving text readable. */
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+/* Keep content above watermark without overriding the geometrically centred cover overlay. */
+.kundli-document-page > :not([data-testid="jgb-cover-centered-image-container"]) { position: relative; }
+
+/* The old app fixed many readable labels to 9–12px and never applied the
+   appearance text-size setting to those Tailwind pixel utilities. Keep the
+   enlargement focused on mobile text: the Kundli SVG and accurate numerical
+   geometry are intentionally not scaled. Buttons/tabs reflow independently. */
+@media screen and (max-width: 639px) {
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[9px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[9.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(11.5px, calc(12px * var(--appearance-text-scale, 1)), 17px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[10px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[10.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(12px, calc(12.8px * var(--appearance-text-scale, 1)), 18px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[11px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[11.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(12.5px, calc(13.4px * var(--appearance-text-scale, 1)), 19px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[12px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[12.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) .text-xs:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(13px, calc(14px * var(--appearance-text-scale, 1)), 20px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[13px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[13.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(14px, calc(15px * var(--appearance-text-scale, 1)), 21px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[14px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[14.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) .text-sm:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(15px, calc(16px * var(--appearance-text-scale, 1)), 23px);
+  }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[15px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[15.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(16px, calc(17px * var(--appearance-text-scale, 1)), 24px);
+  }
+  :is(.app-readable-shell, .font-devanagari) .text-base:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *){
+    font-size: clamp(16px, calc(17.5px * var(--appearance-text-scale, 1)), 25px);
+  }
+
+  .app-readable-shell [role="tablist"] { min-width: 0; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+  .app-readable-shell [role="tablist"] > button { flex-shrink: 0; }
+  .app-readable-shell :where(p, li, td, th) { line-height: 1.55; }
+  .app-readable-shell :where(input, select, textarea) { min-height: 42px; }
+}
+
+/* Tablet/Desktop: the saved font-size setting now affects ordinary labels and
+   headings as well as mobile UI; dense tables, SVG, PDF sheets and fixed
+   compass marks keep their measured typography. */
+@media screen and (min-width: 640px) {
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[9px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[9.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(12px, calc(11px * var(--appearance-text-scale, 1)), 15px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[10px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[10.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(11.5px, calc(12px * var(--appearance-text-scale, 1)), 17px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[11px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[11.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(12.5px, calc(13px * var(--appearance-text-scale, 1)), 18px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[12px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[12.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) .text-xs:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(13px, calc(14px * var(--appearance-text-scale, 1)), 20px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[13px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[13.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(14px, calc(15px * var(--appearance-text-scale, 1)), 21px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[14px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[14.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) .text-sm:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(15px, calc(16px * var(--appearance-text-scale, 1)), 23px); }
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[15px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table),
+  :is(.app-readable-shell, .font-devanagari) [class~="text-[15.5px]"]:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(16px, calc(17px * var(--appearance-text-scale, 1)), 24px); }
+  :is(.app-readable-shell, .font-devanagari) .text-base:not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *):not(table *):not(table) { font-size: clamp(16px, calc(17.5px * var(--appearance-text-scale, 1)), 25px); }
+}
+
+/* Five fixed navigation columns must keep two-line labels readable at 320px;
+   independent of the broad text-scale control used by flowing content. */
+@media screen and (max-width: 639px) {
+  [data-testid="bottom-navigation-bar"] button > span:not([data-testid]) {
+    font-size: clamp(12px, calc(12px * var(--appearance-text-scale, 1)), 18px) !important;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  /* Prevent browser font enlargement from swallowing place/time inputs. */
+  :is(#main-content, .font-devanagari) :is(input, select, textarea) {
+    font-size: clamp(16px, calc(16px * var(--appearance-text-scale, 1)), 20px);
+  }
+}
+@media (max-width: 639px) {
+  [data-testid="app-header-customize-btn"], [data-testid="app-header-backup-btn"] { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  [data-testid="app-main-header"], [data-testid="bottom-navigation-bar"], .skip-link { display: none !important; }
+  .brand-global-watermark { display: none !important; }
+  #main-content { padding: 0; max-width: none; }
+  /* Browser Print/Save PDF for Panchang, Muhurat and other report screens. */
+  #main-content:not([data-app-screen="pdf"])::before {
+    content: "";
+    position: fixed;
+    inset: 20% 14%;
+    background: url('/assets/aistudio/IMG_20261019_200609_b2560f1b.png') center / contain no-repeat;
+    opacity: var(--brand-print-opacity);
+    pointer-events: none;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .kundli-document-page::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* Phase 233: Main Settings is the accessible single directory for all tools.
+   Reuse existing brand watermark; no opaque card layer is added. */
+@media screen {
+  [data-testid="setting-fullscreen-page"] {
+    color: var(--appearance-ink);
+  }
+  [data-testid="setting-fullscreen-page"] :is(h2,h3),
+  [data-testid="setting-fullscreen-page"] [data-testid^="home-tool-"] {
+    color: var(--appearance-ink) !important;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="setting-cat-filter-"][class*="bg-[#0F766E]"] {
+    background-color: var(--appearance-accent) !important;
+    color: #fff !important;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="setting-cat-filter-"]:focus-visible,
+  [data-testid="main-settings-theme-center"] button:focus-visible {
+    outline-color: var(--appearance-accent);
+  }
+  /* Density, corners, border and button-shape settings now have live,
+     visible effects on dashboard controls. Do not touch SVG/compass/PDF. */
+  [data-testid="home-primary-grid"] [data-testid^="home-card-"] {
+    /* Inline card preferences have precedence over visual theme defaults. */
+    border-width: var(--appearance-border-width, 1px) !important;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="home-tool-"] {
+    /* Tools use their configured button padding and corner radius. */
+  }
+  [data-testid="setting-fullscreen-page"] :is(
+    [data-testid="settings-theme-save"],
+    [data-testid="settings-theme-cancel"],
+    [data-testid="settings-theme-reset"],
+    [data-testid="settings-advanced-customization"]
+  ),
+  #main-content[data-app-screen="customize"] button {
+    border-radius: var(--appearance-button-radius, 10px) !important;
+  }
+  #main-content[data-app-screen="customize"] button:focus-visible {
+    outline-color: var(--appearance-accent);
+  }
+  /* Keep theme choices readable on low-opacity watermark backgrounds. */
+  [data-testid="main-settings-theme-center"] [data-testid="settings-theme-live-preview"] {
+    background-color: color-mix(in srgb, var(--appearance-surface) 85%, transparent) !important;
+  }
+  /* Saved motion preference applies even to a portalled settings screen. */
+  html[data-appearance-motion="reduced"] [data-testid="setting-fullscreen-page"] *,
+  html[data-appearance-motion="reduced"] [data-testid="setting-fullscreen-page"] *::before,
+  html[data-appearance-motion="reduced"] [data-testid="setting-fullscreen-page"] *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media screen {
+  /* Studio's fixed teal banner previously stayed teal in Royal/Indigo/Rose. */
+  [data-testid="app-customization-studio"] > div:first-child > div:first-child[class*="bg-gradient"] {
+    background: linear-gradient(115deg,
+      color-mix(in srgb, var(--appearance-accent) 86%, #162b2b),
+      var(--appearance-accent),
+      color-mix(in srgb, var(--appearance-accent) 83%, white)) !important;
+  }
+}
+
+/* Phase 260-D: no legacy inline PDF/AI-copy UI outside the two top menus.
+   [hidden] isn't sufficient when a Tailwind button specifies display:flex. */
+[data-export-restricted="true"] { display: none !important; }
+
+/* Phase289 — professional responsive card system.
+   Scope improvements to interactive application UI; never restyle Kundli
+   SVG/document dimensions, rendered PDF pages or compass instrumentation.
+   Saved palette, density, card radius and text-scale preferences remain live. */
+:root {
+  --jgb-card-fill: color-mix(in srgb, var(--appearance-panel) 96%, transparent);
+  --jgb-card-border: color-mix(in srgb, var(--appearance-border) 88%, var(--appearance-accent) 12%);
+  --jgb-card-elevation: 0 3px 10px rgb(18 56 52 / 5%), 0 1px 2px rgb(18 56 52 / 3%);
+  --jgb-card-elevation-hover: 0 11px 24px rgb(18 56 52 / 9%), 0 2px 7px rgb(18 56 52 / 4%);
+}
+@media screen {
+  /* Predictable outer gutters, wrapping and keyboard targets on small screens. */
+  .app-readable-shell, #main-content { min-width: 0; }
+  #main-content > * { max-width: 100%; min-width: 0; }
+  #main-content :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+    max-width: 100%;
+    min-width: 0;
+  }
+  #main-content :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea):focus-visible {
+    outline-color: var(--appearance-accent);
+    outline-offset: 1px;
+  }
+  #main-content :where(button, a)[aria-disabled="true"],
+  #main-content button:disabled { cursor: not-allowed; }
+
+  /* Harmonized top-level module cards. Applied only to explicitly marked
+     content panels (never calculation sheets, warning boxes or dropdowns). */
+  #main-content .jgb-module-card {
+    min-width: 0;
+    max-width: 100%;
+    border-color: var(--jgb-card-border) !important;
+    border-radius: clamp(12px, var(--appearance-radius, 14px), 22px) !important;
+    background-color: var(--jgb-card-fill) !important;
+    box-shadow: var(--jgb-card-elevation) !important;
+  }
+  #main-content .jgb-module-card :where(h2, h3, h4, p, label) {
+    overflow-wrap: break-word;
+  }
+  /* Home overview: a single quiet, clearly readable surface. */
+  [data-testid="home-screen-hub"].jgb-home-dashboard { gap: clamp(12px, 2vw, 22px); }
+  [data-testid="home-screen-hub"] .home-overview.jgb-overview-card {
+    background: var(--jgb-card-fill) !important;
+    border: 1px solid var(--jgb-card-border) !important;
+    border-top: 3px solid var(--appearance-accent) !important;
+    border-radius: clamp(14px, var(--appearance-radius, 18px), 24px) !important;
+    box-shadow: var(--jgb-card-elevation) !important;
+    padding: clamp(14px, 2.6vw, 24px) !important;
+    min-width: 0;
+  }
+  .jgb-overview-metric {
+    background: color-mix(in srgb, var(--appearance-surface) 66%, var(--appearance-panel));
+    border: 1px solid var(--appearance-border);
+    border-radius: 12px;
+    min-width: 0;
+    padding: 10px 12px;
+  }
+  .jgb-overview-metric dd { min-width: 0; line-height: 1.4; overflow-wrap: break-word; }
+
+  /* Eight main service cards share one surface, dimension system and interaction. */
+  [data-testid="home-primary-grid"] { align-items: stretch; gap: clamp(10px, 1.7vw, 16px); }
+  [data-testid="home-primary-grid"] .jgb-service-card {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    align-self: stretch;
+    background: var(--jgb-card-fill) !important;
+    border: var(--appearance-border-width, 1px) solid var(--jgb-card-border) !important;
+    border-radius: var(--appearance-radius, 14px);
+    box-shadow: var(--jgb-card-elevation) !important;
+    padding: clamp(8px, calc(var(--cust-card-padding, 14px) * var(--appearance-density, 1)), 32px);
+    overflow-wrap: break-word;
+    transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease, transform .18s ease;
+  }
+  [data-testid="home-primary-grid"] .jgb-service-card:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, var(--appearance-panel) 91%, var(--appearance-active)) !important;
+    border-color: var(--appearance-accent) !important;
+    box-shadow: var(--jgb-card-elevation-hover) !important;
+  }
+  [data-testid="home-primary-grid"] .jgb-service-card:active { transform: scale(.985); }
+  [data-testid="home-primary-grid"] .jgb-service-card[aria-expanded="true"] {
+    border-color: var(--appearance-accent) !important;
+    background: var(--appearance-active) !important;
+  }
+  .jgb-service-icon { flex: 0 0 auto; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 3%); }
+  .jgb-service-label { display: block; width: 100%; overflow-wrap: break-word; line-height: 1.4; }
+
+  /* All-tools settings directory: comfortable rows, no cramped half-width
+     description cards on a 320px phone; row/list modes remain user-selectable. */
+  [data-testid="setting-fullscreen-page"] [data-testid="home-secondary-tools"] { min-width: 0; }
+  [data-testid="setting-fullscreen-page"] [data-testid^="home-tool-group-"] { min-width: 0; }
+  [data-testid="setting-fullscreen-page"] .jgb-tool-card {
+    min-height: 74px;
+    border: 1px solid var(--jgb-card-border) !important;
+    background: var(--jgb-card-fill) !important;
+    border-radius: var(--appearance-radius, 14px);
+    box-shadow: 0 1px 3px rgb(18 56 52 / 4%);
+    padding: clamp(8px, calc(11px * var(--appearance-density, 1)), 24px);
+    gap: 10px;
+    text-align: left;
+  }
+  [data-testid="setting-fullscreen-page"] .jgb-tool-card:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, var(--appearance-panel) 90%, var(--appearance-active)) !important;
+    border-color: var(--appearance-accent) !important;
+    box-shadow: var(--jgb-card-elevation);
+  }
+  .jgb-tool-card__description { font-size: clamp(11px, .82rem, 14px); line-height: 1.45; }
+  .jgb-tool-card__title { font-size: clamp(13px, .91rem, 16px); line-height: 1.45; }
+  [data-testid="setting-fullscreen-page"] [data-testid="main-settings-theme-center"] {
+    background: var(--jgb-card-fill);
+    padding: clamp(12px, 2vw, 20px);
+    border: 1px solid var(--appearance-border) !important;
+    border-radius: var(--appearance-radius, 14px);
+    box-shadow: var(--jgb-card-elevation);
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="settings-theme-"] {
+    overflow-wrap: break-word;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid="setting-tools-search-input"] {
+    background: var(--appearance-panel);
+    color: var(--appearance-ink);
+    border-color: var(--appearance-border);
+    border-radius: 12px;
+    min-height: 46px;
+  }
+  [data-testid="setting-fullscreen-page"] [data-testid^="setting-cat-filter-"] { flex-shrink: 0; }
+
+  /* Navigation and header stay legible and steady while scrolling. */
+  [data-testid="app-main-header"] { box-shadow: 0 2px 12px rgb(18 56 52 / 6%); }
+  [data-testid="bottom-navigation-bar"] {
+    box-shadow: 0 -4px 16px rgb(18 56 52 / 8%);
+    border-color: var(--appearance-border) !important;
+  }
+  [data-testid="bottom-navigation-bar"] button { min-width: 0; }
+  [data-testid="bottom-navigation-bar"] button:focus-visible { outline-offset: -4px; }
+}
+@media screen and (max-width: 639px) {
+  [data-testid="home-primary-grid"] .jgb-service-card { min-height: 116px; gap: 8px; }
+  [data-testid="home-primary-grid"] .jgb-service-label { line-height: 1.38; }
+  [data-testid="home-screen-hub"] .home-overview.jgb-overview-card { padding: 14px !important; }
+  [data-testid="main-settings-directory-content"] { padding-left: 12px; padding-right: 12px; }
+  [data-testid="setting-fullscreen-page"] .jgb-tool-card { min-height: 76px; }
+}
+@media screen and (max-width: 359px) {
+  [data-testid="home-primary-grid"] { gap: 8px; }
+  /* Keep the configured card padding at 320px instead of silently replacing it. */
+  [data-testid="home-primary-grid"] .jgb-service-icon { max-width: 46px; max-height: 46px; }
+}
+@media screen and (min-width: 640px) {
+  [data-testid="home-primary-grid"] .jgb-service-card { min-height: 126px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-testid="home-primary-grid"] .jgb-service-card,
+  [data-testid="setting-fullscreen-page"] .jgb-tool-card { transition: none !important; transform: none !important; }
+}
+@media print {
+  [data-testid="home-primary-grid"] .jgb-service-card,
+  [data-testid="home-screen-hub"] .home-overview.jgb-overview-card,
+  [data-testid="setting-fullscreen-page"] .jgb-tool-card { box-shadow: none !important; }
+}
+
+/* Phase291: clearly recognizable interactive indicators in all colour themes. */
+[data-testid="bottom-navigation-bar"] [data-testid$="-active-indicator"] {
+  background-color: var(--appearance-accent, #0F766E) !important;
+  min-height: 3px;
+}
+[data-testid="home-primary-grid"] .jgb-service-icon,
+[data-testid="setting-fullscreen-page"] .jgb-tool-card svg { color: var(--appearance-accent, #0F766E); }
+[data-testid="setting-fullscreen-page"] [data-testid="setting-tools-category-scroll"] {
+  scrollbar-width: thin;
+  scrollbar-color: var(--appearance-accent, #0F766E) transparent;
+}
+[data-testid="setting-fullscreen-page"] [data-testid="setting-tools-category-scroll"]::-webkit-scrollbar { display: block; height: 4px; }
+[data-testid="setting-fullscreen-page"] [data-testid="setting-tools-category-scroll"]::-webkit-scrollbar-thumb { background: var(--appearance-accent, #0F766E); border-radius: 5px; }
+@media screen and (max-width: 359px) {
+  [data-testid="app-main-header"]:not([data-current-screen="home"]) [data-testid="app-header-profile-btn"] { display: none; }
+  [data-testid="app-main-header"] [data-testid="app-header-home-btn"] { display: none; }
+}
+
+@media screen and (min-width: 360px) and (max-width: 479px) {
+  [data-testid="app-main-header"] [data-testid="app-header-home-btn"] { display: none; }
+  [data-testid="app-main-header"]:not([data-current-screen="home"]) [data-testid="app-header-profile-btn"] { display: none; }
+}
+
+/* Phase292: typography and palette consistency for actual mobile navigation.
+   Keep PDF sheets, Kundli SVG geometry and numerical tables untouched. */
+@media screen {
+  [data-testid="bottom-navigation-bar"] button:not([aria-current="page"]) :is(svg, span:not([data-testid])) {
+    color: var(--appearance-muted) !important;
+  }
+  [data-testid="app-main-header"] [data-testid="app-header-back-btn"] svg,
+  [data-testid="app-main-header"] [data-testid="app-header-home-btn"] svg {
+    color: var(--appearance-accent) !important;
+  }
+  [data-testid="app-main-header"] [data-testid="app-header-profile-btn"] > div:first-child {
+    background-color: var(--appearance-accent) !important;
+  }
+  .jgb-export-trigger {
+    background: var(--appearance-panel, white);
+    border-color: var(--appearance-border, #D8E5DF);
+    color: var(--appearance-accent, #0F766E);
+    outline-color: var(--appearance-accent, #0F766E);
+  }
+  .jgb-export-trigger:is(:hover, :focus-visible) { background: var(--appearance-active, #EAF7F1); }
+  .jgb-export-popover {
+    background: var(--appearance-panel, white);
+    border-color: var(--appearance-border, #D8E5DF);
+    color: var(--appearance-ink, #163B39);
+  }
+  .jgb-export-item:is(:hover, :focus-visible) {
+    background: var(--appearance-active, #EAF7F1);
+    outline-color: var(--appearance-accent, #0F766E);
+  }
+}
+/* Small-screen header must prioritize title and its export action. */
+@media screen and (max-width: 359px) {
+  [data-testid="app-main-header"]:not([data-current-screen="home"]) [data-testid="brand-logo-emblem-frame"] { display: none; }
+}
+
+/* Phase293 — Daily Panchang visual design system.
+   Only the Panchang screens are themed. Calendar data, time computations,
+   festival rules, Kundli/PDF geometry and saved appearance preferences stay intact. */
+@media screen {
+  .dp-shell {
+    --dp-accent: var(--appearance-accent, #0f766e);
+    --dp-ink: var(--appearance-ink, #163b39);
+    --dp-muted: var(--appearance-muted, #4a6b68);
+    --dp-panel: var(--appearance-panel, #fff);
+    --dp-line: color-mix(in srgb, var(--appearance-border, #dcebe5) 78%, var(--dp-accent) 22%);
+    --dp-soft: color-mix(in srgb, var(--appearance-active, #e2f6ef) 58%, var(--dp-panel) 42%);
+    --dp-canvas: color-mix(in srgb, var(--dp-panel) 80%, var(--appearance-active, #e2f6ef) 20%);
+    --dp-header: color-mix(in srgb, var(--dp-panel) 84%, var(--appearance-active, #e2f6ef) 16%);
+    --dp-deep: color-mix(in srgb, var(--dp-accent) 78%, #152a26 22%);
+    color: var(--dp-ink);
+    overflow-wrap: anywhere;
+  }
+  .dp-calendar, .dp-detail, .dp-festival-screen { min-width: 0; }
+  .dp-calendar {
+    background: var(--dp-panel) !important;
+    border: 1px solid var(--dp-line);
+    box-shadow: 0 6px 24px rgb(33 37 36 / 7%);
+  }
+  .dp-brand-header {
+    background: linear-gradient(115deg, var(--dp-header), var(--dp-panel)) !important;
+    border-color: var(--dp-line) !important;
+    color: var(--dp-ink) !important;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .dp-brand-header > div:first-child { flex: 1 1 164px; min-width: 0; }
+  .dp-brand-header > div:last-child { margin-inline-start: auto; }
+  .dp-brand-header :is(span,button) { color: var(--dp-ink) !important; }
+  .dp-brand-header .dp-icon-action, .dp-icon-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 7px;
+    border-radius: 12px;
+  }
+  .dp-brand-header .dp-icon-action:is(:hover,:focus-visible) { background: var(--dp-soft); }
+  .dp-shell :is(button, [role="button"], input, select):focus-visible {
+    outline: 3px solid var(--dp-accent);
+    outline-offset: -2px;
+  }
+  .dp-calendar-search {
+    background: var(--dp-soft) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-calendar-search input {
+    min-height: 44px;
+    width: 100%;
+    min-width: 0;
+    border-radius: 10px;
+    background: var(--dp-panel) !important;
+    color: var(--dp-ink) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-calendar-toolbar {
+    background: var(--dp-header) !important;
+    border-color: var(--dp-line) !important;
+    grid-template-columns: repeat(5,minmax(0,1fr));
+  }
+  .dp-calendar-toolbar .dp-toolbar-action {
+    padding: 8px 2px;
+    min-height: 68px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    transition: background-color 140ms ease, border-color 140ms ease;
+  }
+  .dp-calendar-toolbar .dp-toolbar-action:is(:hover,:focus-visible) {
+    background: var(--dp-soft);
+    border-color: var(--dp-line);
+  }
+  .dp-calendar-toolbar .dp-toolbar-label {
+    color: var(--dp-ink) !important;
+    font-size: clamp(10.5px, 2.4vw, 12.5px);
+    line-height: 1.45;
+  }
+  .dp-banner-frame { background: var(--dp-canvas) !important; }
+  .dp-calendar-summary,
+  .dp-detail-summary,
+  .dp-festival-topbar {
+    background: linear-gradient(125deg, var(--dp-deep), var(--dp-accent)) !important;
+    border-color: var(--dp-line) !important;
+    color: white;
+  }
+  .dp-calendar-summary { box-shadow: 0 3px 12px rgb(0 0 0 / 9%); }
+  .dp-calendar-summary > div:first-child > div:first-child { min-width: 0; }
+  .dp-calendar-summary .dp-summary-city {
+    color: #fff !important;
+    max-width: 84px;
+    overflow-wrap: anywhere;
+  }
+  .dp-calendar-summary .dp-summary-date { max-width: 115px; }
+  .dp-calendar-summary .dp-summary-date > div { white-space: normal; }
+  .dp-calendar-summary [class*="truncate"] { text-overflow: ellipsis; }
+  .dp-calendar-grid {
+    background: var(--dp-canvas) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-calendar-grid .dp-weekday-row { border-color: var(--dp-line) !important; }
+  .dp-weekday {
+    background: var(--dp-deep) !important;
+    border-color: color-mix(in srgb, var(--dp-panel) 28%, var(--dp-deep)) !important;
+  }
+  .dp-weekday:first-child {
+    background: color-mix(in srgb, var(--dp-deep) 72%, #a83b27) !important;
+  }
+  .dp-day-cell {
+    color: var(--dp-ink);
+    background: var(--dp-canvas) !important;
+    border-color: var(--dp-line) !important;
+    transition: background-color 130ms ease, box-shadow 130ms ease;
+  }
+  .dp-day-cell[data-current-month="false"] { opacity: .66; background: var(--dp-header) !important; }
+  .dp-day-cell:is(:hover,:focus-visible):not([data-selected="true"]) {
+    background: var(--dp-soft) !important;
+    box-shadow: inset 0 0 0 1px var(--dp-accent);
+  }
+  .dp-day-cell[data-today="true"]:not([data-selected="true"]) {
+    background: var(--dp-soft) !important;
+    box-shadow: inset 0 0 0 2px var(--dp-accent);
+  }
+  .dp-day-cell[data-today="true"]:not([data-selected="true"]) span:not([aria-hidden]) {
+    color: var(--dp-ink) !important;
+  }
+  .dp-day-cell[data-selected="true"] {
+    background: var(--dp-accent) !important;
+    box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--dp-panel) 65%, var(--dp-accent));
+  }
+  .dp-day-cell[data-selected="true"] :is(span,div) { color: white !important; }
+  .dp-day-cell[data-selected="true"]:focus-visible { outline-color: #fff; outline-offset: -4px; }
+  .dp-feature-strip { background: var(--dp-header) !important; border-color: var(--dp-line) !important; }
+  .dp-feature-list { background: var(--dp-panel) !important; }
+  .dp-feature-band { color: var(--dp-ink) !important; }
+  .dp-feature-band + .dp-feature-band { border-top: 1px solid var(--dp-line); }
+  .dp-feature-band:is(:hover,:focus-visible) { background: var(--dp-soft); }
+  .dp-festival-list { background: var(--dp-panel) !important; }
+  .dp-festival-heading {
+    background: var(--dp-deep) !important;
+    color: #fff !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-festival-row {
+    background: var(--dp-panel) !important;
+    border-color: var(--dp-line) !important;
+    min-height: 50px;
+  }
+  .dp-festival-row:nth-child(even) { background: var(--dp-canvas) !important; }
+  .dp-festival-row:is(:hover,:focus-visible) { background: var(--dp-soft) !important; }
+  .dp-festival-row .dp-festival-date {
+    width: clamp(104px, 31%, 144px);
+    border-right: 1px solid var(--dp-line);
+    color: var(--dp-ink) !important;
+    background: transparent !important;
+  }
+  .dp-festival-row .dp-festival-date[class*="bg-[#837400]"] {
+    background: var(--dp-accent) !important;
+    color: #fff !important;
+  }
+  .dp-festival-names,
+  .dp-festival-link { color: var(--dp-ink) !important; }
+  .dp-festival-link:is(:hover,:focus-visible) { color: var(--dp-accent) !important; }
+  .dp-detail-summary { box-shadow: 0 5px 16px rgb(0 0 0 / 8%); }
+  .dp-detail-time, .dp-sunmoon-card, .dp-section-card {
+    background: var(--dp-panel) !important;
+    border-color: var(--dp-line) !important;
+    color: var(--dp-ink);
+  }
+  .dp-detail-time { overflow: visible; }
+  .dp-sunmoon-card > div {
+    min-width: 0;
+    min-height: 58px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 4px 8px;
+    border-right: 1px solid var(--dp-line);
+    border-bottom: 1px solid var(--dp-line);
+    padding: 10px;
+  }
+  .dp-sunmoon-card > div :is(span) { white-space: normal !important; overflow-wrap: anywhere; }
+  .dp-sunmoon-card > div > span:last-child { margin-inline-start: auto; }
+  .dp-section-card > button {
+    min-height: 48px;
+    background: var(--dp-soft) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-section-card > button h3 { color: var(--dp-ink) !important; }
+  .dp-festival-hero { background: var(--dp-panel) !important; border-color: var(--dp-line) !important; }
+  .dp-festival-topbar button { min-height: 44px; }
+  .dp-festival-topbar h2 { min-width: 0; }
+  .dp-shell [data-testid="panchang-recent-cached-strip"] {
+    background: var(--dp-panel) !important;
+    color: var(--dp-ink) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-shell [data-testid^="panchang-cached-chip-"] {
+    min-height: 44px;
+    background: var(--dp-soft) !important;
+    color: var(--dp-ink) !important;
+    border-color: var(--dp-line) !important;
+  }
+}
+@media screen and (max-width: 359px) {
+  .dp-calendar-toolbar { padding: 6px 3px; gap: 2px; }
+  .dp-calendar-toolbar .dp-toolbar-action { padding: 6px 1px; min-height: 64px; }
+  .dp-calendar-toolbar .dp-toolbar-action svg { max-width: 25px; max-height: 25px; }
+  .dp-calendar-summary { padding: 10px 8px; }
+  .dp-calendar-summary .dp-summary-city { max-width: 66px; font-size: 10px; }
+  .dp-calendar-summary .dp-summary-date { max-width: 90px; }
+  .dp-festival-row .dp-festival-date { width: 100px; padding: 9px 6px; }
+  .dp-sunmoon-card > div { padding: 8px 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dp-shell .dp-day-cell, .dp-shell .dp-toolbar-action { transition: none !important; }
+}
+@media print {
+  .dp-shell .dp-calendar, .dp-shell .dp-detail-summary { box-shadow: none !important; }
+}
+
+/* All neutral daily-detail sections share the chosen appearance. Deliberate
+   green (auspicious) and rose (cautionary) timing panels keep their meaning. */
+@media screen {
+  .dp-detail :is(
+    [data-testid="panchang-samvat-card"],
+    [data-testid="panchang-saura-vivaran"],
+    [data-testid^="detail-section-"]:not([data-testid="detail-section-shubh-samay"]):not([data-testid="detail-section-ashubh-samay"])
+  ) {
+    border-color: var(--dp-line) !important;
+    background: var(--dp-panel) !important;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgb(12 30 27 / 4%);
+  }
+  .dp-detail :is(
+    [data-testid="panchang-samvat-card"],
+    [data-testid="panchang-saura-vivaran"],
+    [data-testid^="detail-section-"]:not([data-testid="detail-section-shubh-samay"]):not([data-testid="detail-section-ashubh-samay"])
+  ) > button:first-child {
+    background: var(--dp-soft) !important;
+    border-color: var(--dp-line) !important;
+    min-height: 48px;
+  }
+  .dp-detail :is(
+    [data-testid="panchang-samvat-card"],
+    [data-testid="panchang-saura-vivaran"],
+    [data-testid^="detail-section-"]:not([data-testid="detail-section-shubh-samay"]):not([data-testid="detail-section-ashubh-samay"])
+  ) > button:first-child h3 { color: var(--dp-ink) !important; }
+  .dp-detail [data-testid^="time-format-btn-"] {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+  .dp-detail [data-testid^="time-format-btn-"][aria-pressed="true"] {
+    background: var(--dp-accent) !important;
+    color: white !important;
+  }
+  .dp-detail [data-testid^="time-format-btn-"][aria-pressed="false"] {
+    background: transparent !important;
+    color: var(--dp-ink) !important;
+  }
+  .dp-detail [data-testid^="time-format-btn-"]:is(:hover,:focus-visible) {
+    outline-color: var(--dp-accent);
+  }
+}
+
+/* Phase297 — remaining daily-festival pre-build UI safeguards.
+   Theme-neutral surfaces inherit the user's appearance; Ekadashi good/caution
+   labels and their semantic colours intentionally remain unchanged. */
+@media screen {
+  .dp-festival-hero .dp-festival-heading {
+    border-color: var(--dp-line) !important;
+    background: var(--dp-header) !important;
+  }
+  .dp-festival-hero .dp-festival-heading :is(h3, div, span) {
+    color: var(--dp-ink) !important;
+  }
+  .dp-festival-hero .dp-festival-primary-card {
+    background: var(--dp-deep) !important;
+    border-color: var(--dp-accent) !important;
+  }
+  .dp-festival-screen [data-testid="festival-clock-format-controls"] {
+    min-width: 0;
+    max-width: 100%;
+    background: var(--dp-panel) !important;
+    border-color: var(--dp-line) !important;
+  }
+  .dp-festival-screen [data-testid="festival-clock-format-controls"] button {
+    min-width: 64px;
+    min-height: 44px;
+    white-space: normal;
+    padding-inline: 9px;
+  }
+  .dp-festival-screen [data-testid="festival-clock-format-controls"] button[aria-pressed="true"] {
+    background: var(--dp-accent) !important;
+    color: #fff !important;
+  }
+  .dp-festival-screen [data-testid="festival-clock-format-controls"] button[aria-pressed="false"] {
+    background: transparent !important;
+    color: var(--dp-ink) !important;
+  }
+  .dp-festival-screen [data-testid="festival-copy-details-btn"] {
+    min-height: 44px;
+    background: var(--dp-soft) !important;
+    border-color: var(--dp-line) !important;
+    color: var(--dp-ink) !important;
+  }
+  .dp-festival-screen [data-testid="festival-copy-details-btn"]:is(:hover,:focus-visible) {
+    background: var(--dp-header) !important;
+  }
+}
+
+/* Phase 425 — remove opaque white UI layers throughout the interactive app.
+   The existing single app watermark stays underneath every form/card without
+   intercepting taps. This is deliberately a SCREEN-ONLY styling change: the
+   Kundli print pages, PDF canvases, charts' SVG fills and alerts keep their
+   own content and contrast. Never set opacity on whole parent containers: that
+   would fade buttons, labels and user-entered details. */
+@media screen {
+  .app-readable-shell {
+    --jgb-card-fill: transparent;
+    --appearance-panel: transparent;
+    --jgb-watermark-field-fill: rgb(240 249 245 / 44%);
+    --jgb-watermark-chrome-fill: rgb(246 251 249 / 52%);
+  }
+
+  /* Previously a later Phase289 rule restored 96% white to the main service
+     cards, undoing the earlier watermark-first design. Remove that fill for
+     ALL screens, not only the Kundli form. */
+  .app-readable-shell :is(.jgb-module-card, .jgb-service-card, .jgb-overview-card, .jgb-settings-card),
+  .app-readable-shell [data-testid="home-screen-hub"] .home-overview.jgb-overview-card,
+  .app-readable-shell [data-testid="home-primary-grid"] .jgb-service-card {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  /* Structural light surfaces used in the app's forms, cards, directories and
+     tool screens. Only neutral white/near-white utilities are flattened;
+     intentional accent, error and warning backgrounds remain untouched. */
+  .app-readable-shell #main-content :is(div, form, section, article, header, aside, nav, fieldset, table, ul, li):is(
+    [class~="bg-white"], [class~="bg-white/95"], [class~="bg-white/90"],
+    [class~="bg-white/85"], [class~="bg-white/80"], [class~="bg-white/70"],
+    [class~="bg-white/60"], [class~="bg-[#FFFFFF]"], [class~="bg-[#fff]"],
+    [class~="bg-[#F6FBF9]"], [class~="bg-[#F6FBF9]/70"],
+    [class~="bg-[#F9FCFB]"], [class~="bg-[#FCFDFD]"],
+    [class~="bg-[#FAFDFB]"], [class~="bg-[#F7FCFA]"],
+    [class~="bg-[#F4FBF9]"], [class~="bg-[#F8FAF9]"],
+    [class~="bg-[#FCFDFC]"], [class~="bg-[#FAF7F2]"],
+    [class~="bg-[#FAF6EC]"], [class~="bg-[#FFFCF5]"],
+    [class~="bg-[#FFFDF8]"], [class~="bg-[#FFFDF7]"],
+    [class~="bg-[#FFFDF6]"], [class~="bg-[#FFFDF5]"]
+  ):not(.kundli-document-page):not(.kundli-document-page *) {
+    background-color: transparent !important;
+    box-shadow: none;
+  }
+
+  /* Light panels built from CSS theme variables instead of Tailwind classes. */
+  .app-readable-shell #main-content :is(.bg-card, .bg-popover, .bg-background),
+  .app-readable-shell [data-testid="setting-fullscreen-page"],
+  .app-readable-shell #main-content [data-testid="home-secondary-tools"] {
+    background-color: transparent !important;
+  }
+
+  /* Keep the editable controls visually distinct yet translucent; unlike a
+     100%-white input they no longer make a solid rectangle over the logo. */
+  .app-readable-shell #main-content :is(input, select, textarea, button):is(
+    [class~="bg-white"], [class~="bg-white/95"], [class~="bg-white/90"],
+    [class~="bg-[#F6FBF9]"], [class~="bg-[#F7FCFA]"]
+  ):not([type="checkbox"]):not([type="radio"]):not([aria-pressed="true"]):not([aria-selected="true"]) {
+    background-color: var(--jgb-watermark-field-fill) !important;
+  }
+
+  /* Keep the fixed navigation visible, but do not put another opaque white
+     strip on top of the same central watermark. */
+  .app-readable-shell [data-testid="app-main-header"],
+  .app-readable-shell [data-testid="bottom-navigation-bar"],
+  .app-readable-shell [data-testid="setting-fullscreen-page"] > header {
+    background-color: var(--jgb-watermark-chrome-fill) !important;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+  }
+
+  /* Panchang currently repaints full-width white backgrounds through its own
+     theme tokens, bypassing the common white-card classes. Its data surfaces
+     become watermark-permeable while coloured timings retain their palette. */
+  .app-readable-shell .dp-shell {
+    --dp-panel: rgb(246 251 249 / 7%);
+    --dp-canvas: rgb(246 251 249 / 10%);
+    --dp-header: rgb(246 251 249 / 16%);
+  }
+
+  /* Dialogs/menus require a slightly stronger tinted surface for legibility;
+     this is transparent, not a solid white backing. */
+  .app-readable-shell :is([role="dialog"], [aria-modal="true"]) :is(input, textarea, select) {
+    background-color: rgb(246 251 249 / 74%);
+  }
+}
+
+/* Phase 426 — full-clear content surfaces, unmistakable squared tab controls
+   and section headers. Only the interactive Android/Web UI is changed.
+   SVG charts, printed Kundli/PDF sheets, splash and critical alerts retain
+   their intrinsic drawing and warning colours. Use borders, NOT solid fills,
+   to communicate active state; never fade parent elements via opacity. */
+@media screen {
+  .app-readable-shell {
+    --jgb-card-fill: transparent;
+    --jgb-watermark-field-fill: transparent;
+    --jgb-watermark-chrome-fill: transparent;
+    --jgb-square-tab-border: #9b8870;
+    --jgb-square-tab-active: var(--appearance-accent, #0f766e);
+    --jgb-heading-border: #a67c31;
+  }
+
+  /* Phase 425 formerly retained 44–74% pale fills on fields, chrome and
+     dialogs. Remove those final screen overlays without touching the logo. */
+  .app-readable-shell #main-content :is(input, select, textarea),
+  .app-readable-shell #main-content :is(input, select, textarea):is(
+    [class~="bg-white"], [class~="bg-white/95"], [class~="bg-white/90"],
+    [class~="bg-[#F6FBF9]"], [class~="bg-[#F7FCFA]"]),
+  .app-readable-shell :is([role="dialog"], [aria-modal="true"]) :is(input, textarea, select),
+  .app-readable-shell #main-content :is(.bg-card, .bg-popover, .bg-background),
+  .app-readable-shell [data-testid="setting-fullscreen-page"],
+  .app-readable-shell [data-testid="setting-fullscreen-page"] [data-testid="settings-theme-live-preview"] {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* Regular neutral containers must not hide the one central watermark. */
+  .app-readable-shell #main-content :is(div, form, section, article, header, aside, nav, fieldset, footer, ul, li):is(
+    [class~="bg-[#EAF4F0]"], [class~="bg-[#E2ECE8]"],
+    [class~="bg-[#EAF7F3]"], [class~="bg-[#F0FAF7]"],
+    [class~="bg-[#F0FDFA]"], [class~="bg-[#F1F8F5]"],
+    [class~="bg-[#EFF8F5]"], [class~="bg-[#F7FBF9]"],
+    [class~="bg-[#FFFDF8]"], [class~="bg-[#FFFCF5]"],
+    [class~="bg-slate-50"], [class~="bg-gray-50"],
+    [class~="bg-stone-50"], [class~="bg-neutral-50"],
+    [class~="bg-[#FAF7F2]"], [class~="bg-[#FFF8E7]"],
+    [class~="bg-[#FFFDF9]"], [class~="bg-[#FFFDF7]"]
+  ):not(.kundli-document-page):not(.kundli-document-page *) {
+    background-color: transparent !important;
+  }
+  .app-readable-shell .dp-shell {
+    --dp-panel: transparent;
+    --dp-canvas: transparent;
+    --dp-header: transparent;
+  }
+
+
+  /* Decorative gradients and backdrop glass on structural cards are not
+     required once the logo is visible. Never flatten a chart or PDF itself. */
+  .app-readable-shell #main-content :is(div, section, article, nav, aside, form):is(
+    [class*="bg-gradient-to-"], [class*="bg-linear-to-"]
+  ):not([role="alert"]):not([role="status"]):not([class*="kundli-chart"]):not(.kundli-document-page *) {
+    background-image: none !important;
+    background-color: transparent !important;
+  }
+  .app-readable-shell #main-content :is(div, section, article, nav, aside, form)[class*="backdrop-blur"]:not([role="dialog"]) {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .app-readable-shell [data-testid="app-main-header"] button {
+    background: transparent !important;
+    color: var(--appearance-ink, #163b39) !important;
+    border: 1.5px solid var(--jgb-square-tab-border) !important;
+    border-radius: 7px !important;
+  }
+
+  /* Sticky chrome stays clear; a slight backdrop blur avoids text from
+     scrolling directly behind labels, but adds NO white layer. */
+  .app-readable-shell [data-testid="app-main-header"],
+  .app-readable-shell [data-testid="bottom-navigation-bar"],
+  .app-readable-shell [data-testid="setting-fullscreen-page"] > header {
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: none !important;
+    border-color: var(--jgb-square-tab-border) !important;
+  }
+
+  /* Fully clear text controls, but with a solid input outline. Do not
+     recolour validation errors or remove their warning borders. */
+  .app-readable-shell #main-content :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border-color: color-mix(in srgb, var(--appearance-ink) 45%, #cbd5e1) !important;
+    box-shadow: none !important;
+  }
+  .app-readable-shell #main-content :is(input, select, textarea):focus-visible {
+    border-color: var(--appearance-accent, #0f766e) !important;
+  }
+
+  /* Every tab, including panels that were implemented with ordinary buttons,
+     is a distinct four-sided box. Some tab bars contain nested wrappers. */
+  .app-readable-shell :is([role="tablist"], [data-testid="kundli-main-category-nav"],
+    [data-testid="planets-subtab-grid"], [data-testid="dasha-subtab-grid"],
+    [data-testid$="-subtab-grid"], [data-testid="kp-modal-12-houses-tabs"],
+    [data-testid^="numerology-inner-tabs-"],
+    [data-testid="panchang-hora-tablist"], [data-testid="sanatan-post-tabbar"],
+    [aria-label="गणना इंजन विभाग टैब"]),
+  .app-readable-shell [data-testid="sankalp-tabs"] {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  .app-readable-shell :is(#main-content, [role="dialog"], [data-testid="setting-fullscreen-page"]) :is(
+    [role="tablist"] button,
+    [role="tablist"] [role="tab"],
+    [data-testid="kundli-main-category-nav"] button[data-testid^="kundli-category-"],
+    [data-testid$="-subtab-grid"] button,
+    [data-testid="kp-modal-12-houses-tabs"] button,
+    [data-testid^="numerology-inner-tabs-"] button,
+    [data-testid="numerology-subtab-grid"] button,
+    [data-testid="panchang-hora-tablist"] button,
+    [data-testid="sanatan-post-tabbar"] button,
+    [aria-label="गणना इंजन विभाग टैब"] button,
+    [data-testid^="planets-subtab-"]
+  ),
+  .app-readable-shell #main-content button[data-testid^="kundli-tab-"] {
+    box-sizing: border-box;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    color: var(--appearance-ink, #163b39) !important;
+    border: 1.5px solid var(--jgb-square-tab-border) !important;
+    border-radius: 7px !important;
+    box-shadow: none !important;
+    outline-offset: 2px;
+    min-height: 44px;
+    white-space: normal;
+    line-height: 1.4;
+    font-weight: 700;
+  }
+  .app-readable-shell :is(#main-content, [role="dialog"], [data-testid="setting-fullscreen-page"]) :is(
+    [role="tablist"] button,
+    [role="tablist"] [role="tab"],
+    [data-testid="kundli-main-category-nav"] button[data-testid^="kundli-category-"],
+    [data-testid$="-subtab-grid"] button,
+    [data-testid="kp-modal-12-houses-tabs"] button,
+    [data-testid^="numerology-inner-tabs-"] button,
+    [data-testid="numerology-subtab-grid"] button,
+    [data-testid="panchang-hora-tablist"] button,
+    [data-testid="sanatan-post-tabbar"] button,
+    [aria-label="गणना इंजन विभाग टैब"] button,
+    [data-testid^="planets-subtab-"]
+  ):is(
+    [aria-selected="true"], [aria-pressed="true"], [data-active="true"],
+    [class~="bg-[#0F766E]"], [class~="bg-[#C69C45]"],
+    [class~="border-[#0F766E]"], [class~="border-[#FF6F00]"]
+  ) {
+    color: var(--jgb-square-tab-active, #0f766e) !important;
+    border: 2px solid var(--jgb-square-tab-active, #0f766e) !important;
+    font-weight: 850 !important;
+    box-shadow: inset 0 -3px 0 var(--jgb-heading-border, #a67c31) !important;
+  }
+  .app-readable-shell :is(#main-content, [role="dialog"], [data-testid="setting-fullscreen-page"]) :is([role="tablist"] button, [role="tablist"] [role="tab"],
+    [data-testid$="-subtab-grid"] button, [data-testid^="numerology-inner-tabs-"] button,
+    [data-testid="numerology-subtab-grid"] button, [aria-label="गणना इंजन विभाग टैब"] button) :is(span, svg) {
+    color: inherit !important;
+  }
+
+  /* Five main-navigation items are also individual boxed tabs. Keep them
+     within their responsive columns, even on small (320px) phones. */
+  .app-readable-shell [data-testid="bottom-navigation-bar"] [role="group"] {
+    gap: 3px;
+    padding: 3px;
+  }
+  .app-readable-shell [data-testid="bottom-navigation-bar"] button {
+    min-width: 0;
+    box-sizing: border-box;
+    background: transparent !important;
+    border: 1.5px solid var(--jgb-square-tab-border) !important;
+    border-radius: 7px !important;
+    color: var(--appearance-ink, #163b39) !important;
+    box-shadow: none !important;
+  }
+  .app-readable-shell [data-testid="bottom-navigation-bar"] button[aria-current="page"] {
+    background: transparent !important;
+    border: 2px solid var(--jgb-square-tab-active, #0f766e) !important;
+    box-shadow: inset 0 -3px 0 var(--jgb-heading-border) !important;
+  }
+  .app-readable-shell [data-testid="bottom-navigation-bar"] button :is(span, svg) {
+    color: inherit !important;
+  }
+  .app-readable-shell [data-testid="bottom-navigation-bar"] button[aria-current="page"] :is(span, svg) {
+    color: var(--jgb-square-tab-active, #0f766e) !important;
+  }
+
+  /* Heads must remain recognizable even with nothing filled behind them.
+     h1/h2 get boxed accents; smaller heading levels get a clear side rule.
+     Charts and printable Kundli pages keep their original layout. */
+  .app-readable-shell :is(#main-content, [data-testid="setting-fullscreen-page"]) :is(h1, h2):not(.kundli-document-page *):not(.dp-festival-heading *) {
+    color: var(--appearance-ink, #163b39) !important;
+    font-weight: 850 !important;
+    border-inline-start: 4px solid var(--jgb-heading-border, #a67c31);
+    border-bottom: 1px solid var(--jgb-square-tab-border);
+    border-radius: 0;
+    padding-inline-start: 10px;
+    padding-block: 5px;
+    background: transparent !important;
+  }
+  .app-readable-shell :is(#main-content, [data-testid="setting-fullscreen-page"]) :is(h3, h4, legend):not(.kundli-document-page *):not(.dp-festival-heading *) {
+    color: var(--appearance-ink, #163b39) !important;
+    font-weight: 800 !important;
+    border-inline-start: 3px solid var(--jgb-heading-border, #a67c31);
+    padding-inline-start: 8px;
+    background: transparent !important;
+  }
+  .app-readable-shell [data-testid="app-main-header"] h1,
+  .app-readable-shell #main-content :is([data-testid="kundli-chart-header"], .jgb-visual-heading) {
+    font-weight: 850 !important;
+    border-bottom: 1px solid var(--jgb-square-tab-border);
+    border-inline-start: 3px solid var(--jgb-heading-border);
+    padding-inline-start: 10px;
+    background: transparent !important;
+  }
+  .app-readable-shell #main-content .jgb-visual-heading {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 28px;
+  }
+
+  /* Actions are distinguished by their border, not opaque teal/gold fills.
+     Error banners, alert badges and informative chart colors are NOT buttons. */
+  .app-readable-shell #main-content button:is([class~="bg-[#0F766E]"],
+    [class~="bg-[#C69C45]"], [class~="bg-white"], [class~="bg-[#F6FBF9]"]):not([role="tab"]):not([role="tablist"] button):not([data-active]):not(.kundli-document-page *) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 1.5px solid var(--jgb-square-tab-border) !important;
+    border-radius: 7px !important;
+    color: var(--appearance-ink, #163b39) !important;
+  }
+  .app-readable-shell #main-content button:is([class~="bg-[#0F766E]"], [class~="bg-[#C69C45]"]):not([role="tab"]):not([role="tablist"] button):not([data-active]) {
+    border-color: var(--jgb-square-tab-active, #0f766e) !important;
+    font-weight: 800;
+  }
+  /* Secondary screen settings can be portalled outside the main shell. */
+  [data-testid="setting-fullscreen-page"] :is([role="tablist"], [data-testid="main-settings-theme-center"]) {
+    background: transparent !important;
+  }
+}
+
+/* Phase 427 — Dasha UI: compact horizontal tabs, active Maha/Antar frames.
+   No opaque card fills: the application's watermark remains visible. */
+@media screen {
+  .app-readable-shell .jgb-kundli-mobile-tabs,
+  .app-readable-shell .jgb-dasha-swipe-tabs {
+    touch-action: pan-x;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scroll-padding-inline: 10px;
+    scrollbar-color: #9b8870 transparent;
+  }
+  .app-readable-shell .jgb-kundli-mobile-tabs::-webkit-scrollbar,
+  .app-readable-shell .jgb-dasha-swipe-tabs::-webkit-scrollbar {
+    height: 3px;
+  }
+  .app-readable-shell .jgb-kundli-mobile-tabs::-webkit-scrollbar-thumb,
+  .app-readable-shell .jgb-dasha-swipe-tabs::-webkit-scrollbar-thumb {
+    background: #9b8870;
+    border-radius: 3px;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-active-summary-banner"] {
+    background: transparent !important;
+    border: 1.5px solid #0f766e !important;
+  }
+  .app-readable-shell #main-content .jgb-dasha-maha-emphasis {
+    background: transparent !important;
+    color: #77501b;
+    border: 2px solid #b1802b !important;
+    box-shadow: inset 0 0 0 1px #e4c987;
+  }
+  .app-readable-shell #main-content .jgb-dasha-antar-emphasis {
+    background: transparent !important;
+    color: #065f46;
+    border: 2px solid #0f9278 !important;
+    box-shadow: inset 0 0 0 1px #a7dfc8;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-active-level-list"] button[data-current="true"] {
+    background: transparent !important;
+    outline: 1px solid currentColor;
+    outline-offset: -5px;
+    font-weight: 800;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-active-level-list"] button[data-current-type="mahadasha"] {
+    color: #77501b;
+    border: 2px solid #b1802b !important;
+    box-shadow: inset 4px 0 0 #b1802b;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-active-level-list"] button[data-current-type="antardasha"] {
+    color: #065f46;
+    border: 2px solid #0f9278 !important;
+    box-shadow: inset 4px 0 0 #0f9278;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-active-level-list"] button[data-current-type="subperiod"] {
+    color: #065f46;
+    border: 2px solid #0f766e !important;
+    box-shadow: inset 4px 0 0 #0f766e;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-breadcrumb-scroll"] > :is(button, span) {
+    flex-shrink: 0;
+    border-radius: 7px !important;
+    white-space: nowrap;
+  }
+  .app-readable-shell #main-content [data-testid="dasha-breadcrumb-scroll"] > button[aria-current="step"] {
+    background: transparent !important;
+    border: 2px solid #0f766e !important;
+    color: #065f46 !important;
+    box-shadow: inset 0 -3px 0 #b1802b !important;
+  }
+  @media (max-width: 360px) {
+    .app-readable-shell #main-content [data-testid="dasha-active-level-list"] [data-testid^="dasha-period-dates-"] {
+      font-size: 10px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+
+/* Phase 435 — screen typography. The whole interactive UI uses genuinely bold
+   strokes, including Hindi, Latin text and numeric labels. Scope OUTSIDE
+   printable Kundli/PDF pages and compass instrumentation: their fixed geometry
+   must never be enlarged or reflowed. Only CSS; no data/astro calculations. */
+@media screen {
+  .app-readable-shell {
+    font-family: var(--font-devanagari, 'Jyotish Bilingual', 'Noto Sans Devanagari', 'Mangal', sans-serif);
+    font-weight: 700;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Tailwind .font-normal/.font-medium and inline lightweight styles should
+     not silently return 9–12px labels or digits to faint hairline rendering. */
+  :is(.app-readable-shell, [role="dialog"], [data-testid="setting-fullscreen-page"])
+    :is(div, p, span, label, small, strong, b, time, output, summary, dt, dd,
+        li, th, td, caption, a, button, input, select, textarea, option):not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-weight: 700 !important;
+  }
+  :is(.app-readable-shell, [role="dialog"], [data-testid="setting-fullscreen-page"])
+    :is(h1, h2, h3, h4, h5, h6, strong, b):not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-weight: 800 !important;
+  }
+  :is(.app-readable-shell, [role="dialog"], [data-testid="setting-fullscreen-page"])
+    :is(button, [role="tab"], label, input, select, textarea):not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-weight: 750 !important;
+  }
+  :is(.app-readable-shell, [role="dialog"])
+    :is(input, textarea)::placeholder {
+    font-weight: 650 !important;
+    color: #4b635f;
+    opacity: 1;
+  }
+  /* SVG planet names, degrees and zodiac numerals stay in exactly the same
+     positions and sizes; increase strokes only, never transform the chart. */
+  .app-readable-shell svg text:not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-weight: 800 !important;
+  }
+  .app-readable-shell :is(p, label, li, dd, td, th):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    line-height: 1.5;
+  }
+
+
+}
+
+/* Larger minimum sizes for the microtext documented in the phone screenshot.
+   Short tab titles may wrap; important data and Hindi vowel marks remain sharp.
+   Print/PDF, SVG and compass calibration marks retain authored metrics. */
+@media screen and (max-width: 639px) {
+  .app-readable-shell :is([class~="text-[8px]"], [class~="text-[8.5px]"],
+    [class~="text-[9px]"], [class~="text-[9.5px]"],
+    [class~="text-[10px]"], [class~="text-[10.5px]"]):not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-size: clamp(13px, calc(13.5px * var(--appearance-text-scale, 1)), 17px) !important;
+  }
+  .app-readable-shell :is([class~="text-[11px]"], [class~="text-[11.5px]"],
+    [class~="text-[12px]"], [class~="text-[12.5px]"], .text-xs):not(svg *):not(.kundli-document-page *):not(.compass-center-medallion *) {
+    font-size: clamp(14px, calc(14.5px * var(--appearance-text-scale, 1)), 19px) !important;
+  }
+  [data-testid="bottom-navigation-bar"] button > span:not([data-testid]) {
+    font-size: clamp(12px, calc(12.7px * var(--appearance-text-scale, 1)), 16px) !important;
+    font-weight: 800 !important;
+    line-height: 1.4;
+  }
+}
+
+/* Phase438: Ekadashi alone uses an opaque, restrained mobile reading surface.
+   Keep the global logo/PDF watermark and unrelated festival themes unchanged. */
+@media screen {
+  .dp-festival-screen.dp-ekadashi-screen,
+  .dp-festival-screen.dp-ekadashi-screen .dp-ekadashi-content {
+    background: #ffffff !important;
+    background-image: none !important;
+    opacity: 1 !important;
+  }
+  .dp-festival-screen.dp-ekadashi-screen::before,
+  .dp-festival-screen.dp-ekadashi-screen .dp-ekadashi-content::before {
+    content: none !important;
+  }
+  .dp-ekadashi-content button:focus-visible,
+  .dp-ekadashi-content summary:focus-visible {
+    outline: 3px solid #31745f;
+    outline-offset: 2px;
+  }
+  .dp-ekadashi-content [data-testid="ekadashi-more-information"] summary::-webkit-details-marker { display: none; }
+}
+
+
+/* Phase 439 — compact, readable Daily Panchang across calendar, daily details,
+   and festival detail views. Screen-only; does not change calculations or print. */
+@media screen {
+  .dp-shell { --dp-panel: #ffffff; --dp-canvas: #ffffff; --dp-header: #f7faf8; --dp-soft: #eaf4ef; color: #173a31; }
+  .dp-shell :is(.dp-calendar,.dp-detail,.dp-festival-screen) { background-color: #fff; }
+  .dp-shell :is(.dp-calendar,.dp-detail,.dp-festival-screen)::before,
+  .dp-shell :is(.dp-calendar,.dp-detail,.dp-festival-screen)::after { background-image: none !important; }
+  .dp-shell :is(.dp-detail,.dp-festival-screen) { font-weight: 650; }
+  .dp-shell :is(.dp-detail,.dp-festival-screen) :is(button,summary,span,p) { line-height: 1.5; }
+  .dp-shell :is(.dp-calendar,.dp-detail,.dp-festival-screen) :is(h2,h3,strong) { font-weight: 800; }
+  .dp-shell :is(.dp-detail,.dp-festival-screen) :is([class*="text-[10px]"],[class*="text-[11px]"]) { font-size: 12px; }
+  .dp-shell :is(.dp-detail,.dp-festival-screen) :is([class*="text-[12px]"],[class*="text-[13px]"]) { font-size: 13px; }
+  .dp-shell .dp-brand-header { background: #fff !important; box-shadow: none; border-color: #dde7e1 !important; }
+  .dp-shell .dp-festival-topbar { background: #fff !important; color: #173a31 !important; box-shadow: none; }
+  .dp-shell .dp-festival-topbar :is(button,h2,span) { color: #173a31 !important; }
+  .dp-shell .dp-festival-topbar button { background: #eef6f1 !important; }
+  .dp-shell .dp-festival-hero .dp-festival-heading { background: #fff !important; padding-block: 12px; }
+  .dp-shell .dp-festival-hero .dp-festival-primary-card {
+    background: #e8f5ee !important; border: 1px solid #d2e7db !important;
+    color: #06563a !important; box-shadow: none; padding: 14px;
+  }
+  .dp-shell .dp-festival-primary-card :is(div,span) { color: #06563a !important; }
+  .dp-shell .dp-festival-hero .dp-festival-primary-card [data-testid="festival-primary-muhurat"] { font-size: clamp(18px,4.4vw,24px); }
+  .dp-shell .dp-detail-summary { background: #f4faf6 !important; box-shadow: none; color: #16483a !important; border-color: #d8e7df !important; }
+  .dp-shell .dp-detail-summary :is(span,div) { color: #16483a !important; }
+  .dp-shell [data-testid="detail-top-festival-banner-btn"] { background: #e9f4ed !important; color: #154d3c !important; border-color: #d8e7df !important; }
+  .dp-shell .dp-advanced-disclosure { background: #fff !important; border: 1px solid #dbe8e0 !important; box-shadow: none !important; }
+  .dp-shell .dp-advanced-disclosure > summary { list-style-position: inside; min-height: 44px; color: #173e32 !important; }
+  .dp-shell .dp-advanced-disclosure[open] > summary { border-bottom: 1px solid #e4eee8; }
+  .dp-shell .dp-advanced-content > * { margin-bottom: 10px; }
+  .dp-shell .dp-settings-panel { box-shadow: none; }
+  .dp-shell .dp-feature-strip { min-height: unset !important; background: #fff !important; }
+  .dp-shell .dp-feature-strip .dp-feature-band { min-height: 44px; font-size: 13px; }
+  .dp-shell .dp-calendar-toolbar .dp-toolbar-action { min-height: 54px; }
+  .dp-shell .dp-calendar-toolbar .dp-toolbar-label { font-size: clamp(11px, 2.6vw, 13px); font-weight: 800; }
+  .dp-shell .dp-festival-row { min-height: 44px; }
+}
+
+/* Phase 441: visible navigation Back buttons removed across the app.
+   Keep Android hardware/back gesture, accessible close controls, and internal
+   calendar/dasha previous-step actions functional. */
+@media screen {
+  [data-testid="app-header-back-btn"],
+  [data-testid="prashna-back-btn"],
+  [data-testid="festival-screen-back-btn"],
+  [data-testid="ekadashi-back-btn"],
+  [data-testid="customize-back-btn"],
+  [data-testid="omni-back-btn"],
+  [data-testid="kundli-setting-fullscreen-back-btn"] { display: none !important; }
+}
+
+/* Phase 446: Vimshottari planet tabs use the live app theme, never hard-coded colors. */
+@media screen {
+  .vimshottari-tool {
+    width: min(100%, 920px);
+    min-width: 0;
+    margin-inline: auto;
+    padding: 10px clamp(8px, 2vw, 18px) 20px;
+    color: var(--appearance-ink);
+    background: transparent;
+  }
+  .vimshottari-title { margin-bottom: 7px; color: var(--appearance-ink); font-size: 1.4rem; font-weight: 800; }
+  .vimshottari-path {
+    color: var(--appearance-accent);
+    font-weight: 750;
+    overflow-wrap: anywhere;
+    margin-bottom: 12px;
+  }
+  .vimshottari-section { margin-bottom: 12px; min-width: 0; }
+  .vimshottari-level-heading { font-size: 1.05rem; font-weight: 800; color: var(--appearance-ink); margin-bottom: 7px; }
+  .vimshottari-tab-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; min-width: 0; }
+  .vimshottari-planet-tab {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-width: 0; min-height: 64px; padding: 8px 3px;
+    background: var(--appearance-panel); color: var(--appearance-ink);
+    border: var(--appearance-border-width, 1px) solid var(--appearance-border);
+    border-radius: var(--appearance-button-radius, 10px);
+    text-align: center; line-height: 1.35;
+    transition: background-color .16s ease, border-color .16s ease;
+    cursor: pointer;
+  }
+  .vimshottari-planet-name { font-size: .95rem; font-weight: 800; overflow-wrap: anywhere; }
+  .vimshottari-planet-duration { font-size: .74rem; color: var(--appearance-muted); overflow-wrap: anywhere; }
+  .vimshottari-planet-tab:is(:hover, :focus-visible) { background: var(--appearance-active); border-color: var(--appearance-accent); }
+  .vimshottari-planet-tab:focus-visible { outline: 3px solid var(--appearance-accent); outline-offset: 2px; }
+  .vimshottari-planet-tab[aria-selected="true"] {
+    background: var(--appearance-active); color: var(--appearance-ink);
+    border: 2px solid var(--appearance-accent);
+    box-shadow: inset 0 -3px 0 var(--appearance-accent);
+  }
+  .vimshottari-level-panel {
+    margin-top: 7px; padding: 8px 10px;
+    border: var(--appearance-border-width, 1px) solid var(--appearance-border);
+    border-radius: var(--appearance-radius, 12px);
+    background: color-mix(in srgb, var(--appearance-panel) 88%, transparent);
+    color: var(--appearance-ink);
+  }
+  .vimshottari-level-panel:focus-visible { outline: 2px solid var(--appearance-accent); }
+  .vimshottari-selection { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .vimshottari-selection strong { color: var(--appearance-accent); }
+  .vimshottari-selection span, .vimshottari-hint, .vimshottari-footnote { color: var(--appearance-muted); }
+  .vimshottari-footnote { margin-top: 12px; font-size: .8rem; line-height: 1.6; }
+}
+@media screen and (min-width: 620px) {
+  .vimshottari-tab-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+}
+@media screen and (prefers-reduced-motion: reduce) {
+  .vimshottari-planet-tab { transition: none; }
+}
+
+
+/* Phase 447: Tools landing, titles and every focus/active border follow one live palette. */
+@media screen {
+  .tools-page-heading {
+    margin: 0 0 16px;
+    color: var(--appearance-ink);
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.6;
+  }
+  .tools-list-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .tools-list-entry {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    width: 100%; min-width: 0; min-height: 58px; padding: 12px 16px;
+    border: var(--appearance-border-width, 1px) solid var(--appearance-border);
+    border-radius: var(--appearance-button-radius, 10px);
+    background: color-mix(in srgb, var(--appearance-panel) 95%, transparent);
+    color: var(--appearance-ink);
+    text-align: left;
+    transition: background-color .16s ease, border-color .16s ease;
+    cursor: pointer;
+  }
+  .tools-list-entry:hover, .tools-list-entry:focus-visible {
+    background: var(--appearance-active);
+    border-color: var(--appearance-accent);
+  }
+  .tools-list-entry:active { background: var(--appearance-active); border-color: var(--appearance-accent); }
+  .tools-list-entry:focus-visible { outline: 2px solid var(--appearance-accent); outline-offset: 2px; }
+  .tools-entry-text { font-size: 1rem; line-height: 1.65; font-weight: 800; overflow-wrap: anywhere; }
+  .tools-entry-arrow { width: 20px; height: 20px; flex-shrink: 0; color: var(--appearance-accent); }
+  .vimshottari-reference-notice {
+    color: var(--appearance-muted); font-size: .875rem; line-height: 1.65;
+    margin: 0 0 12px;
+  }
+  .vimshottari-summary {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+    margin: 0 0 12px;
+  }
+  .vimshottari-summary-card {
+    display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 94px;
+    padding: 10px 8px;
+    color: var(--appearance-ink); background: var(--appearance-panel);
+    border: var(--appearance-border-width, 1px) solid var(--appearance-border);
+    border-radius: var(--appearance-button-radius, 10px);
+    overflow-wrap: anywhere;
+  }
+  .vimshottari-summary-heading { font-size: .75rem; font-weight: 750; color: var(--appearance-muted); }
+  .vimshottari-summary-name { font-size: .95rem; font-weight: 850; }
+  .vimshottari-summary-duration { font-size: .78rem; line-height: 1.5; color: var(--appearance-muted); }
+  .vimshottari-summary-card[data-selected="true"] { border-color: var(--appearance-accent); background: var(--appearance-active); }
+  .vimshottari-summary-card[data-level="maha"][data-selected="true"] { border-width: 3px; border-style: solid; }
+  .vimshottari-summary-card[data-level="antar"][data-selected="true"] { border-width: 3px; border-style: double; }
+  .vimshottari-summary-card[data-level="pratyantar"][data-selected="true"] { border-width: 3px; border-style: dashed; }
+  .vimshottari-level-label { font-size: .75rem; font-weight: 600; color: var(--appearance-muted); }
+  .vimshottari-selected-caption { font-size: .75rem; font-weight: 750; color: var(--appearance-muted); }
+  .vimshottari-section[data-selected="true"] .vimshottari-level-panel {
+    border-color: var(--appearance-accent); background: var(--appearance-active);
+  }
+  /* Three distinct visual cues for selected Maha / Antar / Pratyantar tabs; all colors come from theme. */
+  .vimshottari-section[data-level="maha"] .vimshottari-planet-tab[aria-selected="true"] { border-width: 3px; border-style: solid; }
+  .vimshottari-section[data-level="antar"] .vimshottari-planet-tab[aria-selected="true"] { border-width: 3px; border-style: double; }
+  .vimshottari-section[data-level="pratyantar"] .vimshottari-planet-tab[aria-selected="true"] { border-width: 3px; border-style: dashed; }
+  .vimshottari-section[data-selected="true"] .vimshottari-level-panel { border-width: 2px; }
+}
+@media screen and (min-width: 640px) {
+  .tools-list-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 350px) {
+  .vimshottari-summary { gap: 4px; }
+  .vimshottari-summary-card { padding: 8px 5px; }
+  .vimshottari-summary-name { font-size: .84rem; }
+  .vimshottari-summary-heading { font-size: .68rem; }
+}
+@media screen and (prefers-reduced-motion: reduce) { .tools-list-entry { transition: none; } }
+
+/* Phase 448: reference-only path navigation and precise duration readability. */
+@media screen {
+  .vimshottari-path {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 4px;
+    min-width: 0; line-height: 1.4; color: var(--appearance-ink);
+  }
+  .vimshottari-path-step {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; max-width: 100%; padding: 5px 10px;
+    background: var(--appearance-panel);
+    color: var(--appearance-accent);
+    border: var(--appearance-border-width, 1px) solid var(--appearance-border);
+    border-radius: var(--appearance-button-radius, 10px);
+    font: inherit; font-weight: 800; overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+  .vimshottari-path-step:hover, .vimshottari-path-step:focus-visible {
+    border-color: var(--appearance-accent); background: var(--appearance-active);
+  }
+  .vimshottari-path-step:focus-visible { outline: 3px solid var(--appearance-accent); outline-offset: 2px; }
+  .vimshottari-path-current {
+    display: inline-flex; align-items: center; min-height: 44px;
+    color: var(--appearance-ink); font-weight: 800;
+  }
+  .vimshottari-planet-tab { min-height: 72px; }
+  .vimshottari-planet-duration { font-variant-numeric: tabular-nums; line-height: 1.45; }
+  .vimshottari-summary-duration { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 379px) {
+  .vimshottari-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .vimshottari-summary-card:last-child { grid-column: 1 / -1; min-height: 64px; }
+  .vimshottari-summary-card { min-height: 78px; }
+  .vimshottari-planet-tab { padding-inline: 2px; }
+  .vimshottari-planet-duration { font-size: .72rem; }
+}
+
+/* Panchang Date Finder: isolated styles; inherits the app's custom appearance tokens. */
+@media screen {
+  .dp-shell .dp-finder {
+    --finder-ink: var(--dp-ink);
+    --finder-border: var(--dp-line);
+    --finder-panel: var(--dp-panel);
+    --finder-accent: var(--dp-accent);
+    color: var(--finder-ink);
+    background: var(--finder-panel);
+    border: 1px solid var(--finder-border);
+    border-radius: 16px;
+    padding: clamp(10px, 2.5vw, 20px);
+    min-width: 0;
+  }
+  .dp-finder-header { display: flex; gap: 12px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--finder-border); }
+  .dp-finder-header h2 { font-size: 1.1rem; font-weight: 800; line-height: 1.55; }
+  .dp-finder-header p, .dp-finder-note, .dp-finder-footnote { color: var(--dp-muted); font-size: .82rem; line-height: 1.6; }
+  .dp-finder-icon { display:flex;align-items:center;justify-content:center; min-width:44px;min-height:44px; border-radius:10px; border:1px solid var(--finder-border); }
+  .dp-finder-tabs { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:8px; margin:14px 0; }
+  .dp-finder-tab { display:flex;gap:7px;align-items:center;text-align:left;line-height:1.5; min-height:60px; min-width:0; padding:9px; border-radius:11px; font-size:.82rem; font-weight:750; border:1.5px solid var(--finder-border); background:var(--dp-header); color:var(--finder-ink); overflow-wrap:anywhere; }
+  .dp-finder-tab[aria-selected="true"] { border:2px solid var(--finder-accent); background:var(--dp-soft); box-shadow:inset 0 0 0 1px var(--finder-accent); }
+  .dp-finder-tab-number { display:inline-grid;place-items:center; flex:0 0 26px; height:26px; border-radius:8px; border:1px solid currentColor; }
+  .dp-finder-form { display:grid;gap:12px; }
+  .dp-finder-section { background:var(--dp-canvas);border:1px solid var(--finder-border);border-radius:12px; padding:12px;min-width:0; }
+  .dp-finder-section h3, .dp-finder-results h3 {font-weight:800;font-size:.95rem;margin-bottom:9px;color:var(--finder-ink);}
+  .dp-finder-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .dp-finder-field {display:flex; flex-direction:column; gap:4px; min-width:0; font-size:.82rem; font-weight:650; color:var(--finder-ink);}
+  .dp-finder-field input, .dp-finder-field select {width:100%; min-height:44px; background:var(--finder-panel);color:var(--finder-ink);border:1px solid var(--finder-border);border-radius:9px;padding:8px; font-size:16px; min-width:0;}
+  .dp-finder-field input::placeholder {color:var(--dp-muted); opacity:.8;}
+  .dp-finder-location {display:flex;gap:8px;min-height:44px;align-items:center;width:100%;text-align:left;padding:8px 10px;border:1px solid var(--finder-border);border-radius:9px;color:var(--finder-ink);background:var(--finder-panel);}
+  .dp-finder-location > span:nth-child(2) { flex:1;min-width:0; overflow-wrap:anywhere; }
+  .dp-finder-location > span:last-child { color:var(--finder-accent);font-weight:800; }
+  .dp-finder-actions {display:flex;gap:10px;flex-wrap:wrap;}
+  .dp-finder-submit, .dp-finder-cancel {display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 18px;border-radius:10px;border:1px solid var(--finder-accent);font-weight:800;}
+  .dp-finder-submit { background:var(--dp-soft);color:var(--finder-ink);border-width:2px;flex:1; }
+  .dp-finder-submit:disabled {opacity:.65;}
+  .dp-finder-cancel {color:var(--finder-ink);background:var(--finder-panel);}
+  .dp-finder-results {margin-top:15px;}
+  .dp-finder-status,.dp-finder-error {padding:10px;border:1px solid var(--finder-border);border-radius:10px;margin-bottom:10px;}
+  .dp-finder-error {border-color:color-mix(in srgb, #b91c1c 65%,var(--finder-border));}
+  .dp-finder-result-list {display:grid;gap:9px;}
+  .dp-finder-result {border:1px solid var(--finder-border);background:var(--dp-canvas);border-radius:10px;padding:12px;overflow-wrap:anywhere;}
+  .dp-finder-result-title {display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;}
+  .dp-finder-result p {font-size:.83rem;margin:4px 0;}
+  .dp-finder-result button {color:var(--finder-accent);font-weight:800;min-height:44px;text-decoration:underline;text-underline-offset:3px;}
+  .dp-finder-footnote {margin-top:14px;}
+  @media (max-width: 390px) {
+    .dp-finder-tabs,.dp-finder-grid {grid-template-columns:1fr;}
+    .dp-finder-tab {min-height:48px;}
+  }
+}
+
+/* Phase 455: evidence-preserving grouped search results, theme-only colors. */
+.dp-shell .dp-finder-date-group { min-width:0; }
+.dp-shell .dp-finder-date-group .dp-finder-result-title { align-items:center; gap:10px; }
+.dp-shell .dp-finder-date-group .dp-finder-result-title span { color:var(--dp-muted); font-size:.78rem; }
+.dp-shell .dp-finder-group-details,
+.dp-shell .dp-finder-proof { border:1px solid var(--finder-border); border-radius:9px; margin-top:9px; padding:9px; background:var(--finder-panel); }
+.dp-shell .dp-finder-group-details > summary,
+.dp-shell .dp-finder-proof > summary { cursor:pointer; font-weight:800; color:var(--finder-ink); min-height:44px; display:list-item; padding:10px 4px; overflow-wrap:anywhere; }
+.dp-shell .dp-finder-variant { min-width:0; padding:10px 0; border-top:1px solid var(--finder-border); }
+.dp-shell .dp-finder-variant:first-child { border-top:0; }
+.dp-shell .dp-finder-variant-heading { display:flex; flex-wrap:wrap; gap:6px 12px; justify-content:space-between; align-items:baseline; font-size:.84rem; }
+.dp-shell .dp-finder-variant-heading > span { color:var(--dp-muted); }
+.dp-shell .dp-finder-variant p { overflow-wrap:anywhere; }
+.dp-shell .dp-finder-proof p { padding:1px 0; }
+.dp-shell .dp-finder-no-match { border:1px solid var(--finder-border); background:var(--dp-canvas); padding:12px; border-radius:10px; }
+.dp-shell .dp-finder-alternative { display:block; min-height:44px; width:100%; border:2px solid var(--finder-accent); background:var(--dp-soft); border-radius:10px; color:var(--finder-ink); padding:8px 10px; text-align:center; font-weight:800; margin:10px 0; }
+.dp-shell .dp-finder-alternative:focus-visible,
+.dp-shell .dp-finder-group-details > summary:focus-visible,
+.dp-shell .dp-finder-proof > summary:focus-visible { outline:3px solid var(--finder-accent); outline-offset:2px; }
+@media(max-width:390px){
+  .dp-shell .dp-finder-variant-heading {flex-direction:column;align-items:flex-start;}
+}
+
+/* Phase 456: bounded, progressive date-result rendering; original theme tokens. */
+.dp-shell .dp-finder-show-more {
+  display:block; width:100%; min-height:44px; padding:10px 14px; margin-top:12px;
+  border:2px solid var(--finder-border); border-radius:10px;
+  background:var(--dp-soft);color:var(--finder-ink);font-weight:800;
+}
+.dp-shell .dp-finder-show-more:focus-visible {outline:3px solid var(--finder-accent);outline-offset:2px;}

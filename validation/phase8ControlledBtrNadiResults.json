@@ -1,0 +1,198 @@
+{
+  "birthTimeSource": "https://www.royal.uk/the-prince-of-wales",
+  "eventsSource": "https://www.royal.uk/the-princess-of-wales?os=0&page=1",
+  "protocol": "Withheld official birth time, pre-fixed ±10/±20m probes, 25m window, 1m grid, official dated events; no-event control.",
+  "nadi": {
+    "ninePlanets": 9,
+    "signMatches": 9,
+    "geometryCompared": 2,
+    "geometryPassed": 2,
+    "eventPredictionValidated": false
+  },
+  "btr": {
+    "trials": 4,
+    "withinTwoMinutes": 0,
+    "improved": 3,
+    "unsupportedExactClaims": 3,
+    "noEventExactClaim": false
+  },
+  "details": {
+    "nadi": {
+      "caseId": "1982-prince-william",
+      "source": "https://www.royal.uk/the-prince-of-wales",
+      "swissVersion": "2.10.03",
+      "birthUTC": "1982-06-21T20:03:00Z",
+      "positions": [
+        {
+          "id": "sun",
+          "swissDegrees": 66.4984871719,
+          "appDegrees": 66.4983909163677,
+          "absoluteDifferenceArcminutes": 0.005775,
+          "signMatches": true
+        },
+        {
+          "id": "moon",
+          "swissDegrees": 71.3569643695,
+          "appDegrees": 71.35725579699071,
+          "absoluteDifferenceArcminutes": 0.017486,
+          "signMatches": true
+        },
+        {
+          "id": "mars",
+          "swissDegrees": 165.5975777871,
+          "appDegrees": 165.59747640550793,
+          "absoluteDifferenceArcminutes": 0.006083,
+          "signMatches": true
+        },
+        {
+          "id": "mercury",
+          "swissDegrees": 45.3616107738,
+          "appDegrees": 45.360952874514325,
+          "absoluteDifferenceArcminutes": 0.039474,
+          "signMatches": true
+        },
+        {
+          "id": "jupiter",
+          "swissDegrees": 186.8817325538,
+          "appDegrees": 186.8802379161512,
+          "absoluteDifferenceArcminutes": 0.089678,
+          "signMatches": true
+        },
+        {
+          "id": "venus",
+          "swissDegrees": 32.0554883291,
+          "appDegrees": 32.05525815795555,
+          "absoluteDifferenceArcminutes": 0.01381,
+          "signMatches": true
+        },
+        {
+          "id": "saturn",
+          "swissDegrees": 171.8995029999,
+          "appDegrees": 171.89979949063633,
+          "absoluteDifferenceArcminutes": 0.017789,
+          "signMatches": true
+        },
+        {
+          "id": "rahu",
+          "swissDegrees": 79.7250303692,
+          "appDegrees": 79.7228736378919,
+          "absoluteDifferenceArcminutes": 0.129404,
+          "signMatches": true
+        },
+        {
+          "id": "ketu",
+          "swissDegrees": 259.7250303692,
+          "appDegrees": 259.7228736378919,
+          "absoluteDifferenceArcminutes": 0.129404,
+          "signMatches": true
+        }
+      ],
+      "geometries": [
+        {
+          "ruleSet": "rao-hierarchy",
+          "appEdgeCount": 24,
+          "referenceEdgeCount": 24,
+          "geometryMatches": true,
+          "validatedEventPrediction": false
+        },
+        {
+          "ruleSet": "equal-trine",
+          "appEdgeCount": 12,
+          "referenceEdgeCount": 12,
+          "geometryMatches": true,
+          "validatedEventPrediction": false
+        }
+      ],
+      "historicalEventPredictionValidation": false
+    },
+    "btr": [
+      {
+        "caseId": "1982-prince-william",
+        "shiftMinutes": -20,
+        "seedUTC": "1982-06-21T19:43:00.000Z",
+        "candidateUTC": "1982-06-21T19:56:00.000Z",
+        "recordedUTC": "1982-06-21T20:03:00Z",
+        "referenceSource": "https://www.royal.uk/the-prince-of-wales",
+        "eventSource": "https://www.royal.uk/the-princess-of-wales?os=0&page=1",
+        "knownEvents": 4,
+        "baselineAbsoluteErrorSeconds": 1200,
+        "actualAbsoluteErrorSeconds": 420,
+        "recoveredWithinTwoMinutes": false,
+        "improvedOverSeed": true,
+        "exactClaimAllowed": true,
+        "confidence": "high",
+        "testedCandidates": 51,
+        "topOffsetSeconds": 780,
+        "score": 99
+      },
+      {
+        "caseId": "1982-prince-william",
+        "shiftMinutes": -10,
+        "seedUTC": "1982-06-21T19:53:00.000Z",
+        "candidateUTC": "1982-06-21T19:56:00.000Z",
+        "recordedUTC": "1982-06-21T20:03:00Z",
+        "referenceSource": "https://www.royal.uk/the-prince-of-wales",
+        "eventSource": "https://www.royal.uk/the-princess-of-wales?os=0&page=1",
+        "knownEvents": 4,
+        "baselineAbsoluteErrorSeconds": 600,
+        "actualAbsoluteErrorSeconds": 420,
+        "recoveredWithinTwoMinutes": false,
+        "improvedOverSeed": true,
+        "exactClaimAllowed": true,
+        "confidence": "high",
+        "testedCandidates": 51,
+        "topOffsetSeconds": 180,
+        "score": 99
+      },
+      {
+        "caseId": "1982-prince-william",
+        "shiftMinutes": 10,
+        "seedUTC": "1982-06-21T20:13:00.000Z",
+        "candidateUTC": "1982-06-21T19:56:00.000Z",
+        "recordedUTC": "1982-06-21T20:03:00Z",
+        "referenceSource": "https://www.royal.uk/the-prince-of-wales",
+        "eventSource": "https://www.royal.uk/the-princess-of-wales?os=0&page=1",
+        "knownEvents": 4,
+        "baselineAbsoluteErrorSeconds": 600,
+        "actualAbsoluteErrorSeconds": 420,
+        "recoveredWithinTwoMinutes": false,
+        "improvedOverSeed": true,
+        "exactClaimAllowed": true,
+        "confidence": "high",
+        "testedCandidates": 51,
+        "topOffsetSeconds": -1020,
+        "score": 99
+      },
+      {
+        "caseId": "1982-prince-william",
+        "shiftMinutes": 20,
+        "seedUTC": "1982-06-21T20:23:00.000Z",
+        "candidateUTC": "1982-06-21T20:35:00.000Z",
+        "recordedUTC": "1982-06-21T20:03:00Z",
+        "referenceSource": "https://www.royal.uk/the-prince-of-wales",
+        "eventSource": "https://www.royal.uk/the-princess-of-wales?os=0&page=1",
+        "knownEvents": 4,
+        "baselineAbsoluteErrorSeconds": 1200,
+        "actualAbsoluteErrorSeconds": 1920,
+        "recoveredWithinTwoMinutes": false,
+        "improvedOverSeed": false,
+        "exactClaimAllowed": false,
+        "confidence": "moderate",
+        "testedCandidates": 51,
+        "topOffsetSeconds": 720,
+        "score": 94.9
+      }
+    ],
+    "noEvents": {
+      "caseId": "1982-prince-william",
+      "eventCount": 0,
+      "exactClaimAllowed": false,
+      "confidence": "insufficient_evidence",
+      "warnings": [
+        "जीवन की प्रमुख घटनाओं (जैसे विवाह, संतान, आजीविका, शिक्षा) का विवरण उपलब्ध नहीं है। केवल प्राणपद, कुण्ड व वर्ग समन्वय के आधार पर सटीक एकल जन्म समय का दावा नहीं किया जा सकता; नीचे संभावित समय-विकल्पों की वरीयता सूची दी गई है।"
+      ],
+      "notes": "A zero-event score is a negative control, not a timestamp-validation study."
+    }
+  },
+  "limitations": "Birth record quality is independent of algorithm validity; event choice is not pre-registered forecast and four perturbations on one public subject cannot prove rectification or Nadi life prediction."
+}

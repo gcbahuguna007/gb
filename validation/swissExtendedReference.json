@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "description": "Selected Astrodienst Swiss Ephemeris printed tropical geocentric 00:00 UT entries, 1947 and 2026. Entries use signIndex 0=Aries, degrees, arcminutes, optional arcseconds. No PDF is redistributed.",
+  "sourceURLs": {
+    "1947": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf",
+    "2026": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+  },
+  "expectedPrecision": "Moon/planets/nodes rounded to whole arcminute; Sun includes arcseconds. Tolerance 1.5 arcminutes recognizes upstream Astronomy Engine ~1 arcminute target and table rounding.",
+  "publishedLahiriAyanamsha": [
+    {"jdTT":2433282.5,"label":"1950-01-01 TT","deg":23,"min":9,"sec":31.2539},
+    {"jdTT":2447527.5,"label":"1989-01-01 TT","deg":23,"min":42,"sec":12.3717},
+    {"jdTT":2447892.5,"label":"1990-01-01 TT","deg":23,"min":43,"sec":2.6259},
+    {"jdTT":2451545.0,"label":"2000-01-01 12:00 TT","deg":23,"min":51,"sec":25.5324},
+    {"jdTT":2458485.0,"label":"2019-01-01 12:00 TT","deg":24,"min":7,"sec":21.1353},
+    {"jdTT":2458850.0,"label":"2020-01-01 12:00 TT","deg":24,"min":8,"sec":11.3962}
+  ],
+  "ayanamshaSourceURL": "https://www.astro.com/swisseph-download/doc/swisseph.pdf",
+  "publishedOtherAyanamsha": [
+    {"jdTT":2415020.0,"label":"Swiss Raman J1900","mode":"Raman","expectedDegrees":21.01444},
+    {"jdTT":2415020.0,"label":"Swiss Krishnamurti-table J1900","mode":"KP_Old","expectedDegrees":22.363889}
+  ],
+  "otherAyanamshaSourceURL": "https://github.com/aloistr/swisseph/blob/master/sweph.h",
+  "publishedHighLatitudePlacidus": {
+    "utc":"2000-01-26T08:08:00Z", "latitude":66.562, "longitude":30,
+    "cuspTropical": [
+      {"house":1,"deg":93,"min":10,"sec":50.7734},
+      {"house":2,"deg":93,"min":35,"sec":32.4962},
+      {"house":3,"deg":94,"min":45,"sec":1.3614},
+      {"house":4,"deg":96,"min":22,"sec":19.2129},
+      {"house":5,"deg":99,"min":34,"sec":5.9429},
+      {"house":6,"deg":109,"min":14,"sec":4.4696}
+    ]
+  },
+  "snapshots": [
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "rows": [
+        {"id":"sun","sign":9,"deg":9,"min":43,"sec":49},
+        {"id":"moon","sign":0,"deg":15,"min":43},
+        {"id":"mercury","sign":8,"deg":26,"min":51},
+        {"id":"venus","sign":7,"deg":26,"min":30},
+        {"id":"mars","sign":9,"deg":11,"min":4},
+        {"id":"jupiter","sign":7,"deg":20,"min":22},
+        {"id":"saturn","sign":4,"deg":7,"min":23},
+        {"id":"rahuTrue","sign":2,"deg":11,"min":24},
+        {"id":"rahuMean","sign":2,"deg":10,"min":9}
+      ]
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "rows": [
+        {"id":"sun","sign":4,"deg":21,"min":19,"sec":52},
+        {"id":"moon","sign":4,"deg":0,"min":34},
+        {"id":"mercury","sign":4,"deg":7,"min":13},
+        {"id":"venus","sign":4,"deg":15,"min":58},
+        {"id":"mars","sign":3,"deg":0,"min":44},
+        {"id":"jupiter","sign":7,"deg":19,"min":1},
+        {"id":"saturn","sign":4,"deg":13,"min":37},
+        {"id":"rahuTrue","sign":1,"deg":28,"min":50},
+        {"id":"rahuMean","sign":1,"deg":28,"min":11}
+      ]
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "rows": [
+        {"id":"sun","sign":9,"deg":10,"min":34,"sec":7},
+        {"id":"moon","sign":2,"deg":6,"min":43},
+        {"id":"mercury","sign":8,"deg":28,"min":39},
+        {"id":"venus","sign":9,"deg":9,"min":12},
+        {"id":"mars","sign":9,"deg":12,"min":41},
+        {"id":"jupiter","sign":3,"deg":21,"min":21},
+        {"id":"saturn","sign":11,"deg":26,"min":10},
+        {"id":"rahuTrue","sign":11,"deg":10,"min":58},
+        {"id":"rahuMean","sign":11,"deg":12,"min":10}
+      ]
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "rows": [
+        {"id":"sun","sign":10,"deg":12,"min":7,"sec":29},
+        {"id":"moon","sign":3,"deg":29,"min":55},
+        {"id":"mercury","sign":10,"deg":19,"min":28},
+        {"id":"venus","sign":10,"deg":18,"min":11},
+        {"id":"mars","sign":10,"deg":6,"min":44},
+        {"id":"jupiter","sign":3,"deg":17,"min":22},
+        {"id":"saturn","sign":11,"deg":28,"min":38},
+        {"id":"rahuTrue","sign":11,"deg":9,"min":7},
+        {"id":"rahuMean","sign":11,"deg":10,"min":32}
+      ]
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "rows": [
+        {"id":"sun","sign":11,"deg":10,"min":24,"sec":22},
+        {"id":"moon","sign":4,"deg":9,"min":7},
+        {"id":"mercury","sign":11,"deg":21,"min":58},
+        {"id":"venus","sign":11,"deg":23,"min":13},
+        {"id":"mars","sign":10,"deg":28,"min":45},
+        {"id":"jupiter","sign":3,"deg":15,"min":15},
+        {"id":"saturn","sign":0,"deg":1,"min":43},
+        {"id":"rahuTrue","sign":11,"deg":8,"min":59},
+        {"id":"rahuMean","sign":11,"deg":9,"min":3}
+      ]
+    }
+  ]
+}

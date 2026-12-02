@@ -1,0 +1,229 @@
+{
+  "limitations": "Synthetic layout fixtures; NOT a built Android app, customer kundli, or production PDF; browser uses installed system fonts.",
+  "results": [
+    {
+      "state": "off_off",
+      "viewport": 320,
+      "visibleExtraIds": 0,
+      "rows": [
+        "ल सू",
+        "चं +7"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_off",
+      "viewport": 360,
+      "visibleExtraIds": 0,
+      "rows": [
+        "ल सू",
+        "चं +7"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_off",
+      "viewport": 375,
+      "visibleExtraIds": 0,
+      "rows": [
+        "ल सू",
+        "चं +7"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_off",
+      "viewport": 412,
+      "visibleExtraIds": 0,
+      "rows": [
+        "ल सू",
+        "चं +7"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_off",
+      "viewport": 768,
+      "visibleExtraIds": 0,
+      "rows": [
+        "ल सू",
+        "चं +7"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "on_off",
+      "viewport": 320,
+      "visibleExtraIds": 3,
+      "rows": [
+        "ल सू",
+        "चं +10"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_off",
+      "viewport": 360,
+      "visibleExtraIds": 3,
+      "rows": [
+        "ल सू",
+        "चं +10"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_off",
+      "viewport": 375,
+      "visibleExtraIds": 3,
+      "rows": [
+        "ल सू",
+        "चं +10"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_off",
+      "viewport": 412,
+      "visibleExtraIds": 3,
+      "rows": [
+        "ल सू",
+        "चं +10"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_off",
+      "viewport": 768,
+      "visibleExtraIds": 3,
+      "rows": [
+        "ल सू",
+        "चं +10"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "off_on",
+      "viewport": 320,
+      "visibleExtraIds": 2,
+      "rows": [
+        "ल सू",
+        "चं +9"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_on",
+      "viewport": 360,
+      "visibleExtraIds": 2,
+      "rows": [
+        "ल सू",
+        "चं +9"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_on",
+      "viewport": 375,
+      "visibleExtraIds": 2,
+      "rows": [
+        "ल सू",
+        "चं +9"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_on",
+      "viewport": 412,
+      "visibleExtraIds": 2,
+      "rows": [
+        "ल सू",
+        "चं +9"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "off_on",
+      "viewport": 768,
+      "visibleExtraIds": 2,
+      "rows": [
+        "ल सू",
+        "चं +9"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 16.132965087890625
+    },
+    {
+      "state": "on_on",
+      "viewport": 320,
+      "visibleExtraIds": 5,
+      "rows": [
+        "ल सू",
+        "चं +12"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_on",
+      "viewport": 360,
+      "visibleExtraIds": 5,
+      "rows": [
+        "ल सू",
+        "चं +12"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_on",
+      "viewport": 375,
+      "visibleExtraIds": 5,
+      "rows": [
+        "ल सू",
+        "चं +12"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_on",
+      "viewport": 412,
+      "visibleExtraIds": 5,
+      "rows": [
+        "ल सू",
+        "चं +12"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    },
+    {
+      "state": "on_on",
+      "viewport": 768,
+      "visibleExtraIds": 5,
+      "rows": [
+        "ल सू",
+        "चं +12"
+      ],
+      "overflowPx": 0,
+      "largestSvgTextPx": 20.355459213256836
+    }
+  ],
+  "fixturePrintPageCounts": [
+    18,
+    46
+  ]
+}

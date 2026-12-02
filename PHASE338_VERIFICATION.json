@@ -1,0 +1,45 @@
+{
+  "phase": 338,
+  "base_zip": "JGB337_Full.zip",
+  "original_files": 2373,
+  "original_files_unchanged": 2366,
+  "changed_source_files": [
+    "src/components/KP315SourceRulesPanel.tsx",
+    "src/components/KP317EvidencePhalitPanel.tsx",
+    "src/components/KundliMatchmakingView.tsx",
+    "src/components/Owner323CertifiedRulesPanel.tsx",
+    "src/components/SutraOneClick3503Panel.tsx",
+    "src/engine/kp318SourceDecision.mjs",
+    "src/engine/owner323SutraEvaluator.mjs"
+  ],
+  "added_files": [
+    "CHECK_JGB_PHASE338_WINDOWS.cmd",
+    "BUILD_JGB_ANDROID_PHASE338_WINDOWS.cmd",
+    "PHASE338_TYPESCRIPT_APK_README_HI.md",
+    "src/tests/phase338TypeScriptBoundary.test.mjs",
+    "PHASE338_VERIFICATION.json",
+    "PHASE338_REPORT_HI.md"
+  ],
+  "uploaded_error_report": "JGB_PHASE336_TypeScript_Errors.txt",
+  "reported_typescript_errors": 38,
+  "reported_typescript_files": 5,
+  "node_mjs_tests": {
+    "passed": 1213,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typescript_transpile_syntax": {
+    "tsx_files_checked": 5,
+    "tsx_syntax_errors": 0,
+    "mjs_files_checked": 2,
+    "mjs_syntax_errors": 0
+  },
+  "preserved_asset_png_sha256": "8226a6513c63ba876cc351ed6b96df024f8b8ac5c86be22d9990e82f67ff5eac",
+  "preserved_asset_logo_sha256": "b2560f1bed5c0562c782f70e9c166c17f73a7bfb8f9c15ca38e45de1d1935e3b",
+  "package_json_sha256": "803aa7ff283455e79ce86db1984cb38d5a791f5f71152a7ae215e3b1d60a0fae",
+  "full_tsc_noemit_verified": false,
+  "android_apk_built": false,
+  "reason_full_build_unverified": "npm registry unavailable: EAI_AGAIN; environment Node.js v22.16.0, project requires >=24.12.0",
+  "expected_windows_check_script": "CHECK_JGB_PHASE338_WINDOWS.cmd",
+  "expected_windows_build_script": "BUILD_JGB_ANDROID_PHASE338_WINDOWS.cmd"
+}

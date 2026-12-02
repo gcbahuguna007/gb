@@ -1,0 +1,40 @@
+{
+  "phase": 406,
+  "source_phase": 405,
+  "version": "1.46.71",
+  "changes": [
+    "bounded BTR second-pass around predicted D1/D9/D10/D60 cusps",
+    "top-score neighbourhood second probes",
+    "explicit unresolved time-gap evidence",
+    "exact-claim confidence cap if not one-second exhaustive",
+    "coarse 240-candidate resource bound",
+    "BTR UI evidence and cache version v7",
+    "CI real runtime gate"
+  ],
+  "dependency_free_target_tests": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0
+  },
+  "dependency_free_full_regression": {
+    "total": 1939,
+    "passed": 1939,
+    "failed": 0,
+    "log": "/mnt/data/phase406_regression.log"
+  },
+  "typescript_declaration_isolated_check": "PASS",
+  "changed_typescript_syntax_parse": {
+    "checked": 5,
+    "errors": 0
+  },
+  "real_btr_runtime": {
+    "status": "BLOCKED",
+    "reason": "Cannot find package tsx, astronomy-engine and npm dependencies unavailable"
+  },
+  "production_build": "NOT_RUN",
+  "android_apk": "NOT_RUN",
+  "one_second_whole_window_certification": false,
+  "max_additional_full_btr_evaluations": 48,
+  "max_coarse_full_btr_evaluations": 240,
+  "zip_crc": "PASS after packaging"
+}

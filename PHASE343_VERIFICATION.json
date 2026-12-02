@@ -1,0 +1,27 @@
+{
+  "version": "Phase343 source candidate",
+  "base_zip": "JGB_Phase339_Full_Source.zip",
+  "node_mjs_tests": {
+    "passed": 1217,
+    "failed": 0
+  },
+  "targeted_pdf_owner_tests": {
+    "passed": 78,
+    "failed": 0
+  },
+  "typescript_parser": {
+    "files": 800,
+    "errors": 0,
+    "compiler": "TypeScript 5.8.3 syntax only"
+  },
+  "source_checks": {
+    "passed": 18,
+    "failed": 0
+  },
+  "stage2_swiss_reference_cases": 132,
+  "full_tsc_7": "not_run",
+  "npm_test_ts": "not_run",
+  "native_apk": "not_built",
+  "font_files_packaged": 0,
+  "cover_png_sha256": "8226a6513c63ba876cc351ed6b96df024f8b8ac5c86be22d9990e82f67ff5eac"
+}

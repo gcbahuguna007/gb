@@ -1,0 +1,24 @@
+{
+  "phase": 407,
+  "sourcePhase": 406,
+  "date": "2026-11-17",
+  "status": "SOURCE_REPAIRED_RUNTIME_INTEGRATION_BLOCKED",
+  "availableMjsRegression": {
+    "total": 1955,
+    "passed": 1955,
+    "failed": 0,
+    "log": "/mnt/data/phase407_full_suite.log"
+  },
+  "newTargetedTests": 16,
+  "independentSwissReferenceCases": 12,
+  "swissToolVersion": "2.10.03",
+  "strictDeclarationTsc": "PASS",
+  "changedTsAstParse": "PASS",
+  "liveAppAstronomyRuntime": "BLOCKED: tsx not installed; Node22 used, Node24.12+ required",
+  "fullTypecheck": "NOT_RUN",
+  "webBuild": "NOT_RUN",
+  "androidApk": "NOT_RUN",
+  "noBundledFontBinaries": true,
+  "androidVersionName": "1.46.71",
+  "androidVersionCode": 118
+}

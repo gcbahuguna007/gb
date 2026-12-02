@@ -1,0 +1,23 @@
+{
+  "phase": 386,
+  "based_on": "JGB_Phase385_Varga_Ashtakavarga_Shadbala_Drishti_Audit_Full_Source.zip",
+  "version": "1.46.66",
+  "new_feature": "main settings toggles for D1 outer planets and 11 upagrahas",
+  "calculated_marker_count_when_all_enabled": 14,
+  "method": "solar formulas; Sunrise/Sunset segments + sidereal rising ascendant; Uranus Neptune Pluto Astronomy Engine geocentric apparent positions",
+  "checks": {
+    "typescript_transpilation_six_files": "pass",
+    "mocked_formula_and_full_overlay_smoke": "pass",
+    "npm_test": "not_run_deps_unavailable",
+    "npm_build": "not_run_deps_unavailable",
+    "apk_build": "not_run",
+    "Swiss_comparison": "not_run"
+  },
+  "node_current": "22.16.0",
+  "node_required": "24.12.0",
+  "limitations": [
+    "Runtime tests are not substitutes for tests against actual ephemeris library",
+    "Mandi conventions differ; selectable",
+    "Default OFF; added only to main D1 chart, not pdf or other calculations"
+  ]
+}

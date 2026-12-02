@@ -1,0 +1,200 @@
+{
+  "phase": 463,
+  "base_version": "1.48.111",
+  "new_version": "1.48.112",
+  "android_version_code": 159,
+  "baseline_files": 1722,
+  "new_file_count": 15,
+  "modified_file_count": 11,
+  "removed": [],
+  "changed": [
+    {
+      "file": "PHASE463_ACCOUNT_VISIBILITY_ANDROID_PDF_QA_HI.md",
+      "sha256": "8b37188f3291d88d26af9704edacdef514e6b796da6ab2f40d36807f0a83dfd7",
+      "status": "new"
+    },
+    {
+      "file": "PHASE463_RELEASE_NOTES_HI.md",
+      "sha256": "8fdc22531c13ce06c617f66c4593bdb33f8e2986baf0ba6cb1eb868068dadc45",
+      "status": "new"
+    },
+    {
+      "file": "VERIFY_PHASE463_ANDROID_PDF_WINDOWS.cmd",
+      "sha256": "6466cb14e1b220a0fd9c6daa819b49f47c7afd2085bcecb2d4675b316455870c",
+      "status": "new"
+    },
+    {
+      "file": "VERIFY_PHASE463_WINDOWS.cmd",
+      "sha256": "6d661112829320d1b466d907438edc934d6746041408b6fb4c71b99becc07bbe",
+      "status": "new"
+    },
+    {
+      "file": "android/app/build.gradle",
+      "sha256": "f7846d5788a7c68da9bf38a6b34ec0cdcadd72cac40e371c706dfcc93fd842a6",
+      "status": "modified"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "7ecb20a7f2fdc45a78198ce568417db1b97be2e01f4b627d973120117fceaf9d",
+      "status": "modified"
+    },
+    {
+      "file": "package.json",
+      "sha256": "f3f75ec1356a39abd5b471acac98fd9fe5788ce1cfb568bba6d26d629a1417bf",
+      "status": "modified"
+    },
+    {
+      "file": "scripts/phase463-android-pdf-evidence.mjs",
+      "sha256": "d07168532cdc595ae88cb13dd6b594670169ee11c6a9044fca5459c3410ca782",
+      "status": "new"
+    },
+    {
+      "file": "src/App.tsx",
+      "sha256": "36c5b3afb2325cc0312266158aeafa392f1765316c97957e7cc8f2604a999547",
+      "status": "modified"
+    },
+    {
+      "file": "src/components/LagnaExtrasSettings.tsx",
+      "sha256": "68073d59331479570f310bef095575ed48717268fe878873ec30b7d2965ddcd0",
+      "status": "modified"
+    },
+    {
+      "file": "src/engine/backupStorageAdapter.ts",
+      "sha256": "1709cbcec8ec9e5d76f733fa82fc94810ac3e3aaa38783458a4e3e8bd4711b43",
+      "status": "modified"
+    },
+    {
+      "file": "src/engine/extraBodyVisibility.ts",
+      "sha256": "39362572900966b7a5abef18ffb0e42a71caa8c3148e5fa17810a0750ff98410",
+      "status": "modified"
+    },
+    {
+      "file": "src/engine/pdfExtraVisibilitySafety.ts",
+      "sha256": "6020f153497a6e203f84d4614e4ff203d2e384c365f8a47f78948c2ac0f91442",
+      "status": "modified"
+    },
+    {
+      "file": "src/tests/phase458ExtraBodyVisibility.test.mjs",
+      "sha256": "fcf04d4f94364c6c6bd5f9e0bf7e639f300b38d4a1bfc94836870fba2881cc01",
+      "status": "modified"
+    },
+    {
+      "file": "src/tests/phase459VisibilityRiskHardening.test.mjs",
+      "sha256": "2ca80664be7412dd7c4388fad1f858213891cc2360af2c41c770548e0446ba03",
+      "status": "modified"
+    },
+    {
+      "file": "src/tests/phase462VisibilityPersistencePdfMemo.test.mjs",
+      "sha256": "29726c840fdef1e08033d445ef5e495a50e1d9f711adabb02426194879323028",
+      "status": "modified"
+    },
+    {
+      "file": "src/tests/phase463AccountScopedVisibility.test.mjs",
+      "sha256": "73398880fa3955d12375e1987d97d25d11a6f3ff7a9f53ff7c2620f9d40a1088",
+      "status": "new"
+    },
+    {
+      "file": "src/tests/phase463RealAccountSwitch.test.mjs",
+      "sha256": "154adb679a7143f11f54a8435b9bab0ebfd02a46db121911ba02d7caae600674",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/android_acceptance_matrix.csv",
+      "sha256": "0a711bd42439b79292844c683aa73b7e490eb0a235762a61592701876a973762",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/android_apk_attempt.log",
+      "sha256": "0cd653bcb6f005f9fa65a1a51e2619e623a29491a2a8ff2ce08c458ec642077a",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/android_device_probe.log",
+      "sha256": "92c064b62c9e38e657daa1f7b7784e1897213e32ae28638dbe99ac3a431c705a",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/build_attempt.log",
+      "sha256": "cf64a290de887f046947c8a890b0fa9548678af6e2033725c2db329758716c55",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/lint_attempt.log",
+      "sha256": "024d950af0c3e95dfc4a3dfc33209999c8147dbb982531c5301a3e9c914efbdb",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/regression_before_version.log",
+      "sha256": "8edb5d6212348673377c9434bbc3b7541d6f57a34608a3b22e398c610570d648",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/regression_final.log",
+      "sha256": "e3f2274013ed5579523b90f8fe9b714f82f1be933d93e14478f9342204e6e50b",
+      "status": "new"
+    },
+    {
+      "file": "validation/phase463/typescript_syntax.log",
+      "sha256": "1f71557b73d2699e06226bd66317188978078dd023af9209adeb506ff2e45787",
+      "status": "new"
+    }
+  ],
+  "protected": {
+    "src/engine/astronomy.ts": {
+      "same_sha256": true,
+      "sha256": "1adc25b215345d156afcd88ce64df3132094782518c68de140d9ee810582987b"
+    },
+    "src/engine/lagnaExtrasEngine.ts": {
+      "same_sha256": true,
+      "sha256": "d9bfef23fe03f53ca1e57f9b905587fc5d51baf7208532bb40e993f8c804f1a4"
+    },
+    "src/engine/lagnaExtrasMath.ts": {
+      "same_sha256": true,
+      "sha256": "49e9350ec244dc5c25f751ea25d283c793d7d0729cc4f7fb9f56069c9589a9f4"
+    },
+    "src/engine/upagrahaBoundaryMath.ts": {
+      "same_sha256": true,
+      "sha256": "01ed79e36e88fb5d61c06acbfe4a59e0c189040e262972b8009f0daf316f6916"
+    },
+    "src/engine/vargaEngine.ts": {
+      "same_sha256": true,
+      "sha256": "d4f248df64d43d38af68e40b24db868bd8cc1bf178969c1b7085ca9f52644c19"
+    },
+    "src/engine/dashaEngine.ts": {
+      "same_sha256": true,
+      "sha256": "086b849aec420cc677cd1d3ef0c469c810a680daa5691b120a681a53c4dcab6c"
+    },
+    "src/engine/panchangDateSearchEngine.ts": {
+      "same_sha256": true,
+      "sha256": "908d1254693de8d6a7a0624d2c652f0f8d9736fac6587e387ecd585519fc88b8"
+    },
+    "src/engine/vimshottariReference.mjs": {
+      "same_sha256": true,
+      "sha256": "75c407c2cac29938c3cb7c352414066c47cf4094770a5d85843f3546731166b5"
+    },
+    "src/components/VimshottariToolView.tsx": {
+      "same_sha256": true,
+      "sha256": "4e8e541167aad4a2104fbaa2c3734d1df5674ee6143cc3dcefd02157c1a94d34"
+    },
+    "src/engine/pdfGeneratorEngine.ts": {
+      "same_sha256": true,
+      "sha256": "010358222b7a7137da004d6d24625cb46520d4eee2c290608afa98224e81e358"
+    },
+    "src/engine/kundli46PageEngine.ts": {
+      "same_sha256": true,
+      "sha256": "07ae979292847fe1574823cdbc8077cdb8f0303225928d63a5aa045da6ccb16f"
+    },
+    "src/components/KundliManagerView.tsx": {
+      "same_sha256": true,
+      "sha256": "bdfb215f5a63fbc82ac829f5e636d8f30967e54438af0aaf6824af695774f9be"
+    },
+    "src/engine/vedicUnicodePdfEngine.ts": {
+      "same_sha256": true,
+      "sha256": "76bc41237e4e7b9cab7a16e75cbf55194e0f3abd88f4aa1bd872ae5e73f464a3"
+    },
+    "src/engine/authSystem.ts": {
+      "same_sha256": true,
+      "sha256": "77ecfb0b0e9d3063f3ee197495c606e4568fe83c994aa1e88d05309ed82c93b2"
+    }
+  }
+}

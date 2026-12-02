@@ -1,0 +1,232 @@
+TAP version 13
+# Subtest: both interactive and compact kundli use exactly one shared frame artwork
+ok 1 - both interactive and compact kundli use exactly one shared frame artwork
+  ---
+  duration_ms: 1.277961
+  type: 'test'
+  ...
+# Subtest: reference artwork has curved petals, crossing lines, orange border and central swastika
+ok 2 - reference artwork has curved petals, crossing lines, orange border and central swastika
+  ---
+  duration_ms: 0.642751
+  type: 'test'
+  ...
+# Subtest: 400px main and 200px compact charts preserve identical normalized geometry
+ok 3 - 400px main and 200px compact charts preserve identical normalized geometry
+  ---
+  duration_ms: 0.343778
+  type: 'test'
+  ...
+# Subtest: planet/sign calculations and all twelve interactive house hit areas are still present
+ok 4 - planet/sign calculations and all twelve interactive house hit areas are still present
+  ---
+  duration_ms: 0.28731
+  type: 'test'
+  ...
+# Subtest: all actual kundli UI call sites use the same two screen renderers
+ok 5 - all actual kundli UI call sites use the same two screen renderers
+  ---
+  duration_ms: 97.571718
+  type: 'test'
+  ...
+# Subtest: Sudarshan chakra remains a circular diagram, not distorted into a 12-house diamond
+ok 6 - Sudarshan chakra remains a circular diagram, not distorted into a 12-house diamond
+  ---
+  duration_ms: 0.526984
+  type: 'test'
+  ...
+# Subtest: vector PDF kundli uses saffron curved frame, warm paper, and central swastik
+ok 7 - vector PDF kundli uses saffron curved frame, warm paper, and central swastik
+  ---
+  duration_ms: 2.202741
+  type: 'test'
+  ...
+# Subtest: canvas PDF kundli and compact classic charts both use the same saffron palette
+ok 8 - canvas PDF kundli and compact classic charts both use the same saffron palette
+  ---
+  duration_ms: 0.408049
+  type: 'test'
+  ...
+# Subtest: vector renderer does not use invalid PDF arc operator and provides print-safe dots
+ok 9 - vector renderer does not use invalid PDF arc operator and provides print-safe dots
+  ---
+  duration_ms: 0.711292
+  type: 'test'
+  ...
+# Subtest: canvas renderer keeps the same central motif in both full and compact modes
+ok 10 - canvas renderer keeps the same central motif in both full and compact modes
+  ---
+  duration_ms: 0.437785
+  type: 'test'
+  ...
+# Subtest: 46-page PDF renderer and PDF studio continue to route kundli pages through shared chart components
+ok 11 - 46-page PDF renderer and PDF studio continue to route kundli pages through shared chart components
+  ---
+  duration_ms: 2.250163
+  type: 'test'
+  ...
+# Subtest: print studio preserves 18 calculation pages and offers verified 46-page appendix
+ok 12 - print studio preserves 18 calculation pages and offers verified 46-page appendix
+  ---
+  duration_ms: 1.799915
+  type: 'test'
+  ...
+# Subtest: browser print uses 18 A4 physical sheets with bounded chart vector scaling
+ok 13 - browser print uses 18 A4 physical sheets with bounded chart vector scaling
+  ---
+  duration_ms: 0.429051
+  type: 'test'
+  ...
+# Subtest: actual PDF download is Canvas based; Android save and share are separate
+ok 14 - actual PDF download is Canvas based; Android save and share are separate
+  ---
+  duration_ms: 0.390555
+  type: 'test'
+  ...
+# Subtest: three PDF chart engines preserve warm saffron curved style without changing the calculated chart data
+ok 15 - three PDF chart engines preserve warm saffron curved style without changing the calculated chart data
+  ---
+  duration_ms: 0.23162
+  type: 'test'
+  ...
+# Subtest: preview uses actual Shadbala and Bhavabala rather than sample numbers
+ok 16 - preview uses actual Shadbala and Bhavabala rather than sample numbers
+  ---
+  duration_ms: 0.501769
+  type: 'test'
+  ...
+# Subtest: preview uses calculated Vimshottari and Yogini date ranges rather than hardcoded future dates
+ok 17 - preview uses calculated Vimshottari and Yogini date ranges rather than hardcoded future dates
+  ---
+  duration_ms: 0.423281
+  type: 'test'
+  ...
+# Subtest: Panchang location and Ashtakavarga unknown BAV are not invented
+ok 18 - Panchang location and Ashtakavarga unknown BAV are not invented
+  ---
+  duration_ms: 0.308999
+  type: 'test'
+  ...
+# Subtest: Southern/Western coordinates are normalized with correct hemisphere and carry
+ok 19 - Southern/Western coordinates are normalized with correct hemisphere and carry
+  ---
+  duration_ms: 1.960786
+  type: 'test'
+  ...
+# Subtest: Lagna nakshatra pada is calculated from longitude rather than constant 2
+ok 20 - Lagna nakshatra pada is calculated from longitude rather than constant 2
+  ---
+  duration_ms: 0.293817
+  type: 'test'
+  ...
+# Subtest: preview does not invent missing varga D9 or D60 charts
+ok 21 - preview does not invent missing varga D9 or D60 charts
+  ---
+  duration_ms: 0.689379
+  type: 'test'
+  ...
+# Subtest: updated family details are visible in both HTML preview and PDF export
+ok 22 - updated family details are visible in both HTML preview and PDF export
+  ---
+  duration_ms: 0.232385
+  type: 'test'
+  ...
+# Subtest: print via browser Ctrl+P synchronously expands all active pages
+ok 23 - print via browser Ctrl+P synchronously expands all active pages
+  ---
+  duration_ms: 0.444537
+  type: 'test'
+  ...
+# Subtest: cover only shows provided branding contact; saved report timestamp cannot masquerade as live transit
+ok 24 - cover only shows provided branding contact; saved report timestamp cannot masquerade as live transit
+  ---
+  duration_ms: 0.291523
+  type: 'test'
+  ...
+# Subtest: saved source report values are prioritized and Sripati Bhava planets use computed houses
+ok 25 - saved source report values are prioritized and Sripati Bhava planets use computed houses
+  ---
+  duration_ms: 0.900591
+  type: 'test'
+  ...
+# Subtest: PDF UI explains the binary PDF is not a 46-page clone of the HTML print preview
+ok 26 - PDF UI explains the binary PDF is not a 46-page clone of the HTML print preview
+  ---
+  duration_ms: 1.589907
+  type: 'test'
+  ...
+# Subtest: Native PDF print plugin registered, uses the Android print framework with A4
+ok 27 - Native PDF print plugin registered, uses the Android print framework with A4
+  ---
+  duration_ms: 1.279678
+  type: 'test'
+  ...
+# Subtest: Private cache PDF is checked for safe filename and real PDF header
+ok 28 - Private cache PDF is checked for safe filename and real PDF header
+  ---
+  duration_ms: 0.44861
+  type: 'test'
+  ...
+# Subtest: Native adapter streams bytes off UI thread, supports cancellation and errors
+ok 29 - Native adapter streams bytes off UI thread, supports cancellation and errors
+  ---
+  duration_ms: 0.216465
+  type: 'test'
+  ...
+# Subtest: Android print does not masquerade as PDF save or completed physical print
+ok 30 - Android print does not masquerade as PDF save or completed physical print
+  ---
+  duration_ms: 0.294459
+  type: 'test'
+  ...
+# Subtest: PDF receives actual open Kundli snapshot, not a rotated screen chart
+ok 31 - PDF receives actual open Kundli snapshot, not a rotated screen chart
+  ---
+  duration_ms: 13.639837
+  type: 'test'
+  ...
+# Subtest: Partial stored varga source recalculates only verified missing D-charts from preserved D1
+ok 32 - Partial stored varga source recalculates only verified missing D-charts from preserved D1
+  ---
+  duration_ms: 0.396926
+  type: 'test'
+  ...
+# Subtest: 18 A4 pages escape app shell width and brand cover uses chosen image
+ok 33 - 18 A4 pages escape app shell width and brand cover uses chosen image
+  ---
+  duration_ms: 0.504869
+  type: 'test'
+  ...
+# Subtest: APK builder does not require generated assets until AFTER web build and Android sync
+ok 34 - APK builder does not require generated assets until AFTER web build and Android sync
+  ---
+  duration_ms: 0.815036
+  type: 'test'
+  ...
+# Subtest: extended appendix has exactly 27 nonempty sequential pages after the 18 core pages
+ok 35 - extended appendix has exactly 27 nonempty sequential pages after the 18 core pages
+  ---
+  duration_ms: 9.128354
+  type: 'test'
+  ...
+# Subtest: missing/incomplete saved hierarchies fail closed; do not print fake 46 pages
+ok 36 - missing/incomplete saved hierarchies fail closed; do not print fake 46 pages
+  ---
+  duration_ms: 6.45422
+  type: 'test'
+  ...
+# Subtest: 18/46 UI, native print and summary use computed records and never revive old predictive templates
+ok 37 - 18/46 UI, native print and summary use computed records and never revive old predictive templates
+  ---
+  duration_ms: 3.111672
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 340.049169

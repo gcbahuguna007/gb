@@ -1,0 +1,7 @@
+{
+  "src/components/KundliMatchmakingView.tsx": "da6454b1d2bf4ad233485d5abe0ba8e01b8a46dac5171369428157c31a900311",
+  "src/components/BhakootOtherPanel.tsx": "fbc00eb5966f7e31fdaf80bcc1aee9db8ec3ab87470bb87dcc2dd092d7dee8fe",
+  "src/engine/bhakootOtherRules.ts": "16e84af868a0ee4694135f3bada30a3c81cf13425d72811c2f83cfc0f374b082",
+  "src/tests/bhakootOtherRules.test.mjs": "1702ba3e826a1e02ca118c433c14086b502508112094177d38c872b03cb8d085",
+  "README_Anya_Tab_HI.md": "3ce3f4a15cd5a82fd4cfa41cb50ffc7efb889bb55d25d63216e8672862ac9d0b"
+}

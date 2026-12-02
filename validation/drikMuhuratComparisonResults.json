@@ -1,0 +1,296 @@
+{
+  "references": [
+    "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en",
+    "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+  ],
+  "rows": [
+    {
+      "event": "sunrise",
+      "expectedHHMM": "06:37",
+      "actualHHMM": "06:37",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "sunset",
+      "expectedHHMM": "17:32",
+      "actualHHMM": "17:31",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "rahuStart",
+      "expectedHHMM": "09:21",
+      "actualHHMM": "09:21",
+      "absoluteDifferenceMinutes": 0.5,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "rahuEnd",
+      "expectedHHMM": "10:43",
+      "actualHHMM": "10:42",
+      "absoluteDifferenceMinutes": 0.75,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "yamaStart",
+      "expectedHHMM": "13:26",
+      "actualHHMM": "13:26",
+      "absoluteDifferenceMinutes": 0.25,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "yamaEnd",
+      "expectedHHMM": "14:48",
+      "actualHHMM": "14:48",
+      "absoluteDifferenceMinutes": 0.5,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "gulikaStart",
+      "expectedHHMM": "06:37",
+      "actualHHMM": "06:37",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "gulikaEnd",
+      "expectedHHMM": "07:59",
+      "actualHHMM": "07:59",
+      "absoluteDifferenceMinutes": 0.25,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta1Start",
+      "expectedHHMM": "06:37",
+      "actualHHMM": "06:37",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta1End",
+      "expectedHHMM": "07:21",
+      "actualHHMM": "07:21",
+      "absoluteDifferenceMinutes": 0.4,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta2Start",
+      "expectedHHMM": "07:21",
+      "actualHHMM": "07:21",
+      "absoluteDifferenceMinutes": 0.4,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta2End",
+      "expectedHHMM": "08:05",
+      "actualHHMM": "08:04",
+      "absoluteDifferenceMinutes": 0.8,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "varjyamStart",
+      "expectedHHMM": "13:06",
+      "actualHHMM": "13:06",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "varjyamEnd",
+      "expectedHHMM": "14:47",
+      "actualHHMM": "14:47",
+      "absoluteDifferenceMinutes": 0.4,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "bhadraStart",
+      "expectedHHMM": "10:47",
+      "actualHHMM": "10:48",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "bhadraEnd",
+      "expectedHHMM": "23:04",
+      "actualHHMM": "23:05",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07/11/2026&lang=en"
+    },
+    {
+      "event": "sunrise",
+      "expectedHHMM": "06:48",
+      "actualHHMM": "06:47",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "sunset",
+      "expectedHHMM": "17:26",
+      "actualHHMM": "17:25",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "rahuStart",
+      "expectedHHMM": "10:47",
+      "actualHHMM": "10:46",
+      "absoluteDifferenceMinutes": 0.75,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "rahuEnd",
+      "expectedHHMM": "12:07",
+      "actualHHMM": "12:06",
+      "absoluteDifferenceMinutes": 1,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "yamaStart",
+      "expectedHHMM": "14:46",
+      "actualHHMM": "14:46",
+      "absoluteDifferenceMinutes": 0.5,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "yamaEnd",
+      "expectedHHMM": "16:06",
+      "actualHHMM": "16:05",
+      "absoluteDifferenceMinutes": 0.75,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "gulikaStart",
+      "expectedHHMM": "08:07",
+      "actualHHMM": "08:07",
+      "absoluteDifferenceMinutes": 0.25,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "gulikaEnd",
+      "expectedHHMM": "09:27",
+      "actualHHMM": "09:27",
+      "absoluteDifferenceMinutes": 0.5,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta1Start",
+      "expectedHHMM": "08:55",
+      "actualHHMM": "08:55",
+      "absoluteDifferenceMinutes": 0.4,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta1End",
+      "expectedHHMM": "09:38",
+      "actualHHMM": "09:37",
+      "absoluteDifferenceMinutes": 0.8667,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta2Start",
+      "expectedHHMM": "12:28",
+      "actualHHMM": "12:27",
+      "absoluteDifferenceMinutes": 0.7333,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "durmuhurta2End",
+      "expectedHHMM": "13:10",
+      "actualHHMM": "13:10",
+      "absoluteDifferenceMinutes": 0.2,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "varjyamStart",
+      "expectedHHMM": "16:30",
+      "actualHHMM": "16:30",
+      "absoluteDifferenceMinutes": 0.4,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "varjyamEnd",
+      "expectedHHMM": "18:05",
+      "actualHHMM": "18:05",
+      "absoluteDifferenceMinutes": 0.2,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "bhadraStart",
+      "expectedHHMM": "19:00",
+      "actualHHMM": "19:00",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    },
+    {
+      "event": "bhadraEnd",
+      "expectedHHMM": "30:31",
+      "actualHHMM": "30:31",
+      "absoluteDifferenceMinutes": 0,
+      "toleranceMinutes": 2,
+      "result": "PASS",
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en"
+    }
+  ]
+}

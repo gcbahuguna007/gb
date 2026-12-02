@@ -1,0 +1,37 @@
+name: Phase382 - real Astronomy Engine versus Swiss Ephemeris
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  direct-astronomy-swiss:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Install locked production and test astronomy dependencies
+        run: npm ci
+      - name: Check separately archived official upstream engine comparison (not app certification)
+        run: |
+          npm run verify:phase383:upstream-archive
+          node scripts/phase383-upstream-swiss-archive-audit.mjs
+      - name: Audit archived-Moon to production Dasha chain against independent Decimal (not app astronomy certification)
+        run: npm run verify:phase384:birth-chain
+      - name: Direct app Moon and sunrise measurements compared with Swiss
+        env:
+          PHASE382_EVIDENCE_PATH: validation/phase382-direct-runtime-evidence.json
+        run: npm run verify:phase382:direct
+      - name: Upload measured result, including on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase382-direct-astronomy-swiss-evidence
+          if-no-files-found: warn
+          path: |
+            validation/phase382-direct-runtime-evidence.json
+            validation/phase383UpstreamArchiveVerification.json
+            validation/phase384BirthChainAuditResults.json

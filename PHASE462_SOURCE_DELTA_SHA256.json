@@ -1,0 +1,110 @@
+{
+  "phase": "462",
+  "base_version": "1.48.110",
+  "new_version": "1.48.111",
+  "android_version_code": 158,
+  "base_archive": "JGB_Phase461_PDF_Chart_Visibility_Full_Source.zip",
+  "base_file_count": 1709,
+  "current_file_count": 1723,
+  "changed_files": {
+    "PHASE462_DATA_SAFETY_PDF_PERFORMANCE_HI.md": {
+      "sha256": "6b8305f1715e0ba15dacc05d83219289d066c25ec3fba9b385abea3925f6d2b4",
+      "change": "new"
+    },
+    "PHASE462_RELEASE_NOTES_HI.md": {
+      "sha256": "d94fb544adf1d4357573839cf8cc02b1246f49e290b014f6e8d9087055979029",
+      "change": "new"
+    },
+    "PHASE462_SOURCE_DELTA_SHA256.json": {
+      "sha256": "214b852aff3dd3263782fae2bd3fe58fbc867039136b450e05ff55dddcf78c59",
+      "change": "new"
+    },
+    "VERIFY_PHASE462_WINDOWS.cmd": {
+      "sha256": "2aa3ace5060ce03dae588974bd9eb12ab2de6c29d9dd484658caf1dd7f354d6b",
+      "change": "new"
+    },
+    "android/app/build.gradle": {
+      "sha256": "fe02cc6751e5f8d526f469c9a9598040c49c4a3f2e2f8e72d097289dd8ada05a",
+      "change": "modified"
+    },
+    "package-lock.json": {
+      "sha256": "43f6beeb85b1ea434902fa523270d3ccaf05fe34bab3093058c903316168791f",
+      "change": "modified"
+    },
+    "package.json": {
+      "sha256": "f40976c005f4de469235242b06c16e02b9baa0ee5c501c657dc457f486efba15",
+      "change": "modified"
+    },
+    "src/components/AdminPDFStudio.tsx": {
+      "sha256": "f4aeaff98ce8cde7023e8658f5312f311ee60ceeff88a55bb1b7fa627547c2e0",
+      "change": "modified"
+    },
+    "src/components/LagnaExtrasSettings.tsx": {
+      "sha256": "991f8d975353187729c523ca5f212320dbb9d99361c86d9becb75f1583b3894f",
+      "change": "modified"
+    },
+    "src/engine/extraBodyVisibility.ts": {
+      "sha256": "7fa1680041f5fecaa12885e70aa55973f606873f6e87cdaa19273e75c5af9891",
+      "change": "modified"
+    },
+    "src/engine/lagnaExtrasPreferences.ts": {
+      "sha256": "3ff6f32f610e033a2daf44b7887381a37bb12981e2fa79c662209095e32c8bfe",
+      "change": "modified"
+    },
+    "src/engine/pdfExtraPointMemo.ts": {
+      "sha256": "e6ded376ec1ab0f97fa8d50af33de4aaa8e9eb1373589bf3cdb0b79fa297d18d",
+      "change": "new"
+    },
+    "src/tests/phase462VisibilityPersistencePdfMemo.test.mjs": {
+      "sha256": "ba12789ef11e0db3b9b535095e634381b6b3998279e9d62f49f788b6088a26aa",
+      "change": "new"
+    },
+    "validation/phase462/android_probe.log": {
+      "sha256": "2b6795f55e6299f14f3d86df9bbb4f0acf1662adcde1c6616f7ae3e22d3df718",
+      "change": "new"
+    },
+    "validation/phase462/build_attempt.log": {
+      "sha256": "b3defd451b07a06dfc25aaca6ac648d8da4365b11351272cdc3b5ca6c2d82435",
+      "change": "new"
+    },
+    "validation/phase462/selected_test_files.txt": {
+      "sha256": "13ee39225cde60acfa7c8030921136cd6b5219ea68a3623ba871fe2c84487073",
+      "change": "new"
+    },
+    "validation/phase462/test_after_bump.log": {
+      "sha256": "142bfb0580959e45565a78ecb8427c853eddabcc5c2a98836249ee21b099b733",
+      "change": "new"
+    },
+    "validation/phase462/test_before_bump.log": {
+      "sha256": "9fc48a09d8f11483eb5b972b15e6248a03f2e78e981ded98027248ce0e1fcf22",
+      "change": "new"
+    },
+    "validation/phase462/typescript_attempt.log": {
+      "sha256": "2553afdaa8d69ac65bff6b50b70c5e2fc8122db5eba05a3aad8575babb060fd8",
+      "change": "new"
+    },
+    "validation/phase462/typescript_syntax.log": {
+      "sha256": "d7eaa53d84459ef46aaa4814c8f769427b24278f3872cb2d9dc38703aabf95e8",
+      "change": "new"
+    }
+  },
+  "removed_files": [],
+  "protected_unchanged_sha256": {
+    "src/engine/astronomy.ts": "1adc25b215345d156afcd88ce64df3132094782518c68de140d9ee810582987b",
+    "src/engine/lagnaExtrasEngine.ts": "d9bfef23fe03f53ca1e57f9b905587fc5d51baf7208532bb40e993f8c804f1a4",
+    "src/engine/lagnaExtrasMath.ts": "49e9350ec244dc5c25f751ea25d283c793d7d0729cc4f7fb9f56069c9589a9f4",
+    "src/engine/upagrahaBoundaryMath.ts": "01ed79e36e88fb5d61c06acbfe4a59e0c189040e262972b8009f0daf316f6916",
+    "src/engine/vargaEngine.ts": "d4f248df64d43d38af68e40b24db868bd8cc1bf178969c1b7085ca9f52644c19",
+    "src/engine/shadbalaEngine.ts": "d4209aa75d5443204ae0e8fb73e6b1dd548e96031707dfa67ef1369606ee9bdc",
+    "src/engine/dashaEngine.ts": "086b849aec420cc677cd1d3ef0c469c810a680daa5691b120a681a53c4dcab6c",
+    "src/components/VimshottariToolView.tsx": "4e8e541167aad4a2104fbaa2c3734d1df5674ee6143cc3dcefd02157c1a94d34",
+    "src/engine/vimshottariReference.mjs": "75c407c2cac29938c3cb7c352414066c47cf4094770a5d85843f3546731166b5"
+  },
+  "qa": {
+    "selected_tests": "522/522 passed",
+    "ts_syntax": "5/5 passed",
+    "full_typecheck": "blocked",
+    "web_build": "blocked",
+    "android_apk": "not verified"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "origin": "pyswisseph 2.10.03 / Swiss Ephemeris Moshier backend",
+  "frame": "Apparent geocentric ecliptic longitude & latitude and apparent equatorial declination, true equinox of date",
+  "referenceCount": 42,
+  "fixtures": [
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "sun",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 280.6632881017334,
+      "eclipticLatitude": 7.653369107216638e-05,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -23.023055097545104
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "moon",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 279.61640817995755,
+      "eclipticLatitude": 1.7444347920512184,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -21.362921404129928
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "mars",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 284.25303429345956,
+      "eclipticLatitude": -0.928238423798596,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -23.61168502714609
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "mercury",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 259.63935459235324,
+      "eclipticLatitude": 1.0559142956291787,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -21.99426937683025
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 241.23357617360247,
+      "eclipticLatitude": 0.8143999891883045,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -19.620336718395297
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "venus",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 306.9961636760383,
+      "eclipticLatitude": -1.686434881545826,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -20.16433991818628
+    },
+    {
+      "utc": "1900-01-01T12:00:00Z",
+      "planetId": "saturn",
+      "julianDay": 2415021.0,
+      "apparentTropicalLongitude": 267.7749568125278,
+      "eclipticLatitude": 1.0073046313360718,
+      "trueObliquityDegrees": 23.451655064061907,
+      "nutationLongitudeDegrees": 0.004866265728803002,
+      "swissDeclinationDegrees": -22.425753575260376
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "sun",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 89.77009095234818,
+      "eclipticLatitude": 0.00013067917814047964,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 23.439571906714576
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "moon",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 184.9744172814755,
+      "eclipticLatitude": 3.530931968658211,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 1.2651098115567754
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "mars",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 169.49532637577624,
+      "eclipticLatitude": 0.750576107062471,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 4.849256961595043
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "mercury",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 113.00811937549891,
+      "eclipticLatitude": -0.23884633983584133,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 21.242197075265675
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 154.53288580931152,
+      "eclipticLatitude": 1.102155162378865,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 10.874588655449516
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "venus",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 80.89344368158407,
+      "eclipticLatitude": -2.4334812892886593,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 20.699033666743087
+    },
+    {
+      "utc": "1980-06-21T00:00:00Z",
+      "planetId": "saturn",
+      "julianDay": 2444411.5,
+      "apparentTropicalLongitude": 170.92734272738605,
+      "eclipticLatitude": 2.2018587722707372,
+      "trueObliquityDegrees": 23.43964121765723,
+      "nutationLongitudeDegrees": -0.002938985820935694,
+      "swissDeclinationDegrees": 5.619900680239614
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "sun",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 280.36891967534336,
+      "eclipticLatitude": 0.00023232651417631186,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": -23.03242536797977
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "moon",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 223.32377543840957,
+      "eclipticLatitude": 5.170815468996154,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": -10.900573957264728
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "mars",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 327.9633133185202,
+      "eclipticLatitude": -1.0677829482743393,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": -13.18247632147186
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "mercury",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 271.8892750074874,
+      "eclipticLatitude": -0.9948251818699653,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": -24.418897936224884
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 25.25303030942177,
+      "eclipticLatitude": -1.2621728355212258,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": 8.594257120073934
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "venus",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 241.5657983261687,
+      "eclipticLatitude": 2.066347990864614,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": -18.448921112982113
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planetId": "saturn",
+      "julianDay": 2451545.0,
+      "apparentTropicalLongitude": 40.39563895600193,
+      "eclipticLatitude": -2.4448225546192166,
+      "trueObliquityDegrees": 23.43767671605485,
+      "nutationLongitudeDegrees": -0.0038698676797576242,
+      "swissDeclinationDegrees": 12.614787314616933
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "sun",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 201.80388577581007,
+      "eclipticLatitude": 0.00015254431430605184,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -8.495879004729224
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "moon",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 296.02007891732694,
+      "eclipticLatitude": 1.736593766174157,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -19.236963013077503
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "mars",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 230.77213834134528,
+      "eclipticLatitude": -0.41195086460141833,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -18.343253675447585
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "mercury",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 200.5369224374871,
+      "eclipticLatitude": 1.060182626847545,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -7.038663444696014
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 355.4355710488274,
+      "eclipticLatitude": -1.5734479202839298,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -3.258144038676012
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "venus",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 222.26367185715068,
+      "eclipticLatitude": -7.314480360843984,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -22.46661521246621
+    },
+    {
+      "utc": "2010-10-15T06:30:00Z",
+      "planetId": "saturn",
+      "julianDay": 2455484.7708333335,
+      "apparentTropicalLongitude": 189.49344353426096,
+      "eclipticLatitude": 2.175280447934813,
+      "trueObliquityDegrees": 23.438287314152824,
+      "nutationLongitudeDegrees": 0.004517537935072052,
+      "swissDeclinationDegrees": -1.7611200077804414
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "sun",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 11.769259831883645,
+      "eclipticLatitude": -9.025935464032399e-05,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": 4.653551921554916
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "moon",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 184.8640818451052,
+      "eclipticLatitude": -2.2909226817962596,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": -4.035553102342339
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "mars",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 353.50891759081907,
+      "eclipticLatitude": -1.042138197460766,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": -3.5343023009930192
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "mercury",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 344.1266240191048,
+      "eclipticLatitude": -1.3811242109422357,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": -7.52018304472117
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 105.81375983478502,
+      "eclipticLatitude": 0.3715433510676766,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": 22.870515575441928
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "venus",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 32.256856491267314,
+      "eclipticLatitude": -0.42261446885604925,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": 11.85988560896033
+    },
+    {
+      "utc": "2026-04-01T12:00:00Z",
+      "planetId": "saturn",
+      "julianDay": 2461132.0,
+      "apparentTropicalLongitude": 5.609869363826207,
+      "eclipticLatitude": -2.128798372935888,
+      "trueObliquityDegrees": 23.43838463960698,
+      "nutationLongitudeDegrees": 0.0017005237596003316,
+      "swissDeclinationDegrees": 0.27359806913932166
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "sun",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 180.65383561218812,
+      "eclipticLatitude": -0.00012559680620452865,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -0.2601091278496015
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "moon",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 290.47800478159314,
+      "eclipticLatitude": -5.057975330717086,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -26.86984255927917
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "mars",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 280.0573613028194,
+      "eclipticLatitude": -3.1734684051262185,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -26.214599491732173
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "mercury",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 206.36533299829165,
+      "eclipticLatitude": -3.276641113407763,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -13.223443401758962
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "jupiter",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 312.34933945604246,
+      "eclipticLatitude": -0.966416940949534,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -18.018162318661822
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "venus",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 213.8114168673747,
+      "eclipticLatitude": -0.17963709478343687,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -12.953087418230949
+    },
+    {
+      "utc": "2080-09-22T18:00:00Z",
+      "planetId": "saturn",
+      "julianDay": 2481030.25,
+      "apparentTropicalLongitude": 309.31836329723234,
+      "eclipticLatitude": -0.888376143090166,
+      "trueObliquityDegrees": 23.43143717638632,
+      "nutationLongitudeDegrees": -0.00029814886318370743,
+      "swissDeclinationDegrees": -18.773439935686344
+    }
+  ]
+}

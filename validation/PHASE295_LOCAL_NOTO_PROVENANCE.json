@@ -1,0 +1,39 @@
+{
+  "source": "local OFL-licensed static master TTFs; not the official Google Fonts variable downloads",
+  "generated_with": "fontTools.varLib; GSUB/GPOS/GDEF copied from regular master",
+  "license": "public/fonts/NOTO_LICENSE_AND_NOTICES.txt",
+  "files": [
+    {
+      "name": "NotoSansDevanagari-Variable.woff2",
+      "sha256": "9a62933d5744a2c3e8fa2a67763137af1b986ec9d76dfb8e3c1395db8b13df1a",
+      "bytes": 60308,
+      "family_source": "NotoSansDevanagari",
+      "weights": [
+        100,
+        400,
+        500,
+        700,
+        900
+      ]
+    },
+    {
+      "name": "NotoSansDevanagari-Latin-Variable.woff2",
+      "sha256": "6330ec7da4b4b1585d827dced85deff057937b423da7960d50e6abb492fb56dc",
+      "bytes": 172396,
+      "family_source": "NotoSans",
+      "weights": [
+        100,
+        400,
+        500,
+        700,
+        900
+      ]
+    },
+    {
+      "name": "public/fonts/NotoSansDevanagari-Regular.ttf",
+      "sha256": "79a470365ccb210fa3c7d8d8ff2e005ef9d983cfd067f735a0caf7e15070ca9f",
+      "bytes": 229336,
+      "family_source": "NotoSansDevanagari"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project": "ज्योतिषाचार्य गणेश बहुगुणा",
+  "date": "2026-11-07",
+  "sourceBase": "jyotish-phase2-consistency-2026-11-07.zip",
+  "referenceMatrix": {
+    "checked": 74,
+    "passed": 74,
+    "failed": 0,
+    "publishedIndependentNumbers": 22,
+    "formulaAndGeometryChecks": 52,
+    "notExternallyVerifiedLimitations": 7,
+    "csv": "validation/phase1-reference-results.csv",
+    "json": "validation/phase1-reference-results.json"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "tests": "343/343 PASS; 0 FAIL",
+    "productionBuild": "PASS (non-fatal bundle-size and dynamic-import warnings)",
+    "capacitorAndroidSync": "PASS (7 plugins)",
+    "realDeviceOrApkBuild": "NOT_RUN",
+    "swissEphemerisFullBinarySeries": "NOT_RUN"
+  },
+  "correctedDefects": [
+    "System-specific planet house now derives from selected cusps, with WholeSign remaining sign-based",
+    "Placidus semi-arc correction fixes wrong sign and arcsine fraction handling",
+    "Sidereal speed derivative subtracts selected ayanamsha and nutation rather than using tropical-only daily speed"
+  ],
+  "report": "PHASE1_CALCULATION_ACCURACY_REPORT_2026-11-07_HI.md"
+}

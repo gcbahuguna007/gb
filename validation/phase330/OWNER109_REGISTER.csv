@@ -1,0 +1,110 @@
+﻿सूत्र ID,श्रेणी,सूत्र शीर्षक,मूल सक्रियण,Phase330 स्थिति,मूल मशीन शर्त,सुरक्षा,स्वामी प्रश्न,जन्मकुंडली में स्थान
+OWNER77-001,OWNER77,केतु एवं सातवें महीने का गर्भपात,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q8,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-002,OWNER77,पंचम और पुत्र सूर्य पीड़ा,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,Q7,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-003,OWNER77,पंचम नीच मंगल या केतु एवं ओवरी सिस्ट,COMPUTABLE_PREVIEW,सुरक्षा रोक,"{""op"": ""any"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Ketu"", ""house"": 5}, {""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mars"", ""house"": 5}, {""op"": ""planet_sign"", ""planet"": ""Mars"", ""sign"": 3}]}]}",HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-004,OWNER77,पंचम से शुक्राणु संख्या,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q8,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-005,OWNER77,दूषित द्वादश और IVF,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q1,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-006,OWNER77,पंचम शनि और घुटनों में दर्द,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q8,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-007,OWNER77,पंचम पापपीड़ा एवं पितृदोष,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-008,OWNER77,पंचम मीन बुध एवं धन,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 5}, {""op"": ""planet_sign"", ""planet"": ""Mercury"", ""sign"": 11}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-009,OWNER77,पंचम पीड़ित शुक्र एवं फैलोपियन ट्यूब,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-010,OWNER77,पंचम केतु और संबंध-विच्छेद,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Ketu"", ""house"": 5}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-011,OWNER77,द्वादश पीड़ित केतु एवं शय्यासुख,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-012,OWNER77,द्वादश का अनुचित वस्तु-उपाय,SAFETY_HOLD,सुरक्षा रोक,,UNSAFE_ACTION_BLOCKED,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-013,OWNER77,सप्तम पीड़ा और गोपनीय भोजन उपाय,SAFETY_HOLD,सुरक्षा रोक,,UNSAFE_ACTION_BLOCKED,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-014,OWNER77,सप्तम नीच मंगल का दाम्पत्य उपाय,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mars"", ""house"": 7}, {""op"": ""planet_sign"", ""planet"": ""Mars"", ""sign"": 3}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-015,OWNER77,सप्तम नीच ग्रह एवं वस्तु प्रदान,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""any_debilitated_in_house"", ""house"": 7}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-016,OWNER77,सप्तम गुरु और स्पष्टवादी जीवनसाथी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Jupiter"", ""house"": 7}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-017,OWNER77,सप्तम बुध और युवा व्यक्तित्व,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 7}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-018,OWNER77,सप्तमेश पंचमस्थ और सजावट,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""lord_house"", ""rulerHouse"": 7, ""targetHouse"": 5}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-019,OWNER77,पंचम शनि एवं शिक्षा में बाधा,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Saturn"", ""house"": 5}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-020,OWNER77,वक्री गुरु एवं प्रारंभिक अध्ययन,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""retrograde"", ""planet"": ""Jupiter""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-021,OWNER77,बुध भौतिक विज्ञान का कारक,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-022,OWNER77,गुरु रसायन विज्ञान का कारक,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-023,OWNER77,शुक्र जीव विज्ञान का कारक,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-024,OWNER77,पीड़ित चंद्र और लिखावट,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-025,OWNER77,शनि पीड़ित-वक्री-अस्त और विषय परिवर्तन,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-026,OWNER77,केतु दोष और कई संस्थान,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q1,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-027,OWNER77,मंगल-पंचम/अष्टम संबंध और अंतर्ज्ञान,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q2,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-028,OWNER77,पंचम पर शनि दृष्टि और विदेशी भाषा,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-029,OWNER77,दशम केतु और इंटरव्यू छूटना,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Ketu"", ""house"": 10}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-030,OWNER77,दशम केतु और अधूरे कार्य,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Ketu"", ""house"": 10}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-031,OWNER77,शनि स्थित भाव और बाधा,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""subject_in_actual_house"", ""planet"": ""Saturn""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-032,OWNER77,शनि एवं अत्यधिक चिंतन,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q8,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-033,OWNER77,शनि स्थित भाव और दूरी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""subject_in_actual_house"", ""planet"": ""Saturn""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-034,OWNER77,शनि अव्यवस्था कारक,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-035,OWNER77,शनि स्थिति-दृष्टि और प्रिय वस्तु,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-036,OWNER77,षष्ठ बुध और व्यवसाय रुचि,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 6}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-037,OWNER77,द्वितीय मेष और पर्स-तिजोरी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""house_sign"", ""house"": 2, ""sign"": 0}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-038,OWNER77,द्वितीय वृषभ/तुला और इत्र,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""any"", ""clauses"": [{""op"": ""house_sign"", ""house"": 2, ""sign"": 1}, {""op"": ""house_sign"", ""house"": 2, ""sign"": 6}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-039,OWNER77,द्वितीय नीच बुध और तिजोरी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 2}, {""op"": ""debilitated_planet"", ""planet"": ""Mercury""}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-040,OWNER77,द्वितीय मकर और लोहे की तिजोरी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""house_sign"", ""house"": 2, ""sign"": 9}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-041,OWNER77,द्वितीय कुंभ और प्लास्टिक तिजोरी,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""house_sign"", ""house"": 2, ""sign"": 10}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-042,OWNER77,केतु स्थित भाव और अधूरे कार्य,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""subject_in_actual_house"", ""planet"": ""Ketu""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-043,OWNER77,शुभ केतु और कम प्रयास,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q3,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-044,OWNER77,गुरु/बुध वक्री और मान्यताएँ,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""any"", ""clauses"": [{""op"": ""retrograde"", ""planet"": ""Jupiter""}, {""op"": ""retrograde"", ""planet"": ""Mercury""}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-045,OWNER77,नवम नीच ग्रह और ज्योतिष विश्वास,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""any_debilitated_in_house"", ""house"": 9}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-046,OWNER77,प्लूटो मृत्यु कारक,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-047,OWNER77,पीड़ित गुरु एवं संगति,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-048,OWNER77,वरुण-यम के शुभ भाव,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-049,OWNER77,दोषयुक्त बुध/गुरु और बोलना,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q1,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-050,OWNER77,राहु संबंधित वस्तु-कारकत्व,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-051,OWNER77,बुध के विशेष भाव/वक्री और भाषा,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""any"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 6}, {""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 9}, {""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 12}, {""op"": ""retrograde"", ""planet"": ""Mercury""}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-052,OWNER77,पीड़ित चंद्र एवं संवेदनशीलता,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-053,OWNER77,शनि दृष्ट सूर्य और मत दृढ़ता,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-054,OWNER77,दूषित शनि और मधुमेह,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q1,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-055,OWNER77,शनि हड्डियों का कारक,REFERENCE_ONLY,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-056,OWNER77,गुरु संरक्षण विहीन शनि और हड्डी,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,Q3,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-057,OWNER77,यूरिक एसिड/कोलेस्ट्रॉल और लिवर,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-058,OWNER77,द्वितीय शनि और शरीर चिह्न,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q8,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-059,OWNER77,सूर्य नमक एवं किडनी स्टोन,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-060,OWNER77,चंद्र मेष/वृश्चिक और आहार,COMPUTABLE_PREVIEW,सुरक्षा रोक,"{""op"": ""any"", ""clauses"": [{""op"": ""planet_sign"", ""planet"": ""Moon"", ""sign"": 0}, {""op"": ""planet_sign"", ""planet"": ""Moon"", ""sign"": 7}]}",HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-061,OWNER77,शुक्र अस्त/वक्री और हार्मोन,NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-062,OWNER77,"सूर्य, यूरिक एसिड/कोलेस्ट्रॉल/बदनामी",NEEDS_SOURCE_DEFINITION,सुरक्षा रोक,,HEALTH_INFORMATION_ONLY,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-063,OWNER77,विशेष औषधीय नुस्खा—सुरक्षा रोक,SAFETY_HOLD,सुरक्षा रोक,,UNSAFE_ACTION_BLOCKED,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-064,OWNER77,अन्य विशेष औषधीय नुस्खा—सुरक्षा रोक,SAFETY_HOLD,सुरक्षा रोक,,UNSAFE_ACTION_BLOCKED,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-065,OWNER77,नवम नीच मंगल एवं पूजा-निषेध,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mars"", ""house"": 9}, {""op"": ""planet_sign"", ""planet"": ""Mars"", ""sign"": 3}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-066,OWNER77,नवम गुरु राशि बुध एवं पूजा-निषेध,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""all"", ""clauses"": [{""op"": ""planet_house"", ""planet"": ""Mercury"", ""house"": 9}, {""op"": ""any"", ""clauses"": [{""op"": ""planet_sign"", ""planet"": ""Mercury"", ""sign"": 8}, {""op"": ""planet_sign"", ""planet"": ""Mercury"", ""sign"": 11}]}]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-067,OWNER77,द्वितीय भाव का धन व्यवस्था उपाय,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-068,OWNER77,तृतीय भाव और सहोदर दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-069,OWNER77,चतुर्थ भाव जलाशय दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-070,OWNER77,पंचम भाव विद्यालय दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-071,OWNER77,षष्ठ भाव कुआँ/मामा दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-072,OWNER77,सप्तम भाव जीवनसाथी उपहार,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-073,OWNER77,अष्टम भाव श्मशान/ससुराल दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-074,OWNER77,नवम भाव मंदिर दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-075,OWNER77,एकादश भाव मित्र/वरिष्ठ दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-076,OWNER77,द्वादश भाव अनजान/चिकित्सा दान,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+OWNER77-077,OWNER77,नवतारा विपत्-प्रत्यरि-नैधन,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""navatara_dasha_membership""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-001,INDU12,इन्दु लग्नेश बलवान,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,Q4,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-002,INDU12,इन्दु लग्न में शुभ ग्रह,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,Q4,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-003,INDU12,इन्दु लग्न में पापग्रह,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q4,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-004,INDU12,इन्दु लग्नेश और द्वितीयेश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q2,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-005,INDU12,इन्दु लग्नेश और एकादशेश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q2,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-006,INDU12,इन्दु लग्नेश और नवमेश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q2,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-007,INDU12,इन्दु लग्नेश और दशमेश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q2,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-008,INDU12,इन्दु लग्न से द्वितीय और एकादश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q4,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-009,INDU12,इन्दु लग्न और SAV,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""indu_sav_reference"", ""relativeHouses"": [1, 2, 9, 10, 11]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-010,INDU12,इन्दु लग्नेश की दशा,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""indu_lord_in_current_dasha""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-011,INDU12,इन्दु लग्नस्थ ग्रह की दशा,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""indu_occupant_in_current_dasha""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+INDU12-012,INDU12,गुरु शनि गोचर और BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-001,ASHT20,दशम-एकादश SAV अंतर,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""sav_house_compare"", ""left"": 11, ""right"": 10, ""comparison"": ""GT""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-002,ASHT20,दशम SAV शक्ति,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,Q5,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-003,ASHT20,दशमेश दशा और SAV/BAV,NEEDS_SOURCE_DEFINITION,नई स्पष्ट/आंशिक शर्त,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-004,ASHT20,दशम गोचर में शनि और गुरु BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-005,ASHT20,पारस्परिक SAV विवाह मिलान,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-006,ASHT20,सप्तम SAV और नवांश,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-007,ASHT20,विवाह दशा/गोचर और BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-008,ASHT20,द्वितीय-एकादश SAV औसत,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""sav_house_average"", ""houses"": [2, 11]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-009,ASHT20,इन्दु लग्न कलाएँ,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""indu_lagna_info""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-010,ASHT20,"चतुर्थ SAV, चतुर्थेश, मंगल",NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-011,ASHT20,शनि BAV गोचर श्रेणियाँ,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""bav_transit"", ""planet"": ""Saturn"", ""classify"": ""SATURN_RANGE""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-012,ASHT20,गुरु BAV गोचर,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q5,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-013,ASHT20,साढ़ेसाती के तीन चरण,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""sadesati_stage""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-014,ASHT20,कक्ष्या 3°45′,REFERENCE_ONLY,स्रोत संदर्भ मात्र,,NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-015,ASHT20,"पंचम SAV, पंचमेश, गुरु BAV",NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-016,ASHT20,संतान दशा एवं गोचर BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-017,ASHT20,महादशानाथ जन्मराशि SAV और BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-018,ASHT20,अन्तर्दशानाथ जन्मराशि SAV और BAV,NEEDS_SOURCE_DEFINITION,स्वामी परिभाषा लंबित,,NONE,Q6,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-019,ASHT20,नवम-दशम-एकादश SAV औसत,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""sav_house_average"", ""houses"": [9, 10, 11]}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330
+ASHT20-020,ASHT20,त्रिकोण/एकाधिपत्य शोधन,COMPUTABLE_PREVIEW,मौजूदा गणना-प्रीव्यू,"{""op"": ""shodhana_data_separate""}",NONE,,जन्मकुंडली > KP > 109 सूत्र > Phase330

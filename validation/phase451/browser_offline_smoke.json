@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "scope": "Standalone real finder TS module, Chromium after network-off toggle",
+  "result": {
+    "offline": true,
+    "hindiDate": "2026-04-14",
+    "windows": [
+      {
+        "mode": "gregorian",
+        "days": 1
+      },
+      {
+        "mode": "solar",
+        "days": 365
+      },
+      {
+        "mode": "lunar",
+        "days": 365
+      },
+      {
+        "mode": "combined",
+        "days": 365
+      }
+    ],
+    "solarMatch": true,
+    "wrongSolarMonth": false,
+    "sunriseIntervalMinutes": 144,
+    "noNetworkDependency": true
+  },
+  "limitations": [
+    "Worker asset pre-cache not tested",
+    "React UI not executed",
+    "Android emulator/device not connected"
+  ]
+}

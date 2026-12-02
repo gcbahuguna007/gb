@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import { validateAstroInput } from '../engine/astroInputValidation.ts';
+const base = { date: '2024-02-29', time: '23:59:59', latitude: 28.61, longitude: 77.2, timezoneId: 'Asia/Kolkata' };
+assert.deepEqual(validateAstroInput(base), []);
+assert.equal(validateAstroInput({...base, date:'2023-02-29'})[0].code, 'INVALID_CALENDAR_DATE');
+assert.equal(validateAstroInput({...base, time:'24:00'})[0].code, 'INVALID_TIME');
+assert.equal(validateAstroInput({...base, latitude: 91})[0].field, 'latitude');
+assert.equal(validateAstroInput({...base, longitude: Infinity})[0].field, 'longitude');
+assert.equal(validateAstroInput({...base, timezoneId: 'Mars/Olympus'})[0].code, 'UNKNOWN_TIMEZONE');
+assert.equal(validateAstroInput({...base, timezoneId: undefined})[0].code, 'MISSING_TIMEZONE');
+assert.deepEqual(validateAstroInput({...base, timezoneId: undefined, utcOffset: 5.5}), []);
+console.log('8 astro input validation checks passed');

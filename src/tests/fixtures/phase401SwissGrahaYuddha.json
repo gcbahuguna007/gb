@@ -1,0 +1,153 @@
+{
+  "provenance": {
+    "calculator": "swisseph 2.10.03 installed in local audit environment",
+    "frame": "geocentric sidereal Lahiri",
+    "flags": "FLG_SWIEPH | FLG_SIDEREAL | FLG_SPEED",
+    "note": "Independent reference positions, not proof of actual astronomy-engine runtime."
+  },
+  "cases": [
+    {
+      "utc": "2020-12-21T18:00:00Z",
+      "julianDay": 2459205.25,
+      "planets": [
+        {
+          "id": "mars",
+          "longitude": 359.06135799958,
+          "latitude": 0.64087871794
+        },
+        {
+          "id": "mercury",
+          "longitude": 247.10164542384,
+          "latitude": -1.57719137871
+        },
+        {
+          "id": "jupiter",
+          "longitude": 276.33755311104,
+          "latitude": -0.48028394169
+        },
+        {
+          "id": "venus",
+          "longitude": 223.43910329403,
+          "latitude": 1.05989070939
+        },
+        {
+          "id": "saturn",
+          "longitude": 276.33915568043,
+          "latitude": -0.37850922072
+        }
+      ],
+      "expectedCandidatePairs": [
+        [
+          "jupiter",
+          "saturn"
+        ]
+      ]
+    },
+    {
+      "utc": "2024-08-14T10:00:00Z",
+      "julianDay": 2460536.91666667,
+      "planets": [
+        {
+          "id": "mars",
+          "longitude": 52.32870265254,
+          "latitude": -0.39087877925
+        },
+        {
+          "id": "mercury",
+          "longitude": 126.25265754602,
+          "latitude": -4.8123898561
+        },
+        {
+          "id": "jupiter",
+          "longitude": 52.43967762951,
+          "latitude": -0.6939317566
+        },
+        {
+          "id": "venus",
+          "longitude": 137.23872646026,
+          "latitude": 1.42043434643
+        },
+        {
+          "id": "saturn",
+          "longitude": 323.62484047961,
+          "latitude": -2.14568821225
+        }
+      ],
+      "expectedCandidatePairs": [
+        [
+          "mars",
+          "jupiter"
+        ]
+      ]
+    },
+    {
+      "utc": "2025-01-01T12:00:00Z",
+      "julianDay": 2460677.0,
+      "planets": [
+        {
+          "id": "mars",
+          "longitude": 97.54619486018,
+          "latitude": 3.932349844
+        },
+        {
+          "id": "mercury",
+          "longitude": 236.30995140431,
+          "latitude": 1.04327074567
+        },
+        {
+          "id": "jupiter",
+          "longitude": 48.95617883926,
+          "latitude": -0.59988120895
+        },
+        {
+          "id": "venus",
+          "longitude": 304.04186074867,
+          "latitude": -1.37043242933
+        },
+        {
+          "id": "saturn",
+          "longitude": 320.3556474832,
+          "latitude": -1.97645152083
+        }
+      ],
+      "expectedCandidatePairs": []
+    },
+    {
+      "utc": "2026-11-17T12:00:00Z",
+      "julianDay": 2461362.0,
+      "planets": [
+        {
+          "id": "mars",
+          "longitude": 122.20046612461,
+          "latitude": 1.96940239267
+        },
+        {
+          "id": "mercury",
+          "longitude": 192.05822981061,
+          "latitude": 2.37186018121
+        },
+        {
+          "id": "jupiter",
+          "longitude": 121.75378752195,
+          "latitude": 0.74954758096
+        },
+        {
+          "id": "venus",
+          "longitude": 178.86798065557,
+          "latitude": -0.88450693101
+        },
+        {
+          "id": "saturn",
+          "longitude": 344.18601657653,
+          "latitude": -2.63697082487
+        }
+      ],
+      "expectedCandidatePairs": [
+        [
+          "mars",
+          "jupiter"
+        ]
+      ]
+    }
+  ]
+}

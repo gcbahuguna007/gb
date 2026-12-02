@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "files": [
+    {
+      "file": "src/engine/panchangDateFinderEngine.ts",
+      "parseErrors": 0
+    },
+    {
+      "file": "src/engine/panchangDateFinder.worker.ts",
+      "parseErrors": 0
+    },
+    {
+      "file": "src/components/PanchangDateFinder.tsx",
+      "parseErrors": 0
+    },
+    {
+      "file": "src/tests/phase451PanchangLiveBenchmarks.test.ts",
+      "parseErrors": 0
+    }
+  ]
+}

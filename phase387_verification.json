@@ -1,0 +1,28 @@
+{
+  "phase": 387,
+  "base": "Phase386 v1.46.66",
+  "version": "1.46.67",
+  "issues": [
+    "AI copy birth-panchang missing on DD/MM/YYYY date input",
+    "15/27 gana mismatches vs matchmaking taxonomy",
+    "8/27 nadi mismatches vs matchmaking taxonomy"
+  ],
+  "checks": {
+    "modified_typescript_syntax_ast": "PASS",
+    "isolated_live_gana_nadi_helper_all_27": "PASS",
+    "isolated_shared_birth_date_parser": "PASS",
+    "original_wrong_modulo_3_gana_count": 15,
+    "original_wrong_modulo_3_nadi_count": 8,
+    "full_project_typecheck": "NOT_RUN_MISSING_NODE24_AND_DEPS",
+    "node_test_suite": "NOT_RUN_MISSING_DEPS",
+    "production_build": "NOT_RUN_MISSING_NODE24_AND_DEPS",
+    "android_apk": "NOT_RUN"
+  },
+  "modified_files": [
+    "src/utils/kundliShareUtils.ts",
+    "src/components/KundliManagerView.tsx",
+    "src/tests/phase387AiPanchangGanaNadi.test.ts",
+    "package.json",
+    "package-lock.json"
+  ]
+}

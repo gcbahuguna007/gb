@@ -1,0 +1,685 @@
+{
+  "phase": 383,
+  "type": "ISOLATED_OFFICIAL_UPSTREAM_ENGINE_EXECUTION_NOT_PRODUCTION_APP",
+  "engine": "Astronomy Engine v2.1.19 upstream official minified CommonJS",
+  "source": {
+    "url": "https://raw.githubusercontent.com/cosinekitty/astronomy/v2.1.19/source/js/astronomy.min.js",
+    "gitBlobSha": "b16e54660ee65df2947079b383d90bac06ee82bf"
+  },
+  "description": "Upstream official JS code executed via isolated connected GitHub environment. Positions and solar searches follow published app arithmetic but app modules were not imported. Not app runtime attestation.",
+  "moonCases": [
+    {
+      "id": "historical_1600",
+      "utc": "1600-07-01T12:00:00Z",
+      "upstreamApparentTropicalDeg": 340.46937167774,
+      "upstreamNutationDeg": 0.0045325556,
+      "referenceApparentTropicalDeg": 340.455504223206,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 322.18332388559816,
+          "swissSiderealMoonDeg": 322.16947386398,
+          "absoluteDifferenceArcMinutes": 0.8310012970900971
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 323.62962620194713,
+          "swissSiderealMoonDeg": 323.615776180329,
+          "absoluteDifferenceArcMinutes": 0.8310012970866865
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 322.28017720194714,
+          "swissSiderealMoonDeg": 322.266327180329,
+          "absoluteDifferenceArcMinutes": 0.8310012970900971
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 322.2600422273332,
+          "swissSiderealMoonDeg": 322.246192205717,
+          "absoluteDifferenceArcMinutes": 0.8310012969707259
+        }
+      ]
+    },
+    {
+      "id": "historical_1700",
+      "utc": "1700-03-14T15:10:00Z",
+      "upstreamApparentTropicalDeg": 287.30459082333,
+      "upstreamNutationDeg": -0.0012191328,
+      "referenceApparentTropicalDeg": 287.300227565104,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 267.6337485144255,
+          "swissSiderealMoonDeg": 267.629398997135,
+          "absoluteDifferenceArcMinutes": 0.2609710374304086
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 269.0800504843129,
+          "swissSiderealMoonDeg": 269.075700967022,
+          "absoluteDifferenceArcMinutes": 0.26097103745428285
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 267.7306014843129,
+          "swissSiderealMoonDeg": 267.726251967022,
+          "absoluteDifferenceArcMinutes": 0.26097103745428285
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 267.71046605899664,
+          "swissSiderealMoonDeg": 267.706116541706,
+          "absoluteDifferenceArcMinutes": 0.2609710374372298
+        }
+      ]
+    },
+    {
+      "id": "historical_1850",
+      "utc": "1850-01-15T03:45:00Z",
+      "upstreamApparentTropicalDeg": 313.00321596778,
+      "upstreamNutationDeg": -0.0024137835,
+      "referenceApparentTropicalDeg": 313.002559572498,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 291.2425991299744,
+          "swissSiderealMoonDeg": 291.241948743586,
+          "absoluteDifferenceArcMinutes": 0.039023183302333564
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 292.68890069821816,
+          "swissSiderealMoonDeg": 292.68825031183,
+          "absoluteDifferenceArcMinutes": 0.03902318328869114
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 291.3394516982181,
+          "swissSiderealMoonDeg": 291.33880131183,
+          "absoluteDifferenceArcMinutes": 0.03902318328528054
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 291.3193192856035,
+          "swissSiderealMoonDeg": 291.318668899215,
+          "absoluteDifferenceArcMinutes": 0.039023183309154774
+        }
+      ]
+    },
+    {
+      "id": "kolkata_1900",
+      "utc": "1900-01-01T00:38:50Z",
+      "upstreamApparentTropicalDeg": 272.80337381563,
+      "upstreamNutationDeg": 0.00485420444,
+      "referenceApparentTropicalDeg": 272.802739738598,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 250.3379879789305,
+          "swissSiderealMoonDeg": 250.337364183758,
+          "absoluteDifferenceArcMinutes": 0.03742771034922043
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 251.78428944573233,
+          "swissSiderealMoonDeg": 251.783665650559,
+          "absoluteDifferenceArcMinutes": 0.03742771040037951
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 250.43484044573233,
+          "swissSiderealMoonDeg": 250.434216650559,
+          "absoluteDifferenceArcMinutes": 0.03742771040037951
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 250.41471002651375,
+          "swissSiderealMoonDeg": 250.414086231339,
+          "absoluteDifferenceArcMinutes": 0.037427710483939336
+        }
+      ]
+    },
+    {
+      "id": "delhi_1947",
+      "utc": "1947-08-15T00:00:00Z",
+      "upstreamApparentTropicalDeg": 120.56590996978,
+      "upstreamNutationDeg": -0.00362527262,
+      "referenceApparentTropicalDeg": 120.565740804517,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.44407550338987,
+          "swissSiderealMoonDeg": 97.443903594705,
+          "absoluteDifferenceArcMinutes": 0.010314521092595896
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 98.89037688884565,
+          "swissSiderealMoonDeg": 98.890204980161,
+          "absoluteDifferenceArcMinutes": 0.010314521078953476
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.54092788884564,
+          "swissSiderealMoonDeg": 97.540755980161,
+          "absoluteDifferenceArcMinutes": 0.010314521078953476
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.52079982981073,
+          "swissSiderealMoonDeg": 97.520627921125,
+          "absoluteDifferenceArcMinutes": 0.010314521143754973
+        }
+      ]
+    },
+    {
+      "id": "london_1965",
+      "utc": "1965-06-01T22:13:00Z",
+      "upstreamApparentTropicalDeg": 99.3421213295,
+      "upstreamNutationDeg": -0.00475093122,
+      "referenceApparentTropicalDeg": 99.342018025701,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 75.97283405208884,
+          "swissSiderealMoonDeg": 75.972724925441,
+          "absoluteDifferenceArcMinutes": 0.006547598869701687
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 77.41913541100324,
+          "swissSiderealMoonDeg": 77.419026284356,
+          "absoluteDifferenceArcMinutes": 0.006547598835595636
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 76.06968641100323,
+          "swissSiderealMoonDeg": 76.069577284356,
+          "absoluteDifferenceArcMinutes": 0.0065475988338903335
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 76.0495593493909,
+          "swissSiderealMoonDeg": 76.049450222743,
+          "absoluteDifferenceArcMinutes": 0.0065475988731122925
+        }
+      ]
+    },
+    {
+      "id": "mumbai_2004",
+      "utc": "2004-03-20T06:45:00Z",
+      "upstreamApparentTropicalDeg": 351.95287210124,
+      "upstreamNutationDeg": -0.00314187566,
+      "referenceApparentTropicalDeg": 351.952650937844,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 328.0400325984018,
+          "swissSiderealMoonDeg": 328.039815532837,
+          "absoluteDifferenceArcMinutes": 0.013023933888689498
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 329.4863339067802,
+          "swissSiderealMoonDeg": 329.486116841216,
+          "absoluteDifferenceArcMinutes": 0.013023933851172842
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 328.1368849067802,
+          "swissSiderealMoonDeg": 328.136667841216,
+          "absoluteDifferenceArcMinutes": 0.013023933851172842
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 328.11676023639626,
+          "swissSiderealMoonDeg": 328.116543170833,
+          "absoluteDifferenceArcMinutes": 0.01302393379660316
+        }
+      ]
+    },
+    {
+      "id": "nepal_1985",
+      "utc": "1985-01-01T06:30:00Z",
+      "upstreamApparentTropicalDeg": 32.9275143837,
+      "upstreamNutationDeg": -0.00379116072,
+      "referenceApparentTropicalDeg": 32.927628694179,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 9.283719561632827,
+          "swissSiderealMoonDeg": 9.283835675825,
+          "absoluteDifferenceArcMinutes": 0.006966851530023632
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 10.73002089378143,
+          "swissSiderealMoonDeg": 10.730137007974,
+          "absoluteDifferenceArcMinutes": 0.006966851553897868
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 9.380571893781424,
+          "swissSiderealMoonDeg": 9.380688007974,
+          "absoluteDifferenceArcMinutes": 0.006966851553897868
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 9.360446002049473,
+          "swissSiderealMoonDeg": 9.360562116242,
+          "absoluteDifferenceArcMinutes": 0.006966851552192566
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026",
+      "utc": "2026-11-01T05:30:00Z",
+      "upstreamApparentTropicalDeg": 120.70282542883,
+      "upstreamNutationDeg": 0.00226949768,
+      "referenceApparentTropicalDeg": 120.701818237495,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 96.46861544667277,
+          "swissSiderealMoonDeg": 96.467576717561,
+          "absoluteDifferenceArcMinutes": 0.062323746706169914
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.91491673023724,
+          "swissSiderealMoonDeg": 97.913878001125,
+          "absoluteDifferenceArcMinutes": 0.062323746733454755
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 96.56546773023723,
+          "swissSiderealMoonDeg": 96.564429001125,
+          "absoluteDifferenceArcMinutes": 0.062323746733454755
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 96.54534459079456,
+          "swissSiderealMoonDeg": 96.544305861684,
+          "absoluteDifferenceArcMinutes": 0.062323746634547206
+        }
+      ]
+    },
+    {
+      "id": "new_york_dst_2026_second",
+      "utc": "2026-11-01T06:30:00Z",
+      "upstreamApparentTropicalDeg": 121.28887786114,
+      "upstreamNutationDeg": 0.00227029881,
+      "referenceApparentTropicalDeg": 121.287874250064,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.05466548413528,
+          "swissSiderealMoonDeg": 97.053630309031,
+          "absoluteDifferenceArcMinutes": 0.06211050625665848
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 98.50096676769964,
+          "swissSiderealMoonDeg": 98.499931592595,
+          "absoluteDifferenceArcMinutes": 0.06211050627712211
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.15151776769963,
+          "swissSiderealMoonDeg": 97.150482592595,
+          "absoluteDifferenceArcMinutes": 0.06211050627712211
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 97.13139462826493,
+          "swissSiderealMoonDeg": 97.130359453162,
+          "absoluteDifferenceArcMinutes": 0.06211050617480396
+        }
+      ]
+    },
+    {
+      "id": "today_2026",
+      "utc": "2026-11-16T12:00:00Z",
+      "upstreamApparentTropicalDeg": 313.17531069902,
+      "upstreamNutationDeg": 0.00236353026,
+      "referenceApparentTropicalDeg": 313.174801901672,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 288.9404225867629,
+          "swissSiderealMoonDeg": 288.9399378618,
+          "absoluteDifferenceArcMinutes": 0.029083497774990974
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 290.3867238702847,
+          "swissSiderealMoonDeg": 290.386239145322,
+          "absoluteDifferenceArcMinutes": 0.029083497761348553
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 289.0372748702847,
+          "swissSiderealMoonDeg": 289.036790145322,
+          "absoluteDifferenceArcMinutes": 0.029083497761348553
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 289.01715173376533,
+          "swissSiderealMoonDeg": 289.016667008804,
+          "absoluteDifferenceArcMinutes": 0.02908349767949403
+        }
+      ]
+    },
+    {
+      "id": "future_2100",
+      "utc": "2100-06-30T11:21:00Z",
+      "upstreamApparentTropicalDeg": 19.5056284527,
+      "upstreamNutationDeg": 0.00157018573,
+      "referenceApparentTropicalDeg": 19.490505335243,
+      "modes": [
+        {
+          "mode": "Lahiri",
+          "upstreamReconstructedAppSiderealMoonDeg": 354.24288481650217,
+          "swissSiderealMoonDeg": 354.227763287758,
+          "absoluteDifferenceArcMinutes": 0.9072917246487577
+        },
+        {
+          "mode": "Raman",
+          "upstreamReconstructedAppSiderealMoonDeg": 355.6891860430702,
+          "swissSiderealMoonDeg": 355.674064514326,
+          "absoluteDifferenceArcMinutes": 0.9072917246521683
+        },
+        {
+          "mode": "KP_Old",
+          "upstreamReconstructedAppSiderealMoonDeg": 354.3397370430702,
+          "swissSiderealMoonDeg": 354.324615514326,
+          "absoluteDifferenceArcMinutes": 0.9072917246521683
+        },
+        {
+          "mode": "KP_New",
+          "upstreamReconstructedAppSiderealMoonDeg": 354.3196195866877,
+          "swissSiderealMoonDeg": 354.304498057941,
+          "absoluteDifferenceArcMinutes": 0.907291724802235
+        }
+      ]
+    }
+  ],
+  "sunriseCases": [
+    {
+      "cityHindi": "दिल्ली",
+      "localDate": "2026-11-16",
+      "upstream": {
+        "visible": 1794791659664,
+        "hindu": 1794791904908,
+        "previousHindu": 1794705457152,
+        "elevated1500m": 1794791682281
+      },
+      "swissReference": {
+        "visible": 1794791656925,
+        "hindu": 1794791904320,
+        "previousHindu": 1794705456472,
+        "elevated1500m": 1794791687268
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.739,
+        "hinduDifferenceSeconds": 0.588,
+        "previousHinduDifferenceSeconds": 0.68,
+        "elevated1500mDifferenceSeconds": -4.987
+      }
+    },
+    {
+      "cityHindi": "दिल्ली",
+      "localDate": "2026-06-21",
+      "upstream": {
+        "visible": 1781999634930,
+        "hindu": 1781999889738,
+        "previousHindu": 1781913477534,
+        "elevated1500m": 1781999658717
+      },
+      "swissReference": {
+        "visible": 1781999632041,
+        "hindu": 1781999889122,
+        "previousHindu": 1781913476917,
+        "elevated1500m": 1781999663953
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.889,
+        "hinduDifferenceSeconds": 0.616,
+        "previousHinduDifferenceSeconds": 0.617,
+        "elevated1500mDifferenceSeconds": -5.236
+      }
+    },
+    {
+      "cityHindi": "उज्जैन",
+      "localDate": "2026-11-16",
+      "upstream": {
+        "visible": 1794791460224,
+        "hindu": 1794791692932,
+        "previousHindu": 1794705253389,
+        "elevated1500m": 1794791481693
+      },
+      "swissReference": {
+        "visible": 1794791457568,
+        "hindu": 1794791692312,
+        "previousHindu": 1794705252743,
+        "elevated1500m": 1794791486371
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.656,
+        "hinduDifferenceSeconds": 0.62,
+        "previousHinduDifferenceSeconds": 0.646,
+        "elevated1500mDifferenceSeconds": -4.678
+      }
+    },
+    {
+      "cityHindi": "लुधियाना",
+      "localDate": "2026-11-16",
+      "upstream": {
+        "visible": 1794792229266,
+        "hindu": 1794792481048,
+        "previousHindu": 1794706029400,
+        "elevated1500m": 1794792252481
+      },
+      "swissReference": {
+        "visible": 1794792226365,
+        "hindu": 1794792480345,
+        "previousHindu": 1794706028701,
+        "elevated1500m": 1794792257510
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.901,
+        "hinduDifferenceSeconds": 0.703,
+        "previousHinduDifferenceSeconds": 0.699,
+        "elevated1500mDifferenceSeconds": -5.029
+      }
+    },
+    {
+      "cityHindi": "काठमांडू",
+      "localDate": "2026-11-16",
+      "upstream": {
+        "visible": 1794789618085,
+        "hindu": 1794789860979,
+        "previousHindu": 1794703414602,
+        "elevated1500m": 1794789640487
+      },
+      "swissReference": {
+        "visible": 1794789615319,
+        "hindu": 1794789860340,
+        "previousHindu": 1794703413928,
+        "elevated1500m": 1794789645373
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.766,
+        "hinduDifferenceSeconds": 0.639,
+        "previousHinduDifferenceSeconds": 0.674,
+        "elevated1500mDifferenceSeconds": -4.886
+      }
+    },
+    {
+      "cityHindi": "लंदन",
+      "localDate": "2026-03-29",
+      "upstream": {
+        "visible": 1774762972149,
+        "hindu": 1774763294821,
+        "previousHindu": 1774677031113,
+        "elevated1500m": 1774763002067
+      },
+      "swissReference": {
+        "visible": 1774762968361,
+        "hindu": 1774763293892,
+        "previousHindu": 1774677030185,
+        "elevated1500m": 1774763008497
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 3.788,
+        "hinduDifferenceSeconds": 0.929,
+        "previousHinduDifferenceSeconds": 0.928,
+        "elevated1500mDifferenceSeconds": -6.43
+      }
+    },
+    {
+      "cityHindi": "लंदन",
+      "localDate": "2026-10-25",
+      "upstream": {
+        "visible": 1792910498014,
+        "hindu": 1792910839146,
+        "previousHindu": 1792824333386,
+        "elevated1500m": 1792910529481
+      },
+      "swissReference": {
+        "visible": 1792910494096,
+        "hindu": 1792910838244,
+        "previousHindu": 1792824332494,
+        "elevated1500m": 1792910536311
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 3.918,
+        "hinduDifferenceSeconds": 0.902,
+        "previousHinduDifferenceSeconds": 0.892,
+        "elevated1500mDifferenceSeconds": -6.83
+      }
+    },
+    {
+      "cityHindi": "न्यूयॉर्क",
+      "localDate": "2026-03-08",
+      "upstream": {
+        "visible": 1772968732196,
+        "hindu": 1772968997757,
+        "previousHindu": 1772882693613,
+        "elevated1500m": 1772968756737
+      },
+      "swissReference": {
+        "visible": 1772968729127,
+        "hindu": 1772968996970,
+        "previousHindu": 1772882692823,
+        "elevated1500m": 1772968762050
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 3.069,
+        "hinduDifferenceSeconds": 0.787,
+        "previousHinduDifferenceSeconds": 0.79,
+        "elevated1500mDifferenceSeconds": -5.313
+      }
+    },
+    {
+      "cityHindi": "न्यूयॉर्क",
+      "localDate": "2026-11-01",
+      "upstream": {
+        "visible": 1793532386343,
+        "hindu": 1793532666112,
+        "previousHindu": 1793446195574,
+        "elevated1500m": 1793532412159
+      },
+      "swissReference": {
+        "visible": 1793532383122,
+        "hindu": 1793532665351,
+        "previousHindu": 1793446194811,
+        "elevated1500m": 1793532417757
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 3.221,
+        "hinduDifferenceSeconds": 0.761,
+        "previousHinduDifferenceSeconds": 0.763,
+        "elevated1500mDifferenceSeconds": -5.598
+      }
+    },
+    {
+      "cityHindi": "सिडनी",
+      "localDate": "2026-04-05",
+      "upstream": {
+        "visible": 1775333398951,
+        "hindu": 1775333641615,
+        "previousHindu": 1775247196907,
+        "elevated1500m": 1775333421432
+      },
+      "swissReference": {
+        "visible": 1775333396091,
+        "hindu": 1775333640902,
+        "previousHindu": 1775247196188,
+        "elevated1500m": 1775333426250
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.86,
+        "hinduDifferenceSeconds": 0.713,
+        "previousHinduDifferenceSeconds": 0.719,
+        "elevated1500mDifferenceSeconds": -4.818
+      }
+    },
+    {
+      "cityHindi": "सिडनी",
+      "localDate": "2026-10-04",
+      "upstream": {
+        "visible": 1791055726336,
+        "hindu": 1791055967924,
+        "previousHindu": 1790969649156,
+        "elevated1500m": 1791055748741
+      },
+      "swissReference": {
+        "visible": 1791055723576,
+        "hindu": 1791055967264,
+        "previousHindu": 1790969648578,
+        "elevated1500m": 1791055753634
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 2.76,
+        "hinduDifferenceSeconds": 0.66,
+        "previousHinduDifferenceSeconds": 0.578,
+        "elevated1500mDifferenceSeconds": -4.893
+      }
+    },
+    {
+      "cityHindi": "टोक्यो",
+      "localDate": "2026-11-16",
+      "upstream": {
+        "visible": 1794777462376,
+        "hindu": 1794777730637,
+        "previousHindu": 1794691270255,
+        "elevated1500m": 1794777487099
+      },
+      "swissReference": {
+        "visible": 1794777459287,
+        "hindu": 1794777729888,
+        "previousHindu": 1794691269511,
+        "elevated1500m": 1794777492456
+      },
+      "differences": {
+        "visibleDifferenceSeconds": 3.089,
+        "hinduDifferenceSeconds": 0.749,
+        "previousHinduDifferenceSeconds": 0.744,
+        "elevated1500mDifferenceSeconds": -5.357
+      }
+    }
+  ],
+  "results": {
+    "moonModeObservations": 48,
+    "sunriseObservations": 48,
+    "maxAbsoluteMoonDiffArcMinutes": 0.907291724802235,
+    "solarMaxAbsoluteDifferencesSeconds": {
+      "visible": 3.918,
+      "hindu": 0.929,
+      "previousHindu": 0.928,
+      "elevated1500m": 6.83
+    }
+  }
+}

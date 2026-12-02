@@ -1,0 +1,28 @@
+{
+  "status": "VALIDATION_BLOCKERS_DETECTED",
+  "appBuildAuthorized": false,
+  "btrExactTimeClaimIndependentlySupported": false,
+  "nadiLifeEventPredictionValidated": false,
+  "safeToClaimAllPrecise": false,
+  "issues": [
+    "3 BTR high/exact claims contradicted withheld recorded birth time at >2 minutes error.",
+    "BTR blind recovery only 0/4 within 2 minutes."
+  ],
+  "referenceCounts": {
+    "eventCount": 7,
+    "lunarContacts": 30,
+    "solarContacts": 4,
+    "total": 34,
+    "passed": 34,
+    "failed": 0,
+    "maxAbsDifferenceSeconds": 50.497
+  },
+  "btrCounts": {
+    "trials": 4,
+    "withinTwoMinutes": 0,
+    "improved": 3,
+    "unsupportedExactClaims": 3,
+    "noEventExactClaim": false
+  },
+  "note": "This is a source-code audit gate, not an Android device or signed APK test."
+}

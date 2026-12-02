@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {parseLgdTehsilCsv,searchTehsils} from '../engine/indiaTehsilImport.ts';
+const csv='stateCode,stateNameEnglish,districtCode,districtNameEnglish,subDistrictCode,subDistrictNameEnglish\n3,Punjab,35,Jalandhar,100,Nakodar\n3,Punjab,35,Jalandhar,101,"Shahkot, Rural"\n3,Punjab,35,Jalandhar,100,Nakodar\n';
+const rows=parseLgdTehsilCsv(csv);
+assert.equal(rows.length,2);
+assert.equal(rows[1].name,'Shahkot, Rural');
+assert.equal(searchTehsils(rows,'nak')[0].code,'100');
+assert.equal(searchTehsils(rows,'',50).length,0);
+assert.throws(()=>parseLgdTehsilCsv('name,district\nX,Y'),/कॉलम/);
+console.log('PASS LGD CSV parsing, deduplication, search and validation');

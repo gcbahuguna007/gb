@@ -1,0 +1,41 @@
+name: Phase397 - real sunrise and upagraha lagna against independent Swiss
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/engine/upagrahaBoundaryMath.ts'
+      - 'src/engine/lagnaExtrasEngine.ts'
+      - 'src/engine/lagnaExtrasMath.ts'
+      - 'src/tests/phase397Upagraha*'
+      - 'validation/phase397SwissUpagrahaReference.json'
+      - '.github/workflows/phase397-upagraha-swiss.yml'
+permissions:
+  contents: read
+jobs:
+  upagraha-swiss-runtime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Restore locked dependencies
+        run: npm ci
+      - name: Independent timestamp and boundary validation
+        run: node --experimental-strip-types --test src/tests/phase397UpagrahaBoundary.test.mjs
+      - name: Real production astronomy-engine versus Swiss Ephemeris
+        shell: bash
+        run: |
+          set -o pipefail
+          node --import tsx --test src/tests/phase397UpagrahaSwissRuntime.test.ts 2>&1 | tee validation/phase397-runtime-tap.txt
+      - name: Preserve runtime evidence even when failing
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase397-real-upagraha-swiss-evidence
+          if-no-files-found: warn
+          path: |
+            validation/phase397SwissUpagrahaReference.json
+            validation/phase397-runtime-tap.txt

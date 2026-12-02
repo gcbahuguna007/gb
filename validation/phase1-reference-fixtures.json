@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "generatedOn": "2026-11-07",
+  "conventions": {
+    "planetaryFrame": "Geocentric apparent ecliptic longitude/latitude, true equinox/ecliptic of date, tropical",
+    "houses": "Tropical Placidus 1st and 4th cusp from Swiss Ephemeris published UT example; 4th cusp derived as MC+180",
+    "panchang": "Sunrise-based tithi = floor(normalized geocentric Moon minus Sun longitude / 12 degrees) + 1",
+    "dasha": "Vimshottari balance in 120-year system; 365.2425 days per app's documented year",
+    "varga": "Parashari equal-arc division; 0-based sign index Aries=0; selected hand-calculated cases"
+  },
+  "sources": {
+    "jplMars": "https://www.astro.com/swisseph/swisseph.htm (section JPL Horizons comparison, Test 3, 25–27 Oct 2016; Horizons observer ecliptic longitude and latitude)",
+    "swissHouses": "https://www.astro.com/swisseph/swisseph.htm (section 6.7, new Swiss Ephemeris 2.09 example: 26 Jan 2000 08:08 UT, longitude 30E, latitude 66.562N)",
+    "usnoSeasons": "https://aa.usno.navy.mil/calculated/seasons?dst=false&tz=0.00&tz_label=false&tz_sign=-1&year=2026 (official U.S. Naval Observatory UTC equinoxes/solstices)",
+    "usnoMoonPhases": "https://aa.usno.navy.mil/calculated/moon/phases?year=2026 (official U.S. Naval Observatory UTC primary Moon phases)",
+    "placidus": "https://www.astro.com/swisseph/swisseph.htm (section 6.2.1, Placidus semidiurnal/seminocturnal arc definition)",
+    "astronomyEngine": "https://github.com/cosinekitty/astronomy (source library numerical accuracy claims; NOT an independent sidereal certification)"
+  },
+  "publishedPlanetary": [
+    {"id":"EXT-P-001","utc":"2016-10-24T23:58:51.816Z","target":"mars","metric":"tropicalLongitude","expected":288.9700710,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"},
+    {"id":"EXT-P-002","utc":"2016-10-24T23:58:51.816Z","target":"mars","metric":"eclipticLatitude","expected":-2.0525051,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"},
+    {"id":"EXT-P-003","utc":"2016-10-25T23:58:51.816Z","target":"mars","metric":"tropicalLongitude","expected":289.6832956,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"},
+    {"id":"EXT-P-004","utc":"2016-10-25T23:58:51.816Z","target":"mars","metric":"eclipticLatitude","expected":-2.0365320,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"},
+    {"id":"EXT-P-005","utc":"2016-10-26T23:58:51.816Z","target":"mars","metric":"tropicalLongitude","expected":290.3981125,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"},
+    {"id":"EXT-P-006","utc":"2016-10-26T23:58:51.816Z","target":"mars","metric":"eclipticLatitude","expected":-2.0204721,"tolerance":0.0166666666667,"unit":"degree","source":"jplMars"}
+  ],
+  "publishedHouses": [
+    {"id":"EXT-H-001","utc":"2000-01-26T08:08:00Z","lat":66.562,"lon":30,"metric":"tropicalAscendant","expected":93.18077038888889,"tolerance":0.0002777777778,"unit":"degree","source":"swissHouses"},
+    {"id":"EXT-H-002","utc":"2000-01-26T08:08:00Z","lat":66.562,"lon":30,"metric":"tropicalFourthCusp","expected":96.37200358333332,"tolerance":0.0002777777778,"unit":"degree","source":"swissHouses"}
+  ],
+  "publishedSolarEvents": [
+    {"id":"EXT-SUN-001","utc":"2026-03-20T14:46:00Z","expected":0,"tolerance":0.01,"source":"usnoSeasons"},
+    {"id":"EXT-SUN-002","utc":"2026-06-21T08:24:00Z","expected":90,"tolerance":0.01,"source":"usnoSeasons"},
+    {"id":"EXT-SUN-003","utc":"2026-09-23T00:05:00Z","expected":180,"tolerance":0.01,"source":"usnoSeasons"},
+    {"id":"EXT-SUN-004","utc":"2026-12-21T20:50:00Z","expected":270,"tolerance":0.01,"source":"usnoSeasons"}
+  ],
+  "publishedLunarPhases": [
+    {"id":"EXT-MOON-001","utc":"2026-03-19T01:23:00Z","phase":"New","expected":0,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-002","utc":"2026-03-25T19:18:00Z","phase":"First Quarter","expected":90,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-003","utc":"2026-04-02T02:12:00Z","phase":"Full","expected":180,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-004","utc":"2026-04-10T04:51:00Z","phase":"Last Quarter","expected":270,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-005","utc":"2026-06-15T02:54:00Z","phase":"New","expected":0,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-006","utc":"2026-06-29T23:56:00Z","phase":"Full","expected":180,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-007","utc":"2026-10-10T15:50:00Z","phase":"New","expected":0,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-008","utc":"2026-10-26T04:12:00Z","phase":"Full","expected":180,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-009","utc":"2026-11-09T07:02:00Z","phase":"New","expected":0,"tolerance":0.02,"source":"usnoMoonPhases"},
+    {"id":"EXT-MOON-010","utc":"2026-11-24T14:53:00Z","phase":"Full","expected":180,"tolerance":0.02,"source":"usnoMoonPhases"}
+  ],
+  "panchangCases": [
+    {"id":"INV-PAN-001","date":"2026-11-07","lat":28.6139,"lon":77.2090,"zone":"Asia/Kolkata"},
+    {"id":"INV-PAN-002","date":"2026-03-08","lat":40.7128,"lon":-74.0060,"zone":"America/New_York"},
+    {"id":"INV-PAN-003","date":"2026-11-01","lat":40.7128,"lon":-74.0060,"zone":"America/New_York"},
+    {"id":"INV-PAN-004","date":"2000-01-01","lat":23.1765,"lon":75.7885,"zone":"Asia/Kolkata"},
+    {"id":"INV-PAN-005","date":"2026-06-21","lat":51.5074,"lon":-0.1278,"zone":"Europe/London"}
+  ],
+  "dashaCases": [
+    {"id":"FORM-DAS-001","longitude":0,"lord":"Ketu","remainingYears":7},
+    {"id":"FORM-DAS-002","longitude":40,"lord":"Moon","remainingYears":10},
+    {"id":"FORM-DAS-003","longitude":46.666666666666664,"lord":"Moon","remainingYears":5},
+    {"id":"FORM-DAS-004","longitude":353.3333333333333,"lord":"Mercury","remainingYears":8.5}
+  ],
+  "vargaCases": [
+    {"id":"FORM-VAR-D01","division":1,"longitude":32,"signIndex":1},
+    {"id":"FORM-VAR-D02","division":2,"longitude":17,"signIndex":3},
+    {"id":"FORM-VAR-D03","division":3,"longitude":15,"signIndex":4},
+    {"id":"FORM-VAR-D04","division":4,"longitude":8,"signIndex":3},
+    {"id":"FORM-VAR-D07","division":7,"longitude":32,"signIndex":7},
+    {"id":"FORM-VAR-D09","division":9,"longitude":33.3333333334,"signIndex":10},
+    {"id":"FORM-VAR-D10","division":10,"longitude":31,"signIndex":9},
+    {"id":"FORM-VAR-D12","division":12,"longitude":32.5,"signIndex":2},
+    {"id":"FORM-VAR-D16","division":16,"longitude":122,"signIndex":5},
+    {"id":"FORM-VAR-D20","division":20,"longitude":122,"signIndex":9},
+    {"id":"FORM-VAR-D24","division":24,"longitude":2,"signIndex":5},
+    {"id":"FORM-VAR-D27","division":27,"longitude":32,"signIndex":4},
+    {"id":"FORM-VAR-D30","division":30,"longitude":18,"signIndex":2},
+    {"id":"FORM-VAR-D40","division":40,"longitude":30.75,"signIndex":7},
+    {"id":"FORM-VAR-D45","division":45,"longitude":0.6666666667,"signIndex":1},
+    {"id":"FORM-VAR-D60","division":60,"longitude":30.5,"signIndex":2}
+  ],
+  "knownLimits": [
+    {"id":"GAP-NODE-001","domain":"planet","issue":"True lunar node numerical reference not acquired; periodic node formula unverified against independent ephemeris"},
+    {"id":"GAP-AYA-001","domain":"planet","issue":"Lahiri/KP/Raman ayanamsha polynomial reference series and historical dates not independently certified"},
+    {"id":"GAP-HOUSE-001","domain":"house","issue":"Placidus high-latitude fallback is Equal in the app; Swiss Ephemeris uses Porphyry when the solver is undefined"},
+    {"id":"GAP-HOUSE-002","domain":"house","issue":"Placidus planet-house assignments use ecliptic longitude only; true latitude-sensitive house position requires independent Swiss verification"},
+    {"id":"GAP-PAN-001","domain":"panchang","issue":"Sunrise/solar ingress/adhika and kshaya masa have no external independently dated Drik Panchang golden series"},
+    {"id":"GAP-DAS-001","domain":"dasha","issue":"A 365.2425-day dasha-year convention is used; tradition and other software may use 360 or sidereal days"},
+    {"id":"GAP-VAR-001","domain":"varga","issue":"Hand-calculated Parashari selected cases are not third-party chart comparisons for all divisions or traditions"}
+  ]
+}

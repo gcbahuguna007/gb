@@ -1,0 +1,13 @@
+GeoNames populated places: Canada, United States, Australia, United Arab Emirates,
+Malaysia, Saudi Arabia, the United Kingdom and Nepal (CA, US, AU, AE, MY, SA, GB, NP).
+Source: https://download.geonames.org/export/dump/
+Copyright/contributors: GeoNames — https://www.geonames.org/
+Snapshots: 2026-11-08. Adapted for offline first-letter search, Hindi and English
+alternate-name search and IANA time zone preservation. The AE, MY, SA and GB
+datasets originate in the supplied Jyotish_Birthplaces_UAE_MY_SA_UK_England
+archive; Nepal originates in the supplied Jyotish_Nepal_NP_Birthplace_Cities
+archive. England records are a subset of GB and are not duplicated.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+The data is provided "as is" without warranty of accuracy, timeliness or completeness.
+Settlement WGS84 reference coordinates are not exact birth addresses.

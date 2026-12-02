@@ -1,0 +1,21 @@
+{
+  "phase": 391,
+  "based_on": 390,
+  "version": "1.46.71",
+  "date": "2026-11-17",
+  "upagraha_math_tests_passed": 5,
+  "settings_tests_passed": 4,
+  "phase390_regression_tests_passed": 7,
+  "total_targeted_passed": 16,
+  "transpile_syntax_errors": 0,
+  "swiss_reference_cases": 4,
+  "swiss_reference_values": 12,
+  "outer_planet_runtime_comparison": "PENDING",
+  "sunrise_ascendant_runtime_comparison": "PENDING",
+  "full_typescript_semantic_check": "NOT_RUN",
+  "npm_build": "NOT_RUN",
+  "android_apk": "NOT_RUN",
+  "new_user_default_mandi_method": "phaladeepika",
+  "new_user_default_sunrise": "hinduCenter",
+  "legacy_middle_preserved": true
+}

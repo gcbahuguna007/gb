@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-11-25T01:45:06.403Z",
+  "productionSourceFiles": 241,
+  "activeComponentCount": 55,
+  "removedObsoleteComponents": [
+    "LocationSelectorModal.tsx",
+    "BirthFormProgress.tsx"
+  ],
+  "retiredStillPresent": [],
+  "obsoleteProductionImports": [],
+  "unreferencedActiveComponents": [],
+  "exactDuplicateProductionModuleGroups": [],
+  "activeUnifiedPickerScreens": [
+    "HomePageHub.tsx",
+    "KundliManagerView.tsx",
+    "KundliMatchmakingView.tsx",
+    "DailyPanchangView.tsx",
+    "PrashnaViewer.tsx",
+    "SankalpViewer.tsx",
+    "BTRViewer.tsx",
+    "ShubhMuhuratViewer.tsx"
+  ],
+  "uniqueToolIds": true,
+  "toolCount": 5,
+  "note": "Bottom navigation and Home shortcuts intentionally share routes, not duplicate implementation. Android density/night drawable resources are not code modules."
+}

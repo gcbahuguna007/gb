@@ -1,0 +1,32 @@
+name: Phase398 - Cheshta source and study-mode guard
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/engine/shadbalaEngine.ts'
+      - 'src/engine/shadbalaCheshtaPhase398.mjs'
+      - 'src/tests/phase398CheshtaSafeStudy.test.mjs'
+      - '.github/workflows/phase398-cheshta-safety.yml'
+permissions:
+  contents: read
+jobs:
+  cheshta-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+      - name: Source-only regression (must fail on invalid data)
+        shell: bash
+        run: |
+          set -o pipefail
+          node --experimental-strip-types --test src/tests/phase398CheshtaSafeStudy.test.mjs src/tests/phase301303ClassicalStrengthAndExceptionGate.test.mjs 2>&1 | tee phase398-test-evidence.tap
+      - name: Upload test output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase398-cheshta-test-evidence
+          if-no-files-found: warn
+          path: phase398-test-evidence.tap

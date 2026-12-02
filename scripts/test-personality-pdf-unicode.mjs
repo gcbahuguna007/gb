@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {pdfGraphemes,validatePersonalityPdfInput} from '../src/engine/personalityCanvasPdf.ts';
+const sample='क्षि ज्ञ त्रि क्‍षि';
+const clusters=pdfGraphemes(sample);
+assert.equal(clusters.join(''),sample);
+assert.ok(clusters.length< Array.from(sample).length,'grapheme clusters preserve conjuncts');
+assert.ok(pdfGraphemes('कि').length===1);
+assert.throws(()=>validatePersonalityPdfInput({title:'',lines:[]}));
+assert.throws(()=>validatePersonalityPdfInput({title:'ठीक',lines:['a'.repeat(20001)]}));
+assert.throws(()=>validatePersonalityPdfInput({title:'ठीक',lines:Array(5001).fill('x')}));
+validatePersonalityPdfInput({title:'हिंदी',lines:['क्षि']});
+const font=readFileSync(new URL('../public/fonts/NotoSansDevanagari-Regular.ttf',import.meta.url));
+assert.ok(font.length>100_000);
+assert.ok(['00010000','4f54544f'].includes(font.subarray(0,4).toString('hex')),'valid OpenType/TrueType header');
+const license=readFileSync(new URL('../public/fonts/NOTO_LICENSE_AND_NOTICES.txt',import.meta.url),'utf8');
+assert.match(license,/SIL Open Font License/);
+console.log('PASS: grapheme preservation, validation limits, local OFL font asset (8 checks)');

@@ -1,0 +1,24 @@
+{
+  "phase": 392,
+  "date": "2026-11-17",
+  "basis": "Phase391 full source ZIP",
+  "package_version": "1.46.71",
+  "package_lock_version": "1.46.71",
+  "android_version_name": "1.46.71",
+  "android_version_code": 118,
+  "previous_android_version_name": "1.46.65",
+  "previous_android_version_code": 112,
+  "version_code_policy": "Android versionCode = patch + 47 (existing Phase257 contract)",
+  "automated_mjs_suite": {
+    "tests": 1792,
+    "pass": 1792,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "tested_using_node": "22.16.0 (native project minimum is 24.12.0; full npm build not executed)",
+  "typescript_semantic_build": "NOT_RUN",
+  "android_gradle_build": "NOT_RUN",
+  "apk_device_test": "NOT_RUN",
+  "scope": "version metadata only; other app logic not modified"
+}

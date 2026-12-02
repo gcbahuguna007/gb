@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-07",
+  "phase": "cross_module_birth_settings_consistency",
+  "starting_suite": {"total": 330, "pass": 330, "fail": 0},
+  "final_suite": {"total": 335, "pass": 335, "fail": 0},
+  "new_consistency_tests": 5,
+  "typescript": "PASS",
+  "production_build": "PASS_WITH_CHUNK_WARNINGS",
+  "capacitor_android_sync": "PASS_7_PLUGINS",
+  "android_apk": "NOT_VERIFIED",
+  "browser_device_e2e": "NOT_RUN",
+  "independent_astro_reference": "NOT_COMPLETED",
+  "report": "PHASE2_CONSISTENCY_REPORT_2026-11-07_HI.md"
+}

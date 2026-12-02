@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import { webcrypto } from 'node:crypto';
+if (!globalThis.crypto?.subtle) globalThis.crypto = webcrypto;
+import {collectBackupEntries,exportEncryptedLocalBackup,inspectEncryptedLocalBackup,restoreLocalBackupAtomically,validateBackupEntries} from '../src/engine/backupStorageAdapter.ts';
+function memory(initial={}) {const data=new Map(Object.entries(initial));return {get length(){return data.size},key:i=>[...data.keys()][i]??null,getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k),snapshot:()=>Object.fromEntries(data)};}
+const password='SecureBackup!2026';
+const origin=memory({'kundli_birth_1':'{"name":"Test"}','auth_session':'never export','jyotish_settings_theme':'dark'});
+const entries=collectBackupEntries(origin);
+assert.equal(Object.keys(entries).length,2);assert.ok(!('auth_session' in entries));
+const encrypted=await exportEncryptedLocalBackup(origin,password);
+const inspected=await inspectEncryptedLocalBackup(encrypted,password);
+assert.deepEqual({...inspected.entries},{...entries});
+await assert.rejects(inspectEncryptedLocalBackup(encrypted,'0000'),/./);
+const target=memory({'kundli_birth_1':'old','auth_session':'preserved'});
+assert.equal(restoreLocalBackupAtomically(target,inspected.entries),2);
+assert.equal(target.getItem('kundli_birth_1'),'{"name":"Test"}');assert.equal(target.getItem('auth_session'),'preserved');
+assert.throws(()=>validateBackupEntries({'auth_session':'secret'}));
+assert.throws(()=>validateBackupEntries({'kundli_big':'x'.repeat(3_250_001)}));
+const failing=memory({'kundli_birth_1':'original'});
+const setter=failing.setItem;let n=0;
+failing.setItem=(k,v)=>{if(++n===2)throw Error('disk full');setter(k,v)};
+assert.throws(()=>restoreLocalBackupAtomically(failing,{'kundli_birth_1':'updated','jyotish_settings_test':'new'}));
+assert.equal(failing.getItem('kundli_birth_1'),'original');
+console.log('PASS: 9 runtime assertions: encryption, decryption, password rejection, secret exclusion, restore, size limits, rollback');

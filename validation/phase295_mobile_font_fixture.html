@@ -1,0 +1,21 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase295 local font/mobile UI isolated fixture</title>
+<link rel="stylesheet" href="/src/index.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Jyotish Bilingual",sans-serif}
+.shell{width:100%;min-width:0;overflow-x:hidden;padding-bottom:108px;background:var(--appearance-surface)}
+.header{display:flex;gap:8px;align-items:center;padding:8px;min-height:72px;background:var(--appearance-panel);border-bottom:1px solid var(--appearance-border)}
+.header .name{min-width:0;flex:1;font-size:15px;font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+.header button{border:1px solid var(--appearance-border);border-radius:10px;min-width:44px;min-height:44px;flex:0 0 44px;background:var(--appearance-panel)}
+.panel{padding:12px;border-radius:15px;margin:8px;border:1px solid var(--appearance-border);background:var(--appearance-panel)}
+.sample{font-size:calc(16px * var(--appearance-text-scale,1));line-height:1.55;overflow-wrap:anywhere}
+.nav{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--appearance-panel);border-top:1px solid var(--appearance-border);padding-bottom:env(safe-area-inset-bottom)}
+.nav button{min-width:0;min-height:76px;background:transparent;border:0;color:var(--appearance-ink);font-size:calc(12px * var(--appearance-text-scale,1));font-weight:800;overflow-wrap:anywhere;padding:8px 2px}
+.vesper{font-family:"JGB Vesper Libre",serif}.sumana{font-family:"JGB Sumana",serif}
+</style></head><body><div class="app-readable-shell shell">
+<header class="header"><button aria-label="वापस">‹</button><h1 class="name">दैनिक पंचांग एवं जन्मकुंडली</h1>
+<button aria-label="सेटिंग्स">⚙</button><button aria-label="प्रोफ़ाइल">◎</button></header>
+<section class="panel"><p class="sample" id="dev">आज का दैनिक पंचांग: तिथि, नक्षत्र, योग, करण, सूर्योदय तथा चन्द्रोदय।</p>
+<p class="sample" id="latin">Panchang 2026 12345</p><p class="sample vesper" id="vesper">वेद ज्ञान धर्म कर्म सत्य संस्कृत।</p><p class="sample sumana" id="sumana">कुंडली मिलान मुहूर्त पंचांग।</p></section>
+<nav class="nav"><button>होम</button><button>कुंडली मिलान</button><button>दैनिक पंचांग</button><button>दिशा यंत्र</button><button>संकल्प</button></nav></div></body></html>

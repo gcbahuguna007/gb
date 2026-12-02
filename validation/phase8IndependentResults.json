@@ -1,0 +1,3921 @@
+{
+  "methodology": "Independent published references; ambiguous NASA 2023 figure transcriptions replaced with text-indexed EclipseWise UT1 contacts, cross-checked against NASA canon U4=20:52.8 UT; fixed tolerances unchanged.",
+  "swiss": {
+    "caseCount": 14,
+    "longitude": {
+      "total": 126,
+      "passed": 126,
+      "failed": 0
+    },
+    "house3D": {
+      "total": 126,
+      "passed": 126,
+      "failed": 0
+    },
+    "ayanamsha": {
+      "total": 56,
+      "passed": 56,
+      "failed": 0
+    }
+  },
+  "eclipses": {
+    "eventCount": 7,
+    "lunarContacts": 30,
+    "solarContacts": 4,
+    "total": 34,
+    "passed": 34,
+    "failed": 0,
+    "maxAbsDifferenceSeconds": 50.497
+  },
+  "panchang": {
+    "cityDates": 3,
+    "tithi": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "nakshatra": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "timings": {
+      "total": 38,
+      "passed": 38,
+      "failed": 0
+    },
+    "maxAbsDifferenceMinutes": 1
+  },
+  "details": {
+    "swiss": {
+      "sourceVersion": "2.10.03",
+      "sourceMode": "SEFLG_MOSEPH; offline internal Moshier; not DE441",
+      "caseCount": 14,
+      "longitudes": [
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 359.4154001227,
+          "actualDegrees": 359.41567871542975,
+          "differenceArcminutes": 0.016716,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 7.8690836403,
+          "actualDegrees": 7.873021198589093,
+          "differenceArcminutes": 0.236253,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 27.3923408128,
+          "actualDegrees": 27.392217700294214,
+          "differenceArcminutes": 0.007387,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 17.261132328,
+          "actualDegrees": 17.262918211399562,
+          "differenceArcminutes": 0.107153,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 309.3631749286,
+          "actualDegrees": 309.3629412025786,
+          "differenceArcminutes": 0.014024,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 339.1079500837,
+          "actualDegrees": 339.10808492239266,
+          "differenceArcminutes": 0.00809,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 331.2138256728,
+          "actualDegrees": 331.213205320294,
+          "differenceArcminutes": 0.037221,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 124.4992854354,
+          "actualDegrees": 124.50742419442481,
+          "differenceArcminutes": 0.488326,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "utc": "1701-04-09T05:32:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 304.4992854354,
+          "actualDegrees": 304.5074241944248,
+          "differenceArcminutes": 0.488326,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 249.1840865668,
+          "actualDegrees": 249.18407829036641,
+          "differenceArcminutes": 0.000497,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 85.8364764403,
+          "actualDegrees": 85.83924105307138,
+          "differenceArcminutes": 0.165877,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 184.4075950582,
+          "actualDegrees": 184.4075350876235,
+          "differenceArcminutes": 0.003598,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 244.8556869516,
+          "actualDegrees": 244.85582434913437,
+          "differenceArcminutes": 0.008244,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 48.7015739665,
+          "actualDegrees": 48.70223250010335,
+          "differenceArcminutes": 0.039512,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 263.1175517471,
+          "actualDegrees": 263.1175141819538,
+          "differenceArcminutes": 0.002254,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 10.7574560763,
+          "actualDegrees": 10.757590706610099,
+          "differenceArcminutes": 0.008078,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 350.0009195701,
+          "actualDegrees": 350.00128501768216,
+          "differenceArcminutes": 0.021927,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "utc": "1763-12-21T18:45:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 170.0009195701,
+          "actualDegrees": 170.00128501768214,
+          "differenceArcminutes": 0.021927,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 322.9635856074,
+          "actualDegrees": 322.963615074115,
+          "differenceArcminutes": 0.001768,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 215.3671706153,
+          "actualDegrees": 215.3688378022476,
+          "differenceArcminutes": 0.100031,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 5.2774628388,
+          "actualDegrees": 5.276870899074801,
+          "differenceArcminutes": 0.035516,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 306.6664469619,
+          "actualDegrees": 306.66553138900036,
+          "differenceArcminutes": 0.054934,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 65.2408237842,
+          "actualDegrees": 65.23980285380819,
+          "differenceArcminutes": 0.061256,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 356.8873826811,
+          "actualDegrees": 356.88717016648457,
+          "differenceArcminutes": 0.012751,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 255.2814426049,
+          "actualDegrees": 255.27965266435677,
+          "differenceArcminutes": 0.107396,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 136.8084470849,
+          "actualDegrees": 136.808949414492,
+          "differenceArcminutes": 0.03014,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "utc": "1812-03-04T21:17:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 316.8084470849,
+          "actualDegrees": 316.80894941449196,
+          "differenceArcminutes": 0.03014,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 92.6388698952,
+          "actualDegrees": 92.63861905687762,
+          "differenceArcminutes": 0.01505,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 34.8885102186,
+          "actualDegrees": 34.88920156056082,
+          "differenceArcminutes": 0.041481,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 101.2289969913,
+          "actualDegrees": 101.22915552800525,
+          "differenceArcminutes": 0.009512,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 74.061072508,
+          "actualDegrees": 74.06074736392912,
+          "differenceArcminutes": 0.019509,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 210.0091925215,
+          "actualDegrees": 210.0115104734161,
+          "differenceArcminutes": 0.139077,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 88.423125493,
+          "actualDegrees": 88.4246607350518,
+          "differenceArcminutes": 0.092115,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 315.2819072389,
+          "actualDegrees": 315.2818256137747,
+          "differenceArcminutes": 0.004898,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 329.492339795,
+          "actualDegrees": 329.49205663392473,
+          "differenceArcminutes": 0.01699,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "utc": "1876-07-17T02:06:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 149.492339795,
+          "actualDegrees": 149.49205663392482,
+          "differenceArcminutes": 0.01699,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 168.2361930371,
+          "actualDegrees": 168.23601769284906,
+          "differenceArcminutes": 0.010521,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 102.1364731677,
+          "actualDegrees": 102.1369420351301,
+          "differenceArcminutes": 0.028132,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 129.2461671351,
+          "actualDegrees": 129.24581540662314,
+          "differenceArcminutes": 0.021104,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 150.7835310756,
+          "actualDegrees": 150.78388891887658,
+          "differenceArcminutes": 0.021471,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 4.547235469,
+          "actualDegrees": 4.546805559249318,
+          "differenceArcminutes": 0.025795,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 191.8673941869,
+          "actualDegrees": 191.86715650827625,
+          "differenceArcminutes": 0.014261,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 292.0043929967,
+          "actualDegrees": 292.002530116479,
+          "differenceArcminutes": 0.111773,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 145.8225609208,
+          "actualDegrees": 145.8244847779575,
+          "differenceArcminutes": 0.115431,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "utc": "1904-10-04T10:34:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 325.8225609208,
+          "actualDegrees": 325.82448477795754,
+          "differenceArcminutes": 0.115431,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 161.7514189292,
+          "actualDegrees": 161.75146221259246,
+          "differenceArcminutes": 0.002597,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 321.4358071207,
+          "actualDegrees": 321.4360527132482,
+          "differenceArcminutes": 0.014736,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 64.925518206,
+          "actualDegrees": 64.92400778511919,
+          "differenceArcminutes": 0.090625,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 187.3962927978,
+          "actualDegrees": 187.39646360563103,
+          "differenceArcminutes": 0.010248,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 16.2274001521,
+          "actualDegrees": 16.226545520076257,
+          "differenceArcminutes": 0.051278,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 185.533219141,
+          "actualDegrees": 185.53346073603456,
+          "differenceArcminutes": 0.014496,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 231.0343956299,
+          "actualDegrees": 231.03561390989893,
+          "differenceArcminutes": 0.073097,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 39.30601221,
+          "actualDegrees": 39.30570744894006,
+          "differenceArcminutes": 0.018286,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "utc": "1928-09-27T23:55:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 219.30601221,
+          "actualDegrees": 219.30570744894004,
+          "differenceArcminutes": 0.018286,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 349.6528500222,
+          "actualDegrees": 349.6527969465833,
+          "differenceArcminutes": 0.003185,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 232.439536986,
+          "actualDegrees": 232.43938770281972,
+          "differenceArcminutes": 0.008957,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 339.9627682974,
+          "actualDegrees": 339.96317238858535,
+          "differenceArcminutes": 0.024245,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 7.6712374005,
+          "actualDegrees": 7.67011483641787,
+          "differenceArcminutes": 0.067354,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 4.3728818885,
+          "actualDegrees": 4.371307321656879,
+          "differenceArcminutes": 0.094474,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 35.2244622726,
+          "actualDegrees": 35.22447201594522,
+          "differenceArcminutes": 0.000585,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 307.6400516748,
+          "actualDegrees": 307.6401953719703,
+          "differenceArcminutes": 0.008622,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 72.3281344967,
+          "actualDegrees": 72.3261926219064,
+          "differenceArcminutes": 0.116512,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "utc": "1964-04-02T17:43:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 252.3281344967,
+          "actualDegrees": 252.3261926219064,
+          "differenceArcminutes": 0.116512,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 66.4984871719,
+          "actualDegrees": 66.4983909163677,
+          "differenceArcminutes": 0.005775,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 71.3569643695,
+          "actualDegrees": 71.35725579699071,
+          "differenceArcminutes": 0.017486,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 165.5975777871,
+          "actualDegrees": 165.59747640550793,
+          "differenceArcminutes": 0.006083,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 45.3616107738,
+          "actualDegrees": 45.360952874514325,
+          "differenceArcminutes": 0.039474,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 186.8817325538,
+          "actualDegrees": 186.8802379161512,
+          "differenceArcminutes": 0.089678,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 32.0554883291,
+          "actualDegrees": 32.05525815795555,
+          "differenceArcminutes": 0.01381,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 171.8995029999,
+          "actualDegrees": 171.89979949063633,
+          "differenceArcminutes": 0.017789,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 79.7250303692,
+          "actualDegrees": 79.7228736378919,
+          "differenceArcminutes": 0.129404,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "utc": "1982-06-21T20:03:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 259.7250303692,
+          "actualDegrees": 259.7228736378919,
+          "differenceArcminutes": 0.129404,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 121.9283399977,
+          "actualDegrees": 121.92837336168799,
+          "differenceArcminutes": 0.002002,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 233.330499406,
+          "actualDegrees": 233.3307401463675,
+          "differenceArcminutes": 0.014444,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 147.8638568864,
+          "actualDegrees": 147.8639639990511,
+          "differenceArcminutes": 0.006427,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 126.9072819722,
+          "actualDegrees": 126.90820340648128,
+          "differenceArcminutes": 0.055286,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 121.0320971595,
+          "actualDegrees": 121.03228453663169,
+          "differenceArcminutes": 0.011243,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 127.76746993,
+          "actualDegrees": 127.76552330668235,
+          "differenceArcminutes": 0.116797,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 278.1191244451,
+          "actualDegrees": 278.1191687786488,
+          "differenceArcminutes": 0.00266,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 264.6835161593,
+          "actualDegrees": 264.68367787564057,
+          "differenceArcminutes": 0.009703,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "utc": "1991-08-19T03:21:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 84.6835161593,
+          "actualDegrees": 84.68367787564054,
+          "differenceArcminutes": 0.009703,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 290.3902353807,
+          "actualDegrees": 290.39025949481635,
+          "differenceArcminutes": 0.001447,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 125.6854694679,
+          "actualDegrees": 125.6854308428007,
+          "differenceArcminutes": 0.002318,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 259.1449705235,
+          "actualDegrees": 259.14507772425867,
+          "differenceArcminutes": 0.006432,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 307.7533730402,
+          "actualDegrees": 307.752840220005,
+          "differenceArcminutes": 0.031969,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 230.4585729374,
+          "actualDegrees": 230.457960333142,
+          "differenceArcminutes": 0.036756,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 314.0446107922,
+          "actualDegrees": 314.0444191511862,
+          "differenceArcminutes": 0.011498,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 118.268808083,
+          "actualDegrees": 118.27002506412587,
+          "differenceArcminutes": 0.073019,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 322.369416523,
+          "actualDegrees": 322.36498724257393,
+          "differenceArcminutes": 0.265757,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "utc": "2007-02-03T13:52:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 142.369416523,
+          "actualDegrees": 142.36498724257393,
+          "differenceArcminutes": 0.265757,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 185.15798687,
+          "actualDegrees": 185.15797576648498,
+          "differenceArcminutes": 0.000666,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 215.7320077075,
+          "actualDegrees": 215.73224615950014,
+          "differenceArcminutes": 0.014307,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 155.7168958557,
+          "actualDegrees": 155.71686066292827,
+          "differenceArcminutes": 0.002112,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 194.1718916771,
+          "actualDegrees": 194.17235282312276,
+          "differenceArcminutes": 0.027669,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 188.483727105,
+          "actualDegrees": 188.48435830289878,
+          "differenceArcminutes": 0.037872,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 165.9157409987,
+          "actualDegrees": 165.91571631028623,
+          "differenceArcminutes": 0.001481,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 239.6621005924,
+          "actualDegrees": 239.66260796939181,
+          "differenceArcminutes": 0.030443,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 117.4933559351,
+          "actualDegrees": 117.49249253770581,
+          "differenceArcminutes": 0.051804,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "utc": "2017-10-22T11:37:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 297.4933559351,
+          "actualDegrees": 297.49249253770586,
+          "differenceArcminutes": 0.051804,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 355.2195560146,
+          "actualDegrees": 355.2194984714143,
+          "differenceArcminutes": 0.003453,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 355.4149538839,
+          "actualDegrees": 355.4156688901237,
+          "differenceArcminutes": 0.0429,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 318.8676679432,
+          "actualDegrees": 318.86768898618396,
+          "differenceArcminutes": 0.001263,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 0.594273715,
+          "actualDegrees": 0.5920050734271598,
+          "differenceArcminutes": 0.136118,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 24.8542599785,
+          "actualDegrees": 24.853216523318093,
+          "differenceArcminutes": 0.062607,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 340.267748016,
+          "actualDegrees": 340.2679500943203,
+          "differenceArcminutes": 0.012125,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 320.2621451724,
+          "actualDegrees": 320.26060211762103,
+          "differenceArcminutes": 0.092583,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 351.4313437074,
+          "actualDegrees": 351.43054704951624,
+          "differenceArcminutes": 0.047799,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "utc": "2024-04-08T18:41:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 171.4313437074,
+          "actualDegrees": 171.43054704951624,
+          "differenceArcminutes": 0.047799,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 26.1862288927,
+          "actualDegrees": 26.18640573717178,
+          "differenceArcminutes": 0.010611,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 244.276687877,
+          "actualDegrees": 244.28191339837517,
+          "differenceArcminutes": 0.313531,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 3.2622154517,
+          "actualDegrees": 3.2622514696893994,
+          "differenceArcminutes": 0.002161,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 7.8652473353,
+          "actualDegrees": 7.865896751281628,
+          "differenceArcminutes": 0.038965,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 347.6930537702,
+          "actualDegrees": 347.694696240763,
+          "differenceArcminutes": 0.098548,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 58.441914609,
+          "actualDegrees": 58.44238496088617,
+          "differenceArcminutes": 0.028221,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 16.0076635755,
+          "actualDegrees": 16.006595469603855,
+          "differenceArcminutes": 0.064086,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 50.4764797845,
+          "actualDegrees": 50.47520784488091,
+          "differenceArcminutes": 0.076316,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "utc": "2058-05-11T06:49:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 230.4764797845,
+          "actualDegrees": 230.4752078448809,
+          "differenceArcminutes": 0.076316,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "sun",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 197.0411227728,
+          "actualDegrees": 197.04232627178527,
+          "differenceArcminutes": 0.07221,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "moon",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 77.6694765303,
+          "actualDegrees": 77.68418115909515,
+          "differenceArcminutes": 0.882278,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "mars",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 105.2785519943,
+          "actualDegrees": 105.27849285163705,
+          "differenceArcminutes": 0.003549,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "mercury",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 197.0585012063,
+          "actualDegrees": 197.0600295599572,
+          "differenceArcminutes": 0.091701,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "jupiter",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 186.9746232802,
+          "actualDegrees": 186.97404060923492,
+          "differenceArcminutes": 0.03496,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "venus",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 239.1917405041,
+          "actualDegrees": 239.19354346783425,
+          "differenceArcminutes": 0.108178,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "saturn",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 29.7275997364,
+          "actualDegrees": 29.726766508175405,
+          "differenceArcminutes": 0.049994,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "rahu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 182.5722258855,
+          "actualDegrees": 182.56435579961064,
+          "differenceArcminutes": 0.472205,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "utc": "2088-11-03T14:14:00Z",
+          "planet": "ketu",
+          "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "referenceDegrees": 2.5722258855,
+          "actualDegrees": 2.5643557996106416,
+          "differenceArcminutes": 0.472205,
+          "toleranceArcminutes": 1.5,
+          "pass": true
+        }
+      ],
+      "housePositions": [
+        {
+          "caseId": "1701-cape-town",
+          "planet": "sun",
+          "referenceFractionalHouse": 12.7905906559,
+          "appFractionalHouse": 12.790590646675176,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "moon",
+          "referenceFractionalHouse": 1.0922859564,
+          "appFractionalHouse": 1.092285947091208,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "mars",
+          "referenceFractionalHouse": 1.8219731051,
+          "appFractionalHouse": 1.8219730958566904,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "mercury",
+          "referenceFractionalHouse": 1.4898538004,
+          "appFractionalHouse": 1.4898537911323158,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 10.999219736,
+          "appFractionalHouse": 10.99921972675877,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "venus",
+          "referenceFractionalHouse": 12.0011451622,
+          "appFractionalHouse": 12.001145152991215,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "saturn",
+          "referenceFractionalHouse": 11.7231258087,
+          "appFractionalHouse": 11.723125799459899,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "rahu",
+          "referenceFractionalHouse": 4.8423754584,
+          "appFractionalHouse": 4.842375449168676,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "planet": "ketu",
+          "referenceFractionalHouse": 10.8423754584,
+          "appFractionalHouse": 10.842375449168674,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "sun",
+          "referenceFractionalHouse": 8.793736378,
+          "appFractionalHouse": 8.793736368779506,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "moon",
+          "referenceFractionalHouse": 3.3389308418,
+          "appFractionalHouse": 3.3389308325028466,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "mars",
+          "referenceFractionalHouse": 6.5209392812,
+          "appFractionalHouse": 6.520939271928297,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "mercury",
+          "referenceFractionalHouse": 8.672401972,
+          "appFractionalHouse": 8.672401962727713,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 2.1452533062,
+          "appFractionalHouse": 2.1452532969331735,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "venus",
+          "referenceFractionalHouse": 9.2225116454,
+          "appFractionalHouse": 9.222511636110548,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "saturn",
+          "referenceFractionalHouse": 12.7772010627,
+          "appFractionalHouse": 12.777201053483417,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "rahu",
+          "referenceFractionalHouse": 11.9557641131,
+          "appFractionalHouse": 11.95576410378955,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "planet": "ketu",
+          "referenceFractionalHouse": 5.9557641131,
+          "appFractionalHouse": 5.955764103789544,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "sun",
+          "referenceFractionalHouse": 4.9796309719,
+          "appFractionalHouse": 4.979630962647769,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "moon",
+          "referenceFractionalHouse": 1.7143856,
+          "appFractionalHouse": 1.7143855907011436,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "mars",
+          "referenceFractionalHouse": 6.6183846129,
+          "appFractionalHouse": 6.618384603666627,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "mercury",
+          "referenceFractionalHouse": 4.483424489,
+          "appFractionalHouse": 4.4834244796924425,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 8.7220502158,
+          "appFractionalHouse": 8.72205020655624,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "venus",
+          "referenceFractionalHouse": 6.2411666057,
+          "appFractionalHouse": 6.241166596415341,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "saturn",
+          "referenceFractionalHouse": 3.0021551786,
+          "appFractionalHouse": 3.002155169360042,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "rahu",
+          "referenceFractionalHouse": 10.7819021909,
+          "appFractionalHouse": 10.781902181666908,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "planet": "ketu",
+          "referenceFractionalHouse": 4.7819021909,
+          "appFractionalHouse": 4.781902181666908,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "sun",
+          "referenceFractionalHouse": 10.2913700826,
+          "appFractionalHouse": 10.291370073332219,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "moon",
+          "referenceFractionalHouse": 8.5412840467,
+          "appFractionalHouse": 8.54128403743028,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "mars",
+          "referenceFractionalHouse": 10.555627364,
+          "appFractionalHouse": 10.555627354781214,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "mercury",
+          "referenceFractionalHouse": 9.7283024005,
+          "appFractionalHouse": 9.728302391243115,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 2.3572383609,
+          "appFractionalHouse": 2.357238351650076,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "venus",
+          "referenceFractionalHouse": 10.1458512168,
+          "appFractionalHouse": 10.145851207545833,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "saturn",
+          "referenceFractionalHouse": 5.6410944322,
+          "appFractionalHouse": 5.641094422956594,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "rahu",
+          "referenceFractionalHouse": 6.1403380515,
+          "appFractionalHouse": 6.14033804223037,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "planet": "ketu",
+          "referenceFractionalHouse": 12.1403380515,
+          "appFractionalHouse": 12.140338042230374,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "sun",
+          "referenceFractionalHouse": 1.238690412,
+          "appFractionalHouse": 1.2386904027717542,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "moon",
+          "referenceFractionalHouse": 11.1133700276,
+          "appFractionalHouse": 11.113370018355758,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "mars",
+          "referenceFractionalHouse": 12.0521895007,
+          "appFractionalHouse": 12.052189491426471,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "mercury",
+          "referenceFractionalHouse": 12.7266928314,
+          "appFractionalHouse": 12.72669282212575,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 7.7652632236,
+          "appFractionalHouse": 7.765263214318921,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "venus",
+          "referenceFractionalHouse": 1.981998396,
+          "appFractionalHouse": 1.9819983866940754,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "saturn",
+          "referenceFractionalHouse": 5.4889640349,
+          "appFractionalHouse": 5.4889640255887135,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "rahu",
+          "referenceFractionalHouse": 12.5527136587,
+          "appFractionalHouse": 12.552713649483604,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "planet": "ketu",
+          "referenceFractionalHouse": 6.5527136587,
+          "appFractionalHouse": 6.552713649483604,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "sun",
+          "referenceFractionalHouse": 4.6687248369,
+          "appFractionalHouse": 4.668724827604447,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "moon",
+          "referenceFractionalHouse": 10.1865083952,
+          "appFractionalHouse": 10.186508385983773,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "mars",
+          "referenceFractionalHouse": 12.0529484982,
+          "appFractionalHouse": 12.052948488931118,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "mercury",
+          "referenceFractionalHouse": 5.08845357,
+          "appFractionalHouse": 5.088453560755977,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 11.3595209251,
+          "appFractionalHouse": 11.35952091580315,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "venus",
+          "referenceFractionalHouse": 5.1507812266,
+          "appFractionalHouse": 5.150781217342962,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "saturn",
+          "referenceFractionalHouse": 5.8756537812,
+          "appFractionalHouse": 5.875653771915929,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "rahu",
+          "referenceFractionalHouse": 11.6343960059,
+          "appFractionalHouse": 11.634395996650722,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "planet": "ketu",
+          "referenceFractionalHouse": 5.6343960059,
+          "appFractionalHouse": 5.634395996650721,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "sun",
+          "referenceFractionalHouse": 7.0999339017,
+          "appFractionalHouse": 7.0999338924005775,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "moon",
+          "referenceFractionalHouse": 3.2506777728,
+          "appFractionalHouse": 3.2506777635217716,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "mars",
+          "referenceFractionalHouse": 6.5519646515,
+          "appFractionalHouse": 6.551964642236602,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "mercury",
+          "referenceFractionalHouse": 7.9248926667,
+          "appFractionalHouse": 7.924892657401422,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 7.7193292185,
+          "appFractionalHouse": 7.719329209235331,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "venus",
+          "referenceFractionalHouse": 8.8553520731,
+          "appFractionalHouse": 8.855352063863291,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "saturn",
+          "referenceFractionalHouse": 5.2279658926,
+          "appFractionalHouse": 5.227965883349269,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "rahu",
+          "referenceFractionalHouse": 9.7521709703,
+          "appFractionalHouse": 9.75217096103547,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "planet": "ketu",
+          "referenceFractionalHouse": 3.7521709703,
+          "appFractionalHouse": 3.75217096103547,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "sun",
+          "referenceFractionalHouse": 7.0708406653,
+          "appFractionalHouse": 7.070840656024199,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "moon",
+          "referenceFractionalHouse": 7.1641774658,
+          "appFractionalHouse": 7.164177456561753,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "mars",
+          "referenceFractionalHouse": 9.2338831286,
+          "appFractionalHouse": 9.233883119293118,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "mercury",
+          "referenceFractionalHouse": 5.7099542094,
+          "appFractionalHouse": 5.709954200166298,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 9.9439631286,
+          "appFractionalHouse": 9.943963119309727,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "venus",
+          "referenceFractionalHouse": 5.0565365526,
+          "appFractionalHouse": 5.056536543326589,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "saturn",
+          "referenceFractionalHouse": 9.4728213012,
+          "appFractionalHouse": 9.472821291927144,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "rahu",
+          "referenceFractionalHouse": 7.3962240256,
+          "appFractionalHouse": 7.396224016298458,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "planet": "ketu",
+          "referenceFractionalHouse": 1.3962240256,
+          "appFractionalHouse": 1.3962240162984578,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "sun",
+          "referenceFractionalHouse": 11.6506492184,
+          "appFractionalHouse": 11.650649209124674,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "moon",
+          "referenceFractionalHouse": 3.4639599007,
+          "appFractionalHouse": 3.4639598914594982,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "mars",
+          "referenceFractionalHouse": 12.5427024592,
+          "appFractionalHouse": 12.542702449964592,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "mercury",
+          "referenceFractionalHouse": 11.8109800221,
+          "appFractionalHouse": 11.810980012826718,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 11.6221009765,
+          "appFractionalHouse": 11.622100967260108,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "venus",
+          "referenceFractionalHouse": 11.8364033156,
+          "appFractionalHouse": 11.836403306337221,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "saturn",
+          "referenceFractionalHouse": 4.8796746197,
+          "appFractionalHouse": 4.879674610447351,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "rahu",
+          "referenceFractionalHouse": 4.4525792519,
+          "appFractionalHouse": 4.452579242616365,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "planet": "ketu",
+          "referenceFractionalHouse": 10.4525792519,
+          "appFractionalHouse": 10.452579242616366,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "sun",
+          "referenceFractionalHouse": 10.6799306136,
+          "appFractionalHouse": 10.67993060434901,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "moon",
+          "referenceFractionalHouse": 5.1763629391,
+          "appFractionalHouse": 5.176362929867826,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "mars",
+          "referenceFractionalHouse": 9.6900414242,
+          "appFractionalHouse": 9.690041414967675,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "mercury",
+          "referenceFractionalHouse": 11.2359512579,
+          "appFractionalHouse": 11.235951248636907,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 8.754124501,
+          "appFractionalHouse": 8.754124491755762,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "venus",
+          "referenceFractionalHouse": 11.4460236872,
+          "appFractionalHouse": 11.446023677944579,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "saturn",
+          "referenceFractionalHouse": 4.9381630091,
+          "appFractionalHouse": 4.9381629998542556,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "rahu",
+          "referenceFractionalHouse": 11.7113361013,
+          "appFractionalHouse": 11.711336092052269,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "planet": "ketu",
+          "referenceFractionalHouse": 5.7113361013,
+          "appFractionalHouse": 5.71133609205227,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "sun",
+          "referenceFractionalHouse": 9.9487305989,
+          "appFractionalHouse": 9.94873058963283,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "moon",
+          "referenceFractionalHouse": 11.0210550137,
+          "appFractionalHouse": 11.021055004403276,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "mars",
+          "referenceFractionalHouse": 9.0537411444,
+          "appFractionalHouse": 9.053741135160266,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "mercury",
+          "referenceFractionalHouse": 10.239699506,
+          "appFractionalHouse": 10.239699496746175,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 10.0684985467,
+          "appFractionalHouse": 10.068498537406459,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "venus",
+          "referenceFractionalHouse": 9.3676528616,
+          "appFractionalHouse": 9.367652852307653,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "saturn",
+          "referenceFractionalHouse": 11.8738780879,
+          "appFractionalHouse": 11.873878078648094,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "rahu",
+          "referenceFractionalHouse": 7.8809889545,
+          "appFractionalHouse": 7.880988945243745,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "planet": "ketu",
+          "referenceFractionalHouse": 1.8809889545,
+          "appFractionalHouse": 1.8809889452437436,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "sun",
+          "referenceFractionalHouse": 9.9202824409,
+          "appFractionalHouse": 9.920282431611664,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "moon",
+          "referenceFractionalHouse": 9.9218251982,
+          "appFractionalHouse": 9.921825188980947,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "mars",
+          "referenceFractionalHouse": 8.7437820222,
+          "appFractionalHouse": 8.743782012971431,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "mercury",
+          "referenceFractionalHouse": 10.0447376794,
+          "appFractionalHouse": 10.044737670148548,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 10.7826707779,
+          "appFractionalHouse": 10.78267076861503,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "venus",
+          "referenceFractionalHouse": 9.4764340457,
+          "appFractionalHouse": 9.476434036486674,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "saturn",
+          "referenceFractionalHouse": 8.7968911129,
+          "appFractionalHouse": 8.796891103669513,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "rahu",
+          "referenceFractionalHouse": 9.8069002362,
+          "appFractionalHouse": 9.806900226930425,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "planet": "ketu",
+          "referenceFractionalHouse": 3.8069002362,
+          "appFractionalHouse": 3.806900226930423,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "sun",
+          "referenceFractionalHouse": 11.2516936804,
+          "appFractionalHouse": 11.251693671169898,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "moon",
+          "referenceFractionalHouse": 5.9333915818,
+          "appFractionalHouse": 5.933391572558698,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "mars",
+          "referenceFractionalHouse": 10.8243797875,
+          "appFractionalHouse": 10.824379778280997,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "mercury",
+          "referenceFractionalHouse": 10.9570060159,
+          "appFractionalHouse": 10.957006006597902,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 10.4745825718,
+          "appFractionalHouse": 10.47458256254073,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "venus",
+          "referenceFractionalHouse": 11.7958959792,
+          "appFractionalHouse": 11.795895969896169,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "saturn",
+          "referenceFractionalHouse": 11.1201100599,
+          "appFractionalHouse": 11.120110050606261,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "rahu",
+          "referenceFractionalHouse": 11.6996843934,
+          "appFractionalHouse": 11.69968438415754,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "planet": "ketu",
+          "referenceFractionalHouse": 5.6996843934,
+          "appFractionalHouse": 5.699684384157541,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "sun",
+          "referenceFractionalHouse": 6.7828323577,
+          "appFractionalHouse": 6.782832348474599,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "moon",
+          "referenceFractionalHouse": 4.4596429727,
+          "appFractionalHouse": 4.459642963421127,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "mars",
+          "referenceFractionalHouse": 7.0619248296,
+          "appFractionalHouse": 7.061924820369458,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "mercury",
+          "referenceFractionalHouse": 6.8038973102,
+          "appFractionalHouse": 6.803897300914298,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "jupiter",
+          "referenceFractionalHouse": 6.8573392855,
+          "appFractionalHouse": 6.857339276220281,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "venus",
+          "referenceFractionalHouse": 6.772467761,
+          "appFractionalHouse": 6.772467761017071,
+          "differenceHouseUnits": 0,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "saturn",
+          "referenceFractionalHouse": 12.9938244257,
+          "appFractionalHouse": 12.993824416413585,
+          "differenceHouseUnits": 9.3e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "rahu",
+          "referenceFractionalHouse": 6.7794288764,
+          "appFractionalHouse": 6.779428867192156,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "planet": "ketu",
+          "referenceFractionalHouse": 12.7794288764,
+          "appFractionalHouse": 12.779428867192156,
+          "differenceHouseUnits": 9.2e-9,
+          "toleranceHouseUnits": 0.000001,
+          "pass": true
+        }
+      ],
+      "ayanamsha": [
+        {
+          "caseId": "1701-cape-town",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 19.6869801192,
+          "appDegrees": 19.686980123132845,
+          "differenceArcseconds": 0.000014,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 18.2406781527,
+          "appDegrees": 18.24067815662273,
+          "differenceArcseconds": 0.000014,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 19.5901271527,
+          "appDegrees": 19.59012715662273,
+          "differenceArcseconds": 0.000014,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1701-cape-town",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 19.6102625722,
+          "appDegrees": 19.610262576169546,
+          "differenceArcseconds": 0.000014,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 20.5618138916,
+          "appDegrees": 20.561813886294278,
+          "differenceArcseconds": 0.000019,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 19.1155121103,
+          "appDegrees": 19.115512105046136,
+          "differenceArcseconds": 0.000019,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 20.4649611103,
+          "appDegrees": 20.46496110504614,
+          "differenceArcseconds": 0.000019,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1763-buenos-aires",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 20.4850957967,
+          "appDegrees": 20.485095791381216,
+          "differenceArcseconds": 0.000019,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.2344887469,
+          "appDegrees": 21.234488742609752,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 19.7881870909,
+          "appDegrees": 19.788187086584166,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.1376360909,
+          "appDegrees": 21.13763608658417,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1812-rome",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.1577696847,
+          "appDegrees": 21.15776968038644,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.1330142487,
+          "appDegrees": 22.133014255336068,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 20.6867127363,
+          "appDegrees": 20.686712742948842,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.0361617363,
+          "appDegrees": 22.03616174294885,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1876-tokyo",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.0562931531,
+          "appDegrees": 22.056293159744307,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.5269499705,
+          "appDegrees": 22.52694997709431,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.0806485125,
+          "appDegrees": 21.080648519093604,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.4300975125,
+          "appDegrees": 22.43009751909361,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1904-quito",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.4502277161,
+          "appDegrees": 22.450227722724616,
+          "differenceArcseconds": 0.000024,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.8618340219,
+          "appDegrees": 22.861834022736417,
+          "differenceArcseconds": 0.000003,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.415532606,
+          "appDegrees": 21.41553260682911,
+          "differenceArcseconds": 0.000003,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.764981606,
+          "appDegrees": 22.764981606829117,
+          "differenceArcseconds": 0.000003,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1928-reykjavik",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.7851106544,
+          "appDegrees": 22.785110655262717,
+          "differenceArcseconds": 0.000003,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.3577795498,
+          "appDegrees": 23.357779551190887,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 21.9114781892,
+          "appDegrees": 21.911478190605038,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.2609271892,
+          "appDegrees": 23.260927190605045,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1964-oslo",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.281054318,
+          "appDegrees": 23.281054319367406,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.6122337519,
+          "appDegrees": 23.612233748606524,
+          "differenceArcseconds": 0.000012,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.1659324164,
+          "appDegrees": 22.165932413142947,
+          "differenceArcseconds": 0.000012,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.5153814164,
+          "appDegrees": 23.515381413142954,
+          "differenceArcseconds": 0.000012,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1982-prince-william",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.5355074636,
+          "appDegrees": 23.53550746032312,
+          "differenceArcseconds": 0.000012,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.7401666483,
+          "appDegrees": 23.740166644266257,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.2938653247,
+          "appDegrees": 22.29386532059602,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.6433143247,
+          "appDegrees": 23.643314320596026,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "1991-delhi",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.6634398033,
+          "appDegrees": 23.66343979925456,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.9561506654,
+          "appDegrees": 23.956150660923413,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.5098493603,
+          "appDegrees": 22.50984935588996,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.8592983603,
+          "appDegrees": 23.859298355889965,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2007-sao-paulo",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.8794228417,
+          "appDegrees": 23.87942283722445,
+          "differenceArcseconds": 0.000016,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.1058450599,
+          "appDegrees": 24.105845055790653,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.6595437668,
+          "appDegrees": 22.659543762734526,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.0089927668,
+          "appDegrees": 24.008992762734533,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2017-lagos",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.0291165293,
+          "appDegrees": 24.02911652522504,
+          "differenceArcseconds": 0.000015,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.1961221805,
+          "appDegrees": 24.19612217757061,
+          "differenceArcseconds": 0.000011,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 22.7498208943,
+          "appDegrees": 22.74982089136555,
+          "differenceArcseconds": 0.000011,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.0992698943,
+          "appDegrees": 24.09926989136556,
+          "differenceArcseconds": 0.000011,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2024-fort-worth",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.1193932123,
+          "appDegrees": 24.1193932094184,
+          "differenceArcseconds": 0.00001,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.6723746217,
+          "appDegrees": 24.672374621896438,
+          "differenceArcseconds": 0.000001,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.226073367,
+          "appDegrees": 23.22607336719233,
+          "differenceArcseconds": 0.000001,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.575522367,
+          "appDegrees": 24.575522367192338,
+          "differenceArcseconds": 0.000001,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2058-helsinki",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 24.5956432046,
+          "appDegrees": 24.59564320484759,
+          "differenceArcseconds": 0.000001,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "mode": "Lahiri",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 25.0983408181,
+          "appDegrees": 25.09834081955033,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "mode": "Raman",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 23.652039585,
+          "appDegrees": 23.652039586398423,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "mode": "KP_Old",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 25.001488585,
+          "appDegrees": 25.00148858639843,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        },
+        {
+          "caseId": "2088-high-arctic",
+          "mode": "KP_New",
+          "source": "https://www.astro.com/swisseph-download/doc/swephprg.pdf",
+          "referenceDegrees": 25.0216070112,
+          "appDegrees": 25.021607012600697,
+          "differenceArcseconds": 0.000005,
+          "toleranceArcseconds": 0.01,
+          "pass": true
+        }
+      ]
+    },
+    "eclipses": [
+      {
+        "id": "2002-06-24-penumbral",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2002Jun24N.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2002-06-24T20:22:28Z",
+        "calculatedUTC": "2002-06-24T20:21:37.503Z",
+        "differenceSeconds": -50.497,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2002-06-24-penumbral",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2002Jun24N.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2002-06-24T22:31:33Z",
+        "calculatedUTC": "2002-06-24T22:32:11.160Z",
+        "differenceSeconds": 38.16,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T08:02:17Z",
+        "calculatedUTC": "2022-11-08T08:01:51.704Z",
+        "differenceSeconds": -25.296,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "U1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T09:09:12Z",
+        "calculatedUTC": "2022-11-08T09:08:52.336Z",
+        "differenceSeconds": -19.664,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "U2",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T10:16:39Z",
+        "calculatedUTC": "2022-11-08T10:16:14.607Z",
+        "differenceSeconds": -24.393,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "MAX",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T10:59:08Z",
+        "calculatedUTC": "2022-11-08T10:59:07.538Z",
+        "differenceSeconds": -0.462,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "U3",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T11:41:37Z",
+        "calculatedUTC": "2022-11-08T11:42:00.468Z",
+        "differenceSeconds": 23.468,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "U4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T12:49:03Z",
+        "calculatedUTC": "2022-11-08T12:49:22.739Z",
+        "differenceSeconds": 19.739,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2022-11-08-total",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2022Nov08T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2022-11-08T13:55:59Z",
+        "calculatedUTC": "2022-11-08T13:56:23.371Z",
+        "differenceSeconds": 24.371,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2023-10-28-partial",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://www.eclipsewise.com/lunar/LEprime/2001-2100/LE2023Oct28Pprime.html",
+        "referenceScale": "UT1",
+        "referenceUTC": "2023-10-28T18:01:16.6Z",
+        "calculatedUTC": "2023-10-28T18:01:17.329Z",
+        "differenceSeconds": 0.729,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2023-10-28-partial",
+        "kind": "lunar",
+        "contact": "U1",
+        "source": "https://www.eclipsewise.com/lunar/LEprime/2001-2100/LE2023Oct28Pprime.html",
+        "referenceScale": "UT1",
+        "referenceUTC": "2023-10-28T19:34:41.4Z",
+        "calculatedUTC": "2023-10-28T19:34:25.197Z",
+        "differenceSeconds": -16.203,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2023-10-28-partial",
+        "kind": "lunar",
+        "contact": "U4",
+        "source": "https://www.eclipsewise.com/lunar/LEprime/2001-2100/LE2023Oct28Pprime.html",
+        "referenceScale": "UT1",
+        "referenceUTC": "2023-10-28T20:52:50.3Z",
+        "calculatedUTC": "2023-10-28T20:53:28.960Z",
+        "differenceSeconds": 38.66,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2023-10-28-partial",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://www.eclipsewise.com/lunar/LEprime/2001-2100/LE2023Oct28Pprime.html",
+        "referenceScale": "UT1",
+        "referenceUTC": "2023-10-28T22:26:33Z",
+        "calculatedUTC": "2023-10-28T22:26:36.828Z",
+        "differenceSeconds": 3.828,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T03:57:24Z",
+        "calculatedUTC": "2025-03-14T03:57:02.991Z",
+        "differenceSeconds": -21.009,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "U1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T05:09:33Z",
+        "calculatedUTC": "2025-03-14T05:09:13.392Z",
+        "differenceSeconds": -19.608,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "U2",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T06:25:59Z",
+        "calculatedUTC": "2025-03-14T06:25:27.104Z",
+        "differenceSeconds": -31.896,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "U3",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T07:31:23Z",
+        "calculatedUTC": "2025-03-14T07:31:57.581Z",
+        "differenceSeconds": 34.581,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "U4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T08:47:48Z",
+        "calculatedUTC": "2025-03-14T08:48:11.293Z",
+        "differenceSeconds": 23.293,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-03-14-total",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-03-14T10:00:01Z",
+        "calculatedUTC": "2025-03-14T10:00:21.694Z",
+        "differenceSeconds": 20.694,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T15:28:21Z",
+        "calculatedUTC": "2025-09-07T15:28:02.515Z",
+        "differenceSeconds": -18.485,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "U1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T16:27:02Z",
+        "calculatedUTC": "2025-09-07T16:26:40.110Z",
+        "differenceSeconds": -21.89,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "U2",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T17:30:41Z",
+        "calculatedUTC": "2025-09-07T17:30:14.907Z",
+        "differenceSeconds": -26.093,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "MAX",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T18:11:43Z",
+        "calculatedUTC": "2025-09-07T18:11:41.501Z",
+        "differenceSeconds": -1.499,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "U3",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T18:52:47Z",
+        "calculatedUTC": "2025-09-07T18:53:08.094Z",
+        "differenceSeconds": 21.094,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "U4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T19:56:26Z",
+        "calculatedUTC": "2025-09-07T19:56:42.891Z",
+        "differenceSeconds": 16.891,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2025-09-07-total",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2025-09-07T20:55:00Z",
+        "calculatedUTC": "2025-09-07T20:55:20.486Z",
+        "differenceSeconds": 20.486,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2041-11-08-partial",
+        "kind": "lunar",
+        "contact": "P1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2041Nov08P.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2041-11-08T02:19:38Z",
+        "calculatedUTC": "2041-11-08T02:19:07.787Z",
+        "differenceSeconds": -30.213,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2041-11-08-partial",
+        "kind": "lunar",
+        "contact": "U1",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2041Nov08P.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2041-11-08T03:48:23Z",
+        "calculatedUTC": "2041-11-08T03:47:37.327Z",
+        "differenceSeconds": -45.673,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2041-11-08-partial",
+        "kind": "lunar",
+        "contact": "U4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2041Nov08P.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2041-11-08T05:18:44Z",
+        "calculatedUTC": "2041-11-08T05:19:22.824Z",
+        "differenceSeconds": 38.824,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2041-11-08-partial",
+        "kind": "lunar",
+        "contact": "P4",
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2041Nov08P.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2041-11-08T06:47:39Z",
+        "calculatedUTC": "2041-11-08T06:47:52.364Z",
+        "differenceSeconds": 13.364,
+        "toleranceSeconds": 60,
+        "pass": true
+      },
+      {
+        "id": "2001-06-21-total-center-line",
+        "kind": "solar",
+        "contact": "C1",
+        "source": "https://eclipse.gsfc.nasa.gov/SEpubs/20010621/TP209484.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2001-06-21T11:24:49.3Z",
+        "calculatedUTC": "2001-06-21T11:24:53.521Z",
+        "differenceSeconds": 4.221,
+        "toleranceSeconds": 15,
+        "pass": true
+      },
+      {
+        "id": "2001-06-21-total-center-line",
+        "kind": "solar",
+        "contact": "C2",
+        "source": "https://eclipse.gsfc.nasa.gov/SEpubs/20010621/TP209484.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2001-06-21T12:57:59.3Z",
+        "calculatedUTC": "2001-06-21T12:57:59.219Z",
+        "differenceSeconds": -0.081,
+        "toleranceSeconds": 15,
+        "pass": true
+      },
+      {
+        "id": "2001-06-21-total-center-line",
+        "kind": "solar",
+        "contact": "C3",
+        "source": "https://eclipse.gsfc.nasa.gov/SEpubs/20010621/TP209484.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2001-06-21T13:01:59.9Z",
+        "calculatedUTC": "2001-06-21T13:02:03.636Z",
+        "differenceSeconds": 3.736,
+        "toleranceSeconds": 15,
+        "pass": true
+      },
+      {
+        "id": "2001-06-21-total-center-line",
+        "kind": "solar",
+        "contact": "C4",
+        "source": "https://eclipse.gsfc.nasa.gov/SEpubs/20010621/TP209484.pdf",
+        "referenceScale": "UT",
+        "referenceUTC": "2001-06-21T14:21:34.6Z",
+        "calculatedUTC": "2001-06-21T14:21:34.515Z",
+        "differenceSeconds": -0.085,
+        "toleranceSeconds": 15,
+        "pass": true
+      }
+    ],
+    "panchang": [
+      {
+        "id": "mumbai-2026-11-04",
+        "source": "https://www.drikpanchang.com/marathi/panchang/marathi-month-panchang.html?geoname-id=1275339",
+        "location": {
+          "latitude": 19.076,
+          "longitude": 72.8777,
+          "timezoneId": "Asia/Kolkata"
+        },
+        "tithi": {
+          "published": "Dashami",
+          "calculated": "Dashami",
+          "pass": true
+        },
+        "nakshatra": {
+          "published": "Purva Phalguni",
+          "calculated": "Purva Phalguni",
+          "pass": true
+        },
+        "times": [
+          {
+            "event": "sunrise",
+            "expectedHHMM": "06:40",
+            "actualLocalDecimal": 6.666666666666667,
+            "signedDifferenceMinutes": 0,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "sunset",
+            "expectedHHMM": "18:04",
+            "actualLocalDecimal": 18.05,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuStart",
+            "expectedHHMM": "12:22",
+            "actualLocalDecimal": 12.358333333333334,
+            "signedDifferenceMinutes": -0.5,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuEnd",
+            "expectedHHMM": "13:47",
+            "actualLocalDecimal": 13.78125,
+            "signedDifferenceMinutes": -0.125,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaStart",
+            "expectedHHMM": "08:06",
+            "actualLocalDecimal": 8.089583333333334,
+            "signedDifferenceMinutes": -0.625,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaEnd",
+            "expectedHHMM": "09:31",
+            "actualLocalDecimal": 9.5125,
+            "signedDifferenceMinutes": -0.25,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaStart",
+            "expectedHHMM": "10:56",
+            "actualLocalDecimal": 10.935416666666667,
+            "signedDifferenceMinutes": 0.125,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaEnd",
+            "expectedHHMM": "12:22",
+            "actualLocalDecimal": 12.358333333333334,
+            "signedDifferenceMinutes": -0.5,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurtaStart",
+            "expectedHHMM": "11:59",
+            "actualLocalDecimal": 11.97888888888889,
+            "signedDifferenceMinutes": -0.26667,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurtaEnd",
+            "expectedHHMM": "12:45",
+            "actualLocalDecimal": 12.737777777777778,
+            "signedDifferenceMinutes": -0.73333,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamStart",
+            "expectedHHMM": "11:27",
+            "actualLocalDecimal": 11.455555555555556,
+            "signedDifferenceMinutes": 0.33333,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamEnd",
+            "expectedHHMM": "13:04",
+            "actualLocalDecimal": 13.06,
+            "signedDifferenceMinutes": -0.4,
+            "toleranceMinutes": 2,
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "delhi-2026-11-15",
+        "source": "https://www.drikpanchang.com/panchang/month-panchang.html?date=15%2F11%2F2026&time-format=24plushour",
+        "location": {
+          "latitude": 28.6139,
+          "longitude": 77.209,
+          "timezoneId": "Asia/Kolkata"
+        },
+        "tithi": {
+          "published": "Shashthi",
+          "calculated": "Shashthi",
+          "pass": true
+        },
+        "nakshatra": {
+          "published": "Uttara Ashadha",
+          "calculated": "Uttara Ashadha",
+          "pass": true
+        },
+        "times": [
+          {
+            "event": "sunrise",
+            "expectedHHMM": "06:44",
+            "actualLocalDecimal": 6.716666666666667,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "sunset",
+            "expectedHHMM": "17:28",
+            "actualLocalDecimal": 17.45,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuStart",
+            "expectedHHMM": "16:07",
+            "actualLocalDecimal": 16.108333333333334,
+            "signedDifferenceMinutes": -0.5,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuEnd",
+            "expectedHHMM": "17:28",
+            "actualLocalDecimal": 17.45,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaStart",
+            "expectedHHMM": "12:06",
+            "actualLocalDecimal": 12.083333333333332,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaEnd",
+            "expectedHHMM": "13:26",
+            "actualLocalDecimal": 13.424999999999999,
+            "signedDifferenceMinutes": -0.5,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaStart",
+            "expectedHHMM": "14:47",
+            "actualLocalDecimal": 14.766666666666666,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaEnd",
+            "expectedHHMM": "16:07",
+            "actualLocalDecimal": 16.10833333333333,
+            "signedDifferenceMinutes": -0.5,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurtaStart",
+            "expectedHHMM": "16:02",
+            "actualLocalDecimal": 16.01888888888889,
+            "signedDifferenceMinutes": -0.86667,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurtaEnd",
+            "expectedHHMM": "16:45",
+            "actualLocalDecimal": 16.734444444444442,
+            "signedDifferenceMinutes": -0.93333,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamStart",
+            "expectedHHMM": "27:56",
+            "actualLocalDecimal": 27.95,
+            "signedDifferenceMinutes": 1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamEnd",
+            "expectedHHMM": "29:44",
+            "actualLocalDecimal": 29.736666666666665,
+            "signedDifferenceMinutes": 0.2,
+            "toleranceMinutes": 2,
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "sydney-2026-11-07-dst",
+        "source": "https://www.drikpanchang.com/panchang/month-panchang.html?geoname-id=2147714",
+        "location": {
+          "latitude": -33.8688,
+          "longitude": 151.2093,
+          "timezoneId": "Australia/Sydney"
+        },
+        "tithi": {
+          "published": "Trayodashi",
+          "calculated": "Trayodashi",
+          "pass": true
+        },
+        "nakshatra": {
+          "published": "Hasta",
+          "calculated": "Hasta",
+          "pass": true
+        },
+        "times": [
+          {
+            "event": "sunrise",
+            "expectedHHMM": "05:50",
+            "actualLocalDecimal": 5.816666666666666,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "sunset",
+            "expectedHHMM": "19:28",
+            "actualLocalDecimal": 19.466666666666665,
+            "signedDifferenceMinutes": 0,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuStart",
+            "expectedHHMM": "09:14",
+            "actualLocalDecimal": 9.229166666666666,
+            "signedDifferenceMinutes": -0.25,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "rahuEnd",
+            "expectedHHMM": "10:57",
+            "actualLocalDecimal": 10.935416666666665,
+            "signedDifferenceMinutes": -0.875,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaStart",
+            "expectedHHMM": "14:21",
+            "actualLocalDecimal": 14.347916666666666,
+            "signedDifferenceMinutes": -0.125,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "yamaEnd",
+            "expectedHHMM": "16:04",
+            "actualLocalDecimal": 16.054166666666667,
+            "signedDifferenceMinutes": -0.75,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaStart",
+            "expectedHHMM": "05:50",
+            "actualLocalDecimal": 5.816666666666666,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "gulikaEnd",
+            "expectedHHMM": "07:32",
+            "actualLocalDecimal": 7.522916666666666,
+            "signedDifferenceMinutes": -0.625,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurta1Start",
+            "expectedHHMM": "05:50",
+            "actualLocalDecimal": 5.816666666666666,
+            "signedDifferenceMinutes": -1,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurta1End",
+            "expectedHHMM": "06:44",
+            "actualLocalDecimal": 6.726666666666667,
+            "signedDifferenceMinutes": -0.4,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurta2Start",
+            "expectedHHMM": "06:44",
+            "actualLocalDecimal": 6.726666666666667,
+            "signedDifferenceMinutes": -0.4,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "durmuhurta2End",
+            "expectedHHMM": "07:39",
+            "actualLocalDecimal": 7.636666666666667,
+            "signedDifferenceMinutes": -0.8,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamStart",
+            "expectedHHMM": "18:36",
+            "actualLocalDecimal": 18.6,
+            "signedDifferenceMinutes": 0,
+            "toleranceMinutes": 2,
+            "pass": true
+          },
+          {
+            "event": "varjyamEnd",
+            "expectedHHMM": "20:17",
+            "actualLocalDecimal": 20.276666666666667,
+            "signedDifferenceMinutes": -0.4,
+            "toleranceMinutes": 2,
+            "pass": true
+          }
+        ]
+      }
+    ]
+  }
+}

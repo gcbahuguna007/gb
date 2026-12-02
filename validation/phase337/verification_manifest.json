@@ -1,0 +1,57 @@
+{
+  "phase": 337,
+  "base_zip": "JGB336_Full.zip",
+  "base_source_file_count": 2365,
+  "unchanged_files": 2361,
+  "modified_files": [
+    "src/components/Kundli46PageDocument.tsx",
+    "src/engine/personalityCanvasPdf.ts",
+    "src/index.css",
+    "src/tests/phase242NativePrintIntegration.test.mjs"
+  ],
+  "added_files": [
+    "BUILD_JGB_ANDROID_PHASE337_WINDOWS.cmd",
+    "CHECK_JGB_PHASE337_WINDOWS.cmd",
+    "PHASE337_PDF_KUNDALI_COVER_WATERMARK_HI.md",
+    "public/assets/pdf/ganesh-kundali-cover.png",
+    "src/engine/kundliPdfCoverAssets.ts",
+    "src/tests/phase337KundliCoverWatermark.test.mjs",
+    "validation/phase337/verification_manifest.json",
+    "validation/phase337/visual_fixture.html"
+  ],
+  "missing_files": [],
+  "user_png_sha256": "8226a6513c63ba876cc351ed6b96df024f8b8ac5c86be22d9990e82f67ff5eac",
+  "official_logo_url": "/assets/aistudio/IMG_20261019_200609_b2560f1b.png",
+  "official_logo_sha256": "b2560f1bed5c0562c782f70e9c166c17f73a7bfb8f9c15ca38e45de1d1935e3b",
+  "node_mjs_tests": {
+    "passed": 1209,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typescript_syntax": {
+    "files_checked": 3,
+    "syntax_errors": 0
+  },
+  "visual_qa": {
+    "independent_chromium_fixture_pages": 3,
+    "raster_pages_inspected": 3,
+    "actual_app_end_to_end_export": false
+  },
+  "android_apk_built_here": false,
+  "full_typescript_typecheck_done_here": false,
+  "app_calculation_source_files_modified": 0,
+  "watermark_opacity": {
+    "html_18_46_a4": 0.05,
+    "canvas_kundli": 0.055
+  },
+  "cover_png": {
+    "width": 1254,
+    "height": 1254,
+    "color_mode": "RGBA",
+    "reference_canvas_center": "(612px,792px) at 2x scale"
+  },
+  "windows_scripts": [
+    "CHECK_JGB_PHASE337_WINDOWS.cmd",
+    "BUILD_JGB_ANDROID_PHASE337_WINDOWS.cmd"
+  ]
+}

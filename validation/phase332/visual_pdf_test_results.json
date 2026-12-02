@@ -1,0 +1,21 @@
+{
+  "pdfPath": "/mnt/data/JGB_Phase332_PDF_Display_Test_Sample.pdf",
+  "renderer": "WeasyPrint 68.0, independent layout, production app pipeline not runnable here",
+  "pages": 2,
+  "a4EveryPage": true,
+  "textHasAll27SourceIds": true,
+  "sourceIdCount": 27,
+  "pageBlockBottom": [
+    413.8,
+    729.6
+  ],
+  "pageHeight": [
+    841.9,
+    841.9
+  ],
+  "printModelLines": 45,
+  "fontEmbedded": true,
+  "containsNoUserBirthInformation": true,
+  "devanagariVisualCheck": "Rendered sample pages inspected; glyphs visually legible",
+  "limitation": "This sample PDF uses independent WeasyPrint for visibility QA; not a full production Vedic Unicode PDF export through the live app."
+}

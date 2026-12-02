@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-07",
+  "status": "partial_verified_repairs",
+  "baseline": {
+    "tests": 323,
+    "pass": 311,
+    "fail": 12
+  },
+  "validation": {
+    "typescript": "PASS",
+    "build": "PASS",
+    "tests": {
+      "total": 328,
+      "pass": 316,
+      "fail": 12
+    },
+    "new_regressions": 5,
+    "browser": "NOT_RUN: missing browser binary",
+    "android": "NOT_RUN: Android project absent",
+    "independent_ephemeris_comparison": "NOT_COMPLETED"
+  },
+  "report": "REPAIR_REPORT_2026-11-07_HI.md",
+  "prompt": "IMPROVEMENT_PROMPT_HI.md"
+}

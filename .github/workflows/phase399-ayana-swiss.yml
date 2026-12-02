@@ -1,0 +1,37 @@
+name: Phase399 - Ayana true Kranti Swiss crosscheck
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/engine/shadbalaEngine.ts'
+      - 'src/engine/shadbalaAyanaPhase399.mjs'
+      - 'src/tests/phase399AyanaTrueKranti.test.mjs'
+      - 'src/tests/phase399SwissAyanaRuntime.test.ts'
+      - 'validation/phase399SwissAyanaReference.json'
+      - '.github/workflows/phase399-ayana-swiss.yml'
+permissions:
+  contents: read
+jobs:
+  source-math:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+      - name: Compare source geometry with independent Swiss reference
+        run: node --test src/tests/phase399AyanaTrueKranti.test.mjs
+  real-astronomy-runtime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Install pinned dependencies (fail if unavailable)
+        run: npm ci --ignore-scripts
+      - name: Run app Shadbala against Swiss ephemeris references
+        run: node --experimental-strip-types --test src/tests/phase399SwissAyanaRuntime.test.ts

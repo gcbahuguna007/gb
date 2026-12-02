@@ -1,0 +1,39 @@
+{
+  "phase": 294,
+  "based_on": "JGB_Phase293_Daily_Panchang_Theme_Responsive_Source.zip",
+  "base_zip_sha256": "49f831ec079f4e22bc573906424c50f2c470b979284726e7cd216c40d93e5616",
+  "source_files_changed": [
+    ".github/workflows/stage2-source-android-validation.yml",
+    ".gitignore",
+    "package.json",
+    "README.md",
+    "src/tests/androidApkBuilderPhase185.test.mjs",
+    "src/tests/phase292UiCompletion.test.mjs"
+  ],
+  "source_files_new": [
+    "scripts/prepare-phase294-all-fonts.mjs",
+    "scripts/verify-phase294-complete-fonts.mjs",
+    "scripts/verify-phase294-android-fonts.mjs",
+    "src/tests/phase294FontReleaseGate.test.mjs",
+    "PREPARE_PHASE294_FONTS_WINDOWS.cmd",
+    "PHASE294_FONT_PIPELINE_HI.md"
+  ],
+  "unchanged_formula_and_data_files_count": 346,
+  "mjs_test_total": 717,
+  "mjs_test_pass": 717,
+  "mjs_test_fail": 0,
+  "owner_supplied_ttf_validation": {
+    "Vesper_Libre": 4,
+    "Sumana": 2,
+    "result": "passed locally; not redistributed"
+  },
+  "noto_official_download": "blocked by runtime network; 3 assets not installed",
+  "font_release_gate": {
+    "expected": 9,
+    "locally_validated": 6,
+    "passed": false
+  },
+  "android_tested": false,
+  "production_build_tested": false,
+  "font_binaries_redistributed": false
+}

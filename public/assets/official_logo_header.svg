@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <linearGradient id="hSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+
+  <g id="header-brand" transform="translate(6, 6)">
+    <!-- Left Arched Emblem (68x68) -->
+    <circle cx="34" cy="34" r="33" fill="url(#hGold)" stroke="#78350F" stroke-width="2"/>
+    <circle cx="34" cy="34" r="28" fill="url(#hSky)"/>
+
+    <!-- Temple Spire in circle -->
+    <polygon points="26,30 34,12 42,30" fill="#D4AF37"/>
+    <polygon points="32,12 34,8 36,12" fill="#B45309"/>
+    
+    <!-- Astrologer Silhouette in circle -->
+    <circle cx="34" cy="28" r="8" fill="#FBD5B5"/>
+    <path d="M 28 26 C 28 20, 40 20, 40 26 Z" fill="#18181B"/>
+    <path d="M 22 46 C 24 36, 44 36, 46 46 Z" fill="#EA580C"/>
+    
+    <!-- Small Quill & Books Symbol -->
+    <rect x="22" y="46" width="24" height="6" rx="2" fill="#B91C1C"/>
+    <line x1="38" y1="44" x2="44" y2="36" stroke="#1E293B" stroke-width="2"/>
+
+    <!-- Decorative Ring Pearls -->
+    <circle cx="34" cy="3" r="2" fill="#FEF3C7"/>
+    <circle cx="34" cy="65" r="2" fill="#FEF3C7"/>
+    <circle cx="3" cy="34" r="2" fill="#FEF3C7"/>
+    <circle cx="65" cy="34" r="2" fill="#FEF3C7"/>
+
+    <!-- Text Branding to Right -->
+    <g transform="translate(80, 0)">
+      <!-- Main Calligraphic Devanagari Title -->
+      <text x="0" y="38" font-family="'Noto Sans Devanagari', serif" font-weight="900" font-size="28" fill="#163B39" letter-spacing="0.5">
+        ज्योतिषाचार्य गणेश बहुगुणा
+      </text>
+
+      <!-- Subtitle Tagline in Teal & Gold -->
+      <text x="0" y="58" font-family="'Noto Sans Devanagari', sans-serif" font-weight="700" font-size="12.5" fill="#0F766E" letter-spacing="0.5">
+        वैदिक ज्योतिष, पंचांग एवं कर्मकाण्ड प्रतिष्ठान
+      </text>
+
+      <!-- Delicate Gold Accent Line -->
+      <line x1="0" y1="64" x2="280" y2="64" stroke="url(#hGold)" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

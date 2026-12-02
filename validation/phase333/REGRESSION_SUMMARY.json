@@ -1,0 +1,20 @@
+{
+  "phase": 333,
+  "sourceBaselinePhase": 332,
+  "command": "node --experimental-strip-types --test src/tests/phase3*.test.mjs",
+  "nodeTestRuntime": "22.16.0 (experimental strip types only; not full release Node)",
+  "tests": 434,
+  "passed": 434,
+  "failed": 0,
+  "androidPrerequisitesOnThisHost": {
+    "node24Available": false,
+    "jdk21Available": true,
+    "sdkApi36Available": false,
+    "sdkBuildTools36Available": false
+  },
+  "appNativeAndAstrologySourceModified": false,
+  "fullTypeScriptLintRun": false,
+  "webProductionBuildRun": false,
+  "androidAPKProduced": false,
+  "signedPlayReleaseProduced": false
+}

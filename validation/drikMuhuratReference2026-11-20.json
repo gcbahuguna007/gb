@@ -1,0 +1,29 @@
+{
+  "reference": "Drik Panchang Dainik Panchang — New Delhi, 20 November 2026",
+  "sourceURL": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20/11/2026&lang=en",
+  "date": "2026-11-20",
+  "location": { "latitude": 28.6139, "longitude": 77.209, "timezone": "Asia/Kolkata", "offsetHours": 5.5 },
+  "expectedTithi": "Dashami",
+  "expectedNakshatra": "Purva Bhadrapada",
+  "expectedBhadraVasa": "मृत्युलोक",
+  "events": {
+    "sunrise": "06:48",
+    "sunset": "17:26",
+    "rahuStart": "10:47",
+    "rahuEnd": "12:07",
+    "yamaStart": "14:46",
+    "yamaEnd": "16:06",
+    "gulikaStart": "08:07",
+    "gulikaEnd": "09:27",
+    "durmuhurta1Start": "08:55",
+    "durmuhurta1End": "09:38",
+    "durmuhurta2Start": "12:28",
+    "durmuhurta2End": "13:10",
+    "varjyamStart": "16:30",
+    "varjyamEnd": "18:05",
+    "bhadraStart": "19:00",
+    "bhadraEnd": "30:31"
+  },
+  "timeToleranceMinutes": 2,
+  "note": "Another independent day containing a third-after-sunrise Vishti Karana, next Nakshatra Varjyam, and Earth-vasa Bhadra extending to the following morning."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-07",
+  "input_file": "jyotish-repaired-2026-11-07.zip",
+  "baseline": { "total": 328, "pass": 316, "fail": 12 },
+  "final": { "total": 330, "pass": 330, "fail": 0 },
+  "typescript": "PASS",
+  "production_build": "PASS_WITH_BUNDLE_WARNINGS",
+  "capacitor_android_project": "CREATED",
+  "capacitor_sync": "PASS_7_NATIVE_PLUGINS",
+  "native_apk_build": "BLOCKED_GRADLE_DISTRIBUTION_DOWNLOAD_NETWORK_UNREACHABLE",
+  "browser_device_e2e": "NOT_RUN",
+  "independent_astro_reference_comparison": "NOT_COMPLETED",
+  "new_regression_tests": 2,
+  "report": "UPGRADE_REPORT_2026-11-07_HI.md"
+}

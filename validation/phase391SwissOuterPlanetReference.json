@@ -1,0 +1,104 @@
+{
+  "phase": 391,
+  "reference": "Swiss Ephemeris pyswisseph 2.10.03 Moshier (independent, not app-runtime test)",
+  "calculation": "geocentric apparent sidereal longitude, Lahiri",
+  "cases": [
+    {
+      "utc": "1980-05-09T17:45:00Z",
+      "ayanamsha": "Lahiri",
+      "planets": {
+        "uranus": {
+          "siderealLongitudeDeg": 210.1676274781,
+          "siderealLatitudeDeg": 0.2855667175,
+          "siderealSpeedDegPerDay": -0.0417957985,
+          "backendFlag": 65860
+        },
+        "neptune": {
+          "siderealLongitudeDeg": 238.5611497591,
+          "siderealLatitudeDeg": 1.4063029652,
+          "siderealSpeedDegPerDay": -0.0214862615,
+          "backendFlag": 65860
+        },
+        "pluto": {
+          "siderealLongitudeDeg": 176.0312356712,
+          "siderealLatitudeDeg": 17.645552186,
+          "siderealSpeedDegPerDay": -0.0235347158,
+          "backendFlag": 65860
+        }
+      }
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "ayanamsha": "Lahiri",
+      "planets": {
+        "uranus": {
+          "siderealLongitudeDeg": 290.9560006798,
+          "siderealLatitudeDeg": -0.6583328776,
+          "siderealSpeedDegPerDay": 0.0503033821,
+          "backendFlag": 65860
+        },
+        "neptune": {
+          "siderealLongitudeDeg": 279.3397587376,
+          "siderealLatitudeDeg": 0.2349911828,
+          "siderealSpeedDegPerDay": 0.035529893,
+          "backendFlag": 65860
+        },
+        "pluto": {
+          "siderealLongitudeDeg": 227.6014863607,
+          "siderealLatitudeDeg": 10.8552024616,
+          "siderealSpeedDegPerDay": 0.0351130311,
+          "backendFlag": 65860
+        }
+      }
+    },
+    {
+      "utc": "2010-07-14T05:30:00Z",
+      "ayanamsha": "Lahiri",
+      "planets": {
+        "uranus": {
+          "siderealLongitudeDeg": 336.5533310673,
+          "siderealLatitudeDeg": -0.7647356414,
+          "siderealSpeedDegPerDay": -0.0068792516,
+          "backendFlag": 65860
+        },
+        "neptune": {
+          "siderealLongitudeDeg": 304.2181710954,
+          "siderealLatitudeDeg": -0.4758817002,
+          "siderealSpeedDegPerDay": -0.0205126265,
+          "backendFlag": 65860
+        },
+        "pluto": {
+          "siderealLongitudeDeg": 249.6387922686,
+          "siderealLatitudeDeg": 5.084981645,
+          "siderealSpeedDegPerDay": -0.0240775627,
+          "backendFlag": 65860
+        }
+      }
+    },
+    {
+      "utc": "2026-11-17T12:30:00Z",
+      "ayanamsha": "Lahiri",
+      "planets": {
+        "uranus": {
+          "siderealLongitudeDeg": 39.7925892173,
+          "siderealLatitudeDeg": -0.14931139,
+          "siderealSpeedDegPerDay": -0.0414016277,
+          "backendFlag": 65860
+        },
+        "neptune": {
+          "siderealLongitudeDeg": 337.5587169217,
+          "siderealLatitudeDeg": -1.4065964248,
+          "siderealSpeedDegPerDay": -0.0138705227,
+          "backendFlag": 65860
+        },
+        "pluto": {
+          "siderealLongitudeDeg": 279.0816256388,
+          "siderealLatitudeDeg": -4.2620060459,
+          "siderealSpeedDegPerDay": 0.0150798799,
+          "backendFlag": 65860
+        }
+      }
+    }
+  ],
+  "appRuntimeCrosscheckStatus": "PENDING_DEPENDENCIES"
+}

@@ -1,0 +1,99 @@
+name: JGB Stage 2 - Source, Swiss, Android verification
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  source-swiss-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Clean lockfile installation
+        run: npm ci
+      - name: Confirm exclusive Kundli/Milan export UI
+        run: npm run verify:exclusive-export-ui
+      - name: Obtain all 9 official open-licensed font assets at build time
+        run: npm run prepare:fonts
+      - name: Strict offline font preflight
+        run: npm run verify:fonts:all
+      - name: Phase394 strict build prerequisite evidence (Node, lock, dependencies, fonts)
+        run: node scripts/phase394-build-gate.mjs --probe
+      - name: Full TypeScript typecheck
+        run: npm run lint
+      # Some TS/TSX tests read dist/ and the copied Android WebView assets.
+      # On a clean checkout both outputs must be created BEFORE the full suite.
+      - name: React production build
+        run: npm run build
+      - name: Synchronize fresh web build into Android assets
+        run: npm run android:sync
+      - name: Strict generated web and Android asset validation
+        run: npm run test:release-artifacts
+      - name: Complete TS, TSX and MJS regression suite
+        run: npm test
+      - name: Phase407 real observed BTR varga boundary integration gate
+        run: npm run verify:phase407:btr-boundaries
+      - name: Phase408 actual BTR ascendant versus independent Swiss numeric gate
+        run: npm run verify:phase408:btr-swiss
+      - name: Phase409 BTR 3 ayanamshas actual Swiss runner
+        run: npm run verify:phase409:btr-ayanamsha
+      - name: Phase406 real BTR boundary-refinement integration gate
+        run: npm run verify:phase406:btr-refinement
+      - name: Phalit removal integrity check
+        run: npm run verify:falit-removed
+      - name: Actual production calculation against independent Swiss fixtures
+        run: npm run verify:stage2-app-swiss
+      - name: Archive actual Swiss results and built assets
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jgb-stage2-web-and-swiss-evidence
+          if-no-files-found: warn
+          path: |
+            validation/PHASE394_BUILD_EVIDENCE.json
+            validation/STAGE2_APP_132_ACTUAL_OUTPUT.json
+            validation/STAGE2_APP_SWISS_COMPARISON_REPORT.json
+            validation/PHASE408_BTR_SWISS_ACTUAL_RUNTIME_REPORT.json
+            dist/
+  android-debug:
+    runs-on: ubuntu-24.04
+    needs: source-swiss-build
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android API 36 and build tools
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+      - run: npm ci
+      - run: npm run prepare:fonts
+      - run: npm run verify:fonts:all
+      - run: npm run build
+      - run: npm run android:apk:check
+      - run: npm run android:sync
+      - run: npm run verify:android-fonts
+      - name: Verify generated web and synchronized Android assets (strict)
+        run: npm run test:release-artifacts
+      - name: Compile Android debug APK
+        run: cd android && ./gradlew :app:assembleDebug --no-daemon
+      - name: Phase296 verify bundle freshness and all release prerequisites
+        run: npm run verify:release-phase296
+      - name: Upload debug APK for human device testing (not release approved)
+        uses: actions/upload-artifact@v4
+        with:
+          name: jgb-unverified-device-test-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

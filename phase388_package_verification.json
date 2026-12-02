@@ -1,0 +1,49 @@
+{
+  "base": "Phase387",
+  "phase": "Phase388",
+  "version": "1.46.68",
+  "nodeVersionAvailable": "22.16.0",
+  "requiredNode": ">=24.12.0",
+  "validation": {
+    "syntax": "pass",
+    "isolated_dasha_cases": 5,
+    "isolated_vashya_cases": 9,
+    "isolated_cache_variants": 8,
+    "full_build": "not_run",
+    "apk": "not_run"
+  },
+  "files": {
+    "src/utils/kundliShareUtils.ts": {
+      "size": 33775,
+      "sha256": "42cc3d9cebb669360850245afd05265d35105e60ec3a8e61f4ef1f2b7d4f5c6e"
+    },
+    "src/engine/btrEngine.ts": {
+      "size": 67539,
+      "sha256": "0261b0e08bf15b10c6486403c4ecbd55e876d2d4694e3bff57cf68b9b9f977b2"
+    },
+    "src/engine/workerClient.ts": {
+      "size": 9309,
+      "sha256": "484a73d070ab50a7c9088e4da3a2c4de6614a9691ce437d34863dedb716bcc7d"
+    },
+    "src/components/BTRViewer.tsx": {
+      "size": 35509,
+      "sha256": "cf681d331f51ed544f4d427cfc2838437e1745ca80058b2514ce1f34282dd368"
+    },
+    "src/tests/phase388ShareBtrRegression.test.ts": {
+      "size": 3770,
+      "sha256": "947689c8bea71ffe063cfb82ca3ef21952d60775e0373c26fdfe66a86554f962"
+    },
+    "package.json": {
+      "size": 19665,
+      "sha256": "ddbbf69d47f2ddc0b00340962acd6379d0272815a67f18d4f786b0a52e30a6e8"
+    },
+    "package-lock.json": {
+      "size": 285730,
+      "sha256": "e56870100f28a59ff0b63fa8f615ccf0655495ec1c917b355834b9b1375f40ec"
+    },
+    "PHASE388_VASHYA_CURRENT_DASHA_BTR_REPAIR_HI.md": {
+      "size": 7100,
+      "sha256": "83538547d0f84b119c1bd4127cf95fa2c89b1943f10af1155706df0b5a3d04f0"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "Isolated browser CSS/ResizeObserver QA; full application and Android APK NOT verified",
+  "tested_sizes": [
+    320,
+    360,
+    390,
+    412,
+    768
+  ],
+  "text_scales": [
+    100,
+    150
+  ],
+  "nav_rows": [
+    {
+      "viewport": 320,
+      "scale": 1,
+      "navHeight": 82.375,
+      "cssVar": 83,
+      "mainPadding": 99,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 320,
+      "scale": 1.5,
+      "navHeight": 98.59375,
+      "cssVar": 99,
+      "mainPadding": 115,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 360,
+      "scale": 1,
+      "navHeight": 77,
+      "cssVar": 77,
+      "mainPadding": 93,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 360,
+      "scale": 1.5,
+      "navHeight": 98.59375,
+      "cssVar": 99,
+      "mainPadding": 115,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 390,
+      "scale": 1,
+      "navHeight": 77,
+      "cssVar": 77,
+      "mainPadding": 93,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 390,
+      "scale": 1.5,
+      "navHeight": 98.59375,
+      "cssVar": 99,
+      "mainPadding": 115,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 412,
+      "scale": 1,
+      "navHeight": 77,
+      "cssVar": 77,
+      "mainPadding": 93,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 412,
+      "scale": 1.5,
+      "navHeight": 98.59375,
+      "cssVar": 99,
+      "mainPadding": 115,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 768,
+      "scale": 1,
+      "navHeight": 77,
+      "cssVar": 77,
+      "mainPadding": 93,
+      "pageOverflow": false
+    },
+    {
+      "viewport": 768,
+      "scale": 1.5,
+      "navHeight": 77,
+      "cssVar": 77,
+      "mainPadding": 93,
+      "pageOverflow": false
+    }
+  ],
+  "theme_palettes_tested": [
+    "classic",
+    "royal",
+    "indigo",
+    "rose"
+  ],
+  "status": "PASS"
+}

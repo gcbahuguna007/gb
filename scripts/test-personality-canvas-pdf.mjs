@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {renderPersonalityCanvasPdf} from '../src/engine/personalityCanvasPdf.ts';
+const jpeg='data:image/jpeg;base64,/9j/2Q==';
+const context={fillRect(){},fillText(){},measureText(s){return {width:s.length*12};},set font(v){},set fillStyle(v){}};
+globalThis.document={fonts:{ready:Promise.resolve()},createElement(type){assert.equal(type,'canvas');return {width:0,height:0,getContext(k){assert.equal(k,'2d');return context;},toDataURL(){return jpeg;}}}};
+const result=await renderPersonalityCanvasPdf({title:'हिंदी रिपोर्ट',lines:Array.from({length:120},(_,i)=>`प्रमाण ${i} मंगल गुरु दशा गोचर — ${'ज्योतिष '.repeat(30)}`)});
+const text=new TextDecoder('latin1').decode(result);
+assert.ok(text.startsWith('%PDF-1.4'));
+assert.ok(text.includes('/Type /Pages /Count '));
+assert.ok(text.includes('/Subtype /Image'));
+assert.ok(text.endsWith('%%EOF'));
+const count=Number(text.match(/\/Type \/Pages \/Count (\d+)/)?.[1]);assert.ok(count>1);
+assert.equal((text.match(/\/Type \/Page \/Parent/g)||[]).length,count);
+console.log(`PASS: independent PDF bytes, JPEG XObjects, valid page references, ${count} pages, Hindi canvas input`);

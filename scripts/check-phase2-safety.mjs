@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const root=new URL('../src/engine/',import.meta.url);
+const read=n=>readFileSync(new URL(n,root),'utf8');
+const adapter=read('backupStorageAdapter.ts'),backup=read('secureBackupEngine.ts'),bnn=read('bnnAdvancedEngine.ts');
+assert.match(adapter,/FORBIDDEN_KEY/);
+assert.match(adapter,/restoreLocalBackupAtomically/);
+assert.match(adapter,/changed\.reverse\(\)/);
+assert.match(backup,/AES-GCM/);
+assert.match(backup,/PBKDF2/);
+assert.match(bnn,/longitude|Longitude|देशांतर/);
+console.log('PASS: backup allowlist, secret exclusions, rollback code, authenticated encryption, BNN validation present');
+console.log('NOTE: Static checks only; no TypeScript/Android or device execution.');

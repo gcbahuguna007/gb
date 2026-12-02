@@ -1,0 +1,19 @@
+{
+  "phase": 352,
+  "scope": "Mirror placement + household object inventory",
+  "test_results": {
+    "node_mjs": 1249,
+    "failed": 0,
+    "isolated_mirror_legacy_tests": 32,
+    "engine_typescript": {
+      "typescript_version": "5.8.3",
+      "strict_noEmit": true
+    },
+    "tsx_transpile_syntax": true
+  },
+  "limitations": [
+    "Full TypeScript 7 project lint not run: dependencies absent",
+    "Android Debug APK not built",
+    "Modern Vastu sources do not constitute verified ancient scripture"
+  ]
+}

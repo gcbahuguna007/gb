@@ -1,0 +1,31 @@
+{
+  "phase": "346-351",
+  "base": "JGB Phase345 source",
+  "files_total": 2406,
+  "original_files_changed": [
+    "src/components/VastuHouseSurveyView.tsx",
+    "src/engine/vastuHouseSurveyEngine.ts"
+  ],
+  "new_files": [
+    "BUILD_JGB_ANDROID_PHASE351_WINDOWS.cmd",
+    "CHECK_JGB_PRO_VASTU_PHASE351_WINDOWS.cmd",
+    "PHASE346_TO_351_PRO_VASTU_VERIFICATION_HI.md",
+    "START_HERE_PHASE346_TO_351_HINDI.md",
+    "src/engine/vastuProfessionalSurveyEngine.ts",
+    "src/engine/vastuSurveyGeometry.ts",
+    "src/tests/phase346351ProfessionalVastu.test.mjs"
+  ],
+  "original_files_removed": [],
+  "available_mjs_tests": {
+    "pass": 1240,
+    "fail": 0
+  },
+  "isolated_typescript_engine": "PASS",
+  "tsx_parser_diagnostics": 0,
+  "source_gate": "PASS",
+  "full_typescript7": "NOT VERIFIED",
+  "android_gradle_apk": "NOT BUILT",
+  "location_options": 37,
+  "checklist_items": 14,
+  "traditional_rules": "Original 7 existing categories remain unchanged; additional rules require entered source and explicit approval"
+}

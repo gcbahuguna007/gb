@@ -1,0 +1,320 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core Primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        request.auth.token.email == 'Gcbahuguna007@gmail.com'
+      );
+    }
+
+    function isParentUserValid(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)) &&
+        get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+    }
+
+    // Validation Blueprint 1: UserProfilePublic
+    function isValidUserProfilePublic(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'brandingTitle',
+          'specialization',
+          'locationName',
+          'photoUrl',
+          'customizationJson',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'brandingTitle',
+          'specialization',
+          'locationName',
+          'photoUrl',
+          'customizationJson',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid is string && data.uid == userId && data.uid == request.auth.uid && isValidId(data.uid) &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120 &&
+        data.brandingTitle is string && data.brandingTitle.size() <= 160 &&
+        data.specialization is string && data.specialization.size() <= 200 &&
+        data.locationName is string && data.locationName.size() <= 160 &&
+        data.photoUrl is string && data.photoUrl.size() <= 1024 &&
+        data.customizationJson is string && data.customizationJson.size() <= 20000 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint 2: UserPrivateInfo (PII Isolated Collection)
+    function isValidUserPrivateInfo(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'email',
+          'phone',
+          'whatsapp',
+          'address',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'email',
+          'phone',
+          'whatsapp',
+          'address',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid is string && data.uid == userId && data.uid == request.auth.uid && isValidId(data.uid) &&
+        data.email is string && data.email.size() <= 254 &&
+        data.phone is string && data.phone.size() <= 40 &&
+        data.whatsapp is string && data.whatsapp.size() <= 40 &&
+        data.address is string && data.address.size() <= 300 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint 3: CloudKundliRecord
+    function isValidCloudKundliRecord(data, userId, kundliId) {
+      return data.keys().hasAll([
+          'id',
+          'ownerUid',
+          'personName',
+          'birthDate',
+          'birthTime',
+          'cityName',
+          'stateName',
+          'countryName',
+          'latitude',
+          'longitude',
+          'timezoneId',
+          'timezoneOffset',
+          'ayanamsha',
+          'houseSystem',
+          'nodeType',
+          'notes',
+          'clientUpdatedAt',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id',
+          'ownerUid',
+          'personName',
+          'gender',
+          'birthDate',
+          'birthTime',
+          'cityName',
+          'stateName',
+          'countryName',
+          'latitude',
+          'longitude',
+          'timezoneId',
+          'timezoneOffset',
+          'ayanamsha',
+          'houseSystem',
+          'nodeType',
+          'notes',
+          'clientUpdatedAt',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.id is string && data.id == kundliId && isValidId(data.id) &&
+        data.ownerUid is string && data.ownerUid == userId && data.ownerUid == request.auth.uid && isValidId(data.ownerUid) &&
+        data.personName is string && data.personName.size() >= 1 && data.personName.size() <= 120 &&
+        (!data.keys().hasAny(['gender']) ||
+          (data.gender is string &&
+            (data.gender == 'पुरुष' || data.gender == 'स्त्री' || data.gender == 'अन्य'))) &&
+        data.birthDate is string && data.birthDate.size() >= 8 && data.birthDate.size() <= 20 &&
+        data.birthTime is string && data.birthTime.size() >= 4 && data.birthTime.size() <= 16 &&
+        data.cityName is string && data.cityName.size() >= 1 && data.cityName.size() <= 160 &&
+        data.stateName is string && data.stateName.size() <= 120 &&
+        data.countryName is string && data.countryName.size() <= 120 &&
+        data.latitude is number && data.latitude >= -90 && data.latitude <= 90 &&
+        data.longitude is number && data.longitude >= -180 && data.longitude <= 180 &&
+        data.timezoneId is string && data.timezoneId.size() >= 1 && data.timezoneId.size() <= 80 &&
+        data.timezoneOffset is number && data.timezoneOffset >= -14 && data.timezoneOffset <= 14 &&
+        data.ayanamsha is string && data.ayanamsha.size() <= 20 && (data.ayanamsha == 'Lahiri' || data.ayanamsha == 'Raman' || data.ayanamsha == 'KP') &&
+        data.houseSystem is string && data.houseSystem.size() <= 20 && (data.houseSystem == 'WholeSign' || data.houseSystem == 'Placidus' || data.houseSystem == 'Equal') &&
+        data.nodeType is string && data.nodeType.size() <= 20 && (data.nodeType == 'Mean' || data.nodeType == 'True') &&
+        data.notes is string && data.notes.size() <= 2000 &&
+        data.clientUpdatedAt is string && data.clientUpdatedAt.size() <= 64 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // A deletion marker must not retain the customer's birth data or notes.
+    function isValidCloudKundliTombstone(data, userId, kundliId) {
+      return data.keys().hasAll([
+          'id', 'ownerUid', 'createdAt', 'updatedAt', 'deletedAt', 'deletedDigest'
+        ]) && data.keys().hasOnly([
+          'id', 'ownerUid', 'createdAt', 'updatedAt', 'deletedAt', 'deletedDigest'
+        ]) &&
+        data.id == kundliId && isValidId(data.id) &&
+        data.ownerUid == userId && data.ownerUid == request.auth.uid &&
+        isValidId(data.ownerUid) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp &&
+        data.deletedAt is timestamp &&
+        data.deletedDigest is string &&
+        data.deletedDigest.matches('^[a-f0-9]{64}$');
+    }
+
+    // Collection 1: /users/{userId}
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if false;
+
+      allow create: if isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfilePublic(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser() &&
+        isValidId(userId) &&
+        isValidUserProfilePublic(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          isAdmin() ||
+          (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName',
+            'brandingTitle',
+            'specialization',
+            'locationName',
+            'photoUrl',
+            'customizationJson',
+            'updatedAt'
+          ]))
+        );
+
+      allow delete: if isVerifiedUser() && isValidId(userId) && (isOwner(userId) || isAdmin());
+
+      // Subcollection 1A: /users/{userId}/private/{docId} (PII Split Collection)
+      match /private/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && (isOwner(userId) || isAdmin());
+        allow list: if false;
+
+        allow create: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(docId) &&
+          isOwner(userId) &&
+          isValidUserPrivateInfo(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          isParentUserValid(userId);
+
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(docId) &&
+          isValidUserPrivateInfo(incoming(), userId) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          isParentUserValid(userId) && (
+            isAdmin() ||
+            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly([
+              'email',
+              'phone',
+              'whatsapp',
+              'address',
+              'updatedAt'
+            ]))
+          );
+
+        allow delete: if isVerifiedUser() && isValidId(userId) && isValidId(docId) && (isOwner(userId) || isAdmin());
+      }
+
+      // Subcollection 1B: /users/{userId}/kundlis/{kundliId} (Multi-Device Synced Kundlis)
+      match /kundlis/{kundliId} {
+        allow get: if isValidId(userId) && isValidId(kundliId) && (
+          (isOwner(userId) && existing().ownerUid == request.auth.uid) ||
+          isAdmin()
+        );
+
+        allow list: if isVerifiedUser() &&
+          isOwner(userId) &&
+          existing().ownerUid == request.auth.uid;
+
+        allow create: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(kundliId) &&
+          isOwner(userId) &&
+          (isValidCloudKundliRecord(incoming(), userId, kundliId) &&
+            !incoming().keys().hasAny(['deletedAt']) ||
+           // Offline delete queued before any cloud create: use a permanent
+           // marker, not an empty document that stale devices can resurrect.
+           (isValidCloudKundliTombstone(incoming(), userId, kundliId) &&
+            incoming().deletedAt == request.time)) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          isParentUserValid(userId);
+
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) && isValidId(kundliId) &&
+          isOwner(userId) &&
+          existing().id == kundliId && existing().ownerUid == userId &&
+          !existing().keys().hasAny(['deletedAt']) &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          isParentUserValid(userId) && (
+            // Normal edits never add arbitrary fields.
+            (isValidCloudKundliRecord(incoming(), userId, kundliId) &&
+              incoming().id == existing().id &&
+              incoming().ownerUid == existing().ownerUid &&
+              // Older clients must not strip a gender value already uploaded.
+              (!existing().keys().hasAny(['gender']) || incoming().keys().hasAny(['gender'])) &&
+              incoming().diff(existing()).affectedKeys().hasOnly([
+                'personName', 'gender', 'birthDate', 'birthTime', 'cityName',
+                'stateName', 'countryName', 'latitude', 'longitude',
+                'timezoneId', 'timezoneOffset', 'ayanamsha',
+                'houseSystem', 'nodeType', 'notes', 'clientUpdatedAt', 'updatedAt'
+              ])) ||
+            // One-way removal replaces all PII with a minimal tombstone.
+            (isValidCloudKundliTombstone(incoming(), userId, kundliId) &&
+              incoming().deletedAt == request.time)
+          );
+
+        // Permanent deletion markers prevent stale offline clients recreating IDs.
+        // Legacy hard-delete requests fail until clients are upgraded.
+        allow delete: if false;
+      }
+    }
+  }
+}

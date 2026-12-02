@@ -1,0 +1,19 @@
+{
+  "format": "jgb-stage2-app-swiss-run-status-v1",
+  "version": "1.46.34",
+  "independentReferenceCasesAvailable": 132,
+  "independentReferenceChecksPassed": 132,
+  "actualAppChartsExported": 0,
+  "actualAppReferenceValuesCompared": 0,
+  "comparisonStatus": "BLOCKED_DEPENDENCIES_UNAVAILABLE",
+  "blockers": [
+    "npm ci --offline: yauzl-2.10.0.tgz not cached",
+    "npm registry DNS: EAI_AGAIN",
+    "Node installed 22.16.0 vs required >=24.12.0",
+    "tsx module absent: actual app chart exporter not executable",
+    "TypeScript vite/client absent",
+    "Android SDK API36 absent"
+  ],
+  "countAsAppValidation": false,
+  "note": "Ten synthetic comparator tests prove comparison safety only, not actual chart calculation accuracy. Do not mark JGB-031 complete."
+}

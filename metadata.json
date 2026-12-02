@@ -1,0 +1,6 @@
+{
+  "name": "Jyotishacharya Ganesh Bahuguna | ज्योतिषाचार्य गणेश बहुगुणा",
+  "description": "100% ऑफ़लाइन वैदिक कुंडली, पंचांग, मिलान, मुहूर्त, केपी, जैमिनी, नाड़ी एवं PDF मुद्रण प्रणाली",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

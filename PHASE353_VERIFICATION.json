@@ -1,0 +1,40 @@
+{
+  "phase": 353,
+  "parent_archive": "JGB_Phase352_Mirror_Vastu_Full_Source.zip",
+  "scope": "Measured 64/81 True North grid, 32 wall-measured entrances, geometric center, plot roads/slope, printable report",
+  "parent_file_count": 2413,
+  "modified_existing_files": [
+    "src/components/VastuHouseSurveyView.tsx",
+    "src/engine/vastuHouseSurveyEngine.ts"
+  ],
+  "new_files_before_verification_manifest": [
+    "BUILD_JGB_ANDROID_PHASE353_WINDOWS.cmd",
+    "CHECK_JGB_PHASE353_VASTU_WINDOWS.cmd",
+    "PHASE353_VASTU_MANDALA_GUIDE_HI.md",
+    "src/engine/vastuMandala353Engine.ts",
+    "src/tests/phase353MandalaMeasuredDoor.test.mjs"
+  ],
+  "verification": {
+    "node_mjs_all_tests_pass": 1265,
+    "node_mjs_all_tests_fail": 0,
+    "old_vastu_plus_phase353_tests_pass": 48,
+    "strict_typescript_5_8_3_new_engines": "PASS",
+    "tsx_transpile_syntax_errors": 0,
+    "phase340_source_gate": "PASS",
+    "full_project_npm_lint": "NOT RUN HERE: project node_modules unavailable; Windows check now fails instead of false PASS",
+    "android_debug_apk": "NOT BUILT HERE: Windows Android toolchain unavailable",
+    "rechecked_all_mjs_tests": "PASS 1265/1265 (2026-11-16, freshly rerun)",
+    "rechecked_vastu_tests": "PASS 48/48",
+    "rechecked_new_engine_strict_typescript": "PASS (TypeScript 5.8.3, noEmit, strict)",
+    "rechecked_updated_tsx_and_engine_syntax": "PASS (0 syntax errors)",
+    "rechecked_phase340_source_gate": "PASS",
+    "rechecked_full_archive": "PASS (CRC, unique filenames, no missing base members)",
+    "rechecked_windows_checker": "FIXED: requires Node 24.12+, installs missing npm dependencies, fails closed on full npm lint failure"
+  },
+  "protected": [
+    "Old APA/KP/Jyotish astrology computational source files unchanged",
+    "Existing PDF Ganesha and watermark assets unchanged",
+    "User Vastu survey JSON/localStorage backwards compatible",
+    "Unapproved traditional vrata/Devata mappings not fabricated"
+  ]
+}

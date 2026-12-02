@@ -1,0 +1,1077 @@
+{
+  "source": "independent pyswisseph 2.10.03 houses_ex, SIDM_LAHIRI, true obliquity and GAST",
+  "appRuntimeMeasured": false,
+  "comparisonScope": "geometry + time input; astronomy-engine runtime not available in generation environment",
+  "caseCount": 12,
+  "sampleCount": 84,
+  "cases": [
+    {
+      "name": "delhi-modern",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "centreUtc": "2026-11-16T04:16:24Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-11-16T04:15:24Z",
+          "jdUt": 2461360.677361111,
+          "greenwichApparentSiderealTimeHours": 7.940620891665473,
+          "trueObliquityDegrees": 23.437827564303692,
+          "nutationLongitudeDegrees": 0.0023376041296593124,
+          "meanLahiriAyanamshaDegrees": 24.2325122436024,
+          "swissTropicalAscendantDegrees": 272.4345300458714,
+          "swissLahiriAscendantDegrees": 248.19968019813933
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-11-16T04:16:23Z",
+          "jdUt": 2461360.6780439815,
+          "greenwichApparentSiderealTimeHours": 7.957054652702562,
+          "trueObliquityDegrees": 23.437827568324852,
+          "nutationLongitudeDegrees": 0.002337609250479142,
+          "meanLahiriAyanamshaDegrees": 24.232512269721667,
+          "swissTropicalAscendantDegrees": 272.663482536824,
+          "swissLahiriAscendantDegrees": 248.42863265785186
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-11-16T04:16:24Z",
+          "jdUt": 2461360.6780555556,
+          "greenwichApparentSiderealTimeHours": 7.95733318949301,
+          "trueObliquityDegrees": 23.43782756839301,
+          "nutationLongitudeDegrees": 0.0023376093372286357,
+          "meanLahiriAyanamshaDegrees": 24.232512270164364,
+          "swissTropicalAscendantDegrees": 272.66736531399664,
+          "swissLahiriAscendantDegrees": 248.43251543449506
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-11-16T04:16:25Z",
+          "jdUt": 2461360.6780671296,
+          "greenwichApparentSiderealTimeHours": 7.95761172628346,
+          "trueObliquityDegrees": 23.437827568461174,
+          "nutationLongitudeDegrees": 0.0023376094239766707,
+          "meanLahiriAyanamshaDegrees": 24.23251227060706,
+          "swissTropicalAscendantDegrees": 272.6712481663089,
+          "swissLahiriAscendantDegrees": 248.43639828627784
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-11-16T04:16:41Z",
+          "jdUt": 2461360.6782523147,
+          "greenwichApparentSiderealTimeHours": 7.962068337561786,
+          "trueObliquityDegrees": 23.437827569551725,
+          "nutationLongitudeDegrees": 0.002337610811754513,
+          "meanLahiriAyanamshaDegrees": 24.23251227769026,
+          "swissTropicalAscendantDegrees": 272.73338434641545,
+          "swissLahiriAscendantDegrees": 248.49853445791342
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-11-16T04:16:42Z",
+          "jdUt": 2461360.6782638887,
+          "greenwichApparentSiderealTimeHours": 7.962346874352233,
+          "trueObliquityDegrees": 23.437827569619884,
+          "nutationLongitudeDegrees": 0.0023376108984777782,
+          "meanLahiriAyanamshaDegrees": 24.23251227813296,
+          "swissTropicalAscendantDegrees": 272.7372684777085,
+          "swissLahiriAscendantDegrees": 248.50241858867705
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-11-16T04:17:24Z",
+          "jdUt": 2461360.67875,
+          "greenwichApparentSiderealTimeHours": 7.974045487320228,
+          "trueObliquityDegrees": 23.437827572482732,
+          "nutationLongitudeDegrees": 0.0023376145395655685,
+          "meanLahiriAyanamshaDegrees": 24.232512296726327,
+          "swissTropicalAscendantDegrees": 272.90047108829316,
+          "swissLahiriAscendantDegrees": 248.66562117702728
+        }
+      ]
+    },
+    {
+      "name": "delhi-1900",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "centreUtc": "1900-01-15T02:05:46Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "1900-01-15T02:04:46Z",
+          "jdUt": 2415034.5866435184,
+          "greenwichApparentSiderealTimeHours": 9.684307345538153,
+          "trueObliquityDegrees": 23.451666446990235,
+          "nutationLongitudeDegrees": 0.00504240628059435,
+          "meanLahiriAyanamshaDegrees": 22.461069095149558,
+          "swissTropicalAscendantDegrees": 298.61302371215885,
+          "swissLahiriAscendantDegrees": 276.1469122107287
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "1900-01-15T02:05:45Z",
+          "jdUt": 2415034.587326389,
+          "greenwichApparentSiderealTimeHours": 9.700741107211545,
+          "trueObliquityDegrees": 23.451666453700422,
+          "nutationLongitudeDegrees": 0.0050424233481887225,
+          "meanLahiriAyanamshaDegrees": 22.461069121254262,
+          "swissTropicalAscendantDegrees": 298.8824292432678,
+          "swissLahiriAscendantDegrees": 276.41631769866535
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "1900-01-15T02:05:46Z",
+          "jdUt": 2415034.587337963,
+          "greenwichApparentSiderealTimeHours": 9.701019644107491,
+          "trueObliquityDegrees": 23.451666453814166,
+          "nutationLongitudeDegrees": 0.005042423637432323,
+          "meanLahiriAyanamshaDegrees": 22.46106912169671,
+          "swissTropicalAscendantDegrees": 298.8869997374371,
+          "swissLahiriAscendantDegrees": 276.420888192103
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "1900-01-15T02:05:47Z",
+          "jdUt": 2415034.587349537,
+          "greenwichApparentSiderealTimeHours": 9.70129818087926,
+          "trueObliquityDegrees": 23.45166645392791,
+          "nutationLongitudeDegrees": 0.005042423926674259,
+          "meanLahiriAyanamshaDegrees": 22.461069122139158,
+          "swissTropicalAscendantDegrees": 298.89157037384115,
+          "swissLahiriAscendantDegrees": 276.4254588277753
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "1900-01-15T02:06:03Z",
+          "jdUt": 2415034.5875347224,
+          "greenwichApparentSiderealTimeHours": 9.70575480350024,
+          "trueObliquityDegrees": 23.45166645574791,
+          "nutationLongitudeDegrees": 0.0050424285544177095,
+          "meanLahiriAyanamshaDegrees": 22.461069129218412,
+          "swissTropicalAscendantDegrees": 298.9647207478881,
+          "swissLahiriAscendantDegrees": 276.4986091901153
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "1900-01-15T02:06:04Z",
+          "jdUt": 2415034.5875462964,
+          "greenwichApparentSiderealTimeHours": 9.706033340272006,
+          "trueObliquityDegrees": 23.451666455861666,
+          "nutationLongitudeDegrees": 0.005042428843639556,
+          "meanLahiriAyanamshaDegrees": 22.461069129660867,
+          "swissTropicalAscendantDegrees": 298.96929383841325,
+          "swissLahiriAscendantDegrees": 276.50318227990874
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "1900-01-15T02:06:46Z",
+          "jdUt": 2415034.588032407,
+          "greenwichApparentSiderealTimeHours": 9.717731942676563,
+          "trueObliquityDegrees": 23.451666460639732,
+          "nutationLongitudeDegrees": 0.005042440989906267,
+          "meanLahiriAyanamshaDegrees": 22.461069148243862,
+          "swissTropicalAscendantDegrees": 299.1614951469539,
+          "swissLahiriAscendantDegrees": 276.6953835577201
+        }
+      ]
+    },
+    {
+      "name": "kathmandu",
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "centreUtc": "2026-05-20T03:31:28Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-05-20T03:30:28Z",
+          "jdUt": 2461180.646157407,
+          "greenwichApparentSiderealTimeHours": 19.361877982241257,
+          "trueObliquityDegrees": 23.43804243542793,
+          "nutationLongitudeDegrees": 0.0017622255604593385,
+          "meanLahiriAyanamshaDegrees": 24.225626196794565,
+          "swissTropicalAscendantDegrees": 115.45120876967565,
+          "swissLahiriAscendantDegrees": 91.22382034732063
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-05-20T03:31:27Z",
+          "jdUt": 2461180.6468402776,
+          "greenwichApparentSiderealTimeHours": 19.378311744944746,
+          "trueObliquityDegrees": 23.43804243837469,
+          "nutationLongitudeDegrees": 0.001762257925788666,
+          "meanLahiriAyanamshaDegrees": 24.225626222913775,
+          "swissTropicalAscendantDegrees": 115.66256832963637,
+          "swissLahiriAscendantDegrees": 91.4351798487968
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-05-20T03:31:28Z",
+          "jdUt": 2461180.646851852,
+          "greenwichApparentSiderealTimeHours": 19.378590292970358,
+          "trueObliquityDegrees": 23.438042438424667,
+          "nutationLongitudeDegrees": 0.0017622584743173693,
+          "meanLahiriAyanamshaDegrees": 24.225626223356528,
+          "swissTropicalAscendantDegrees": 115.66615046847839,
+          "swissLahiriAscendantDegrees": 91.43876198664755
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-05-20T03:31:29Z",
+          "jdUt": 2461180.646863426,
+          "greenwichApparentSiderealTimeHours": 19.378868829789052,
+          "trueObliquityDegrees": 23.43804243847464,
+          "nutationLongitudeDegrees": 0.0017622590228217776,
+          "meanLahiriAyanamshaDegrees": 24.225626223799168,
+          "swissTropicalAscendantDegrees": 115.66973245161216,
+          "swissLahiriAscendantDegrees": 91.44234396879017
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-05-20T03:31:45Z",
+          "jdUt": 2461180.647048611,
+          "greenwichApparentSiderealTimeHours": 19.38332544155031,
+          "trueObliquityDegrees": 23.43804243927437,
+          "nutationLongitudeDegrees": 0.0017622677986881587,
+          "meanLahiriAyanamshaDegrees": 24.22562623088237,
+          "swissTropicalAscendantDegrees": 115.72704290194065,
+          "swissLahiriAscendantDegrees": 91.4996544032596
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-05-20T03:31:46Z",
+          "jdUt": 2461180.647060185,
+          "greenwichApparentSiderealTimeHours": 19.38360397833796,
+          "trueObliquityDegrees": 23.438042439324363,
+          "nutationLongitudeDegrees": 0.001762268347161394,
+          "meanLahiriAyanamshaDegrees": 24.22562623132501,
+          "swissTropicalAscendantDegrees": 115.73062468855366,
+          "swissLahiriAscendantDegrees": 91.50323618888149
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-05-20T03:32:28Z",
+          "jdUt": 2461180.6475462965,
+          "greenwichApparentSiderealTimeHours": 19.395302592492133,
+          "trueObliquityDegrees": 23.438042441424855,
+          "nutationLongitudeDegrees": 0.0017622913814966644,
+          "meanLahiriAyanamshaDegrees": 24.225626249918434,
+          "swissTropicalAscendantDegrees": 115.88105031050559,
+          "swissLahiriAscendantDegrees": 91.65366176920566
+        }
+      ]
+    },
+    {
+      "name": "london-winter",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "centreUtc": "2026-01-08T08:55:57Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-01-08T08:54:57Z",
+          "jdUt": 2461048.8714930555,
+          "greenwichApparentSiderealTimeHours": 16.111041552988905,
+          "trueObliquityDegrees": 23.438206255700134,
+          "nutationLongitudeDegrees": 0.0017310722560712913,
+          "meanLahiriAyanamshaDegrees": 24.220585932747554,
+          "swissTropicalAscendantDegrees": 302.73840014260355,
+          "swissLahiriAscendantDegrees": 278.51608313759994
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-01-08T08:55:56Z",
+          "jdUt": 2461048.872175926,
+          "greenwichApparentSiderealTimeHours": 16.127475312983194,
+          "trueObliquityDegrees": 23.438206259450695,
+          "nutationLongitudeDegrees": 0.001731060328125961,
+          "meanLahiriAyanamshaDegrees": 24.220585958866707,
+          "swissTropicalAscendantDegrees": 303.10628293866176,
+          "swissLahiriAscendantDegrees": 278.88396591946696
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-01-08T08:55:57Z",
+          "jdUt": 2461048.8721875,
+          "greenwichApparentSiderealTimeHours": 16.12775384975597,
+          "trueObliquityDegrees": 23.43820625951424,
+          "nutationLongitudeDegrees": 0.001731060125944421,
+          "meanLahiriAyanamshaDegrees": 24.220585959309403,
+          "swissTropicalAscendantDegrees": 303.112535666788,
+          "swissLahiriAscendantDegrees": 278.89021864735264
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-01-08T08:55:58Z",
+          "jdUt": 2461048.872199074,
+          "greenwichApparentSiderealTimeHours": 16.128032386559788,
+          "trueObliquityDegrees": 23.43820625957778,
+          "nutationLongitudeDegrees": 0.0017310599237627168,
+          "meanLahiriAyanamshaDegrees": 24.220585959752157,
+          "swissTropicalAscendantDegrees": 303.11878897924663,
+          "swissLahiriAscendantDegrees": 278.8964719595707
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-01-08T08:56:14Z",
+          "jdUt": 2461048.8723842595,
+          "greenwichApparentSiderealTimeHours": 16.132489008762278,
+          "trueObliquityDegrees": 23.438206260594345,
+          "nutationLongitudeDegrees": 0.0017310566887647806,
+          "meanLahiriAyanamshaDegrees": 24.2205859668353,
+          "swissTropicalAscendantDegrees": 303.21892216732215,
+          "swissLahiriAscendantDegrees": 278.9966051437981
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-01-08T08:56:15Z",
+          "jdUt": 2461048.8723958335,
+          "greenwichApparentSiderealTimeHours": 16.132767545504013,
+          "trueObliquityDegrees": 23.43820626065787,
+          "nutationLongitudeDegrees": 0.0017310564865750577,
+          "meanLahiriAyanamshaDegrees": 24.220585967277998,
+          "swissTropicalAscendantDegrees": 303.225185412374,
+          "swissLahiriAscendantDegrees": 279.00286838860944
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-01-08T08:56:57Z",
+          "jdUt": 2461048.8728819443,
+          "greenwichApparentSiderealTimeHours": 16.144466146522934,
+          "trueObliquityDegrees": 23.438206263325267,
+          "nutationLongitudeDegrees": 0.001731047994143081,
+          "meanLahiriAyanamshaDegrees": 24.220585985871253,
+          "swissTropicalAscendantDegrees": 303.4887722965568,
+          "swissLahiriAscendantDegrees": 279.2664552626914
+        }
+      ]
+    },
+    {
+      "name": "london-summer",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "centreUtc": "2026-07-08T08:56:52Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-07-08T08:55:52Z",
+          "jdUt": 2461229.87212963,
+          "greenwichApparentSiderealTimeHours": 4.019873461254917,
+          "trueObliquityDegrees": 23.437966073484084,
+          "nutationLongitudeDegrees": 0.0022875983077641306,
+          "meanLahiriAyanamshaDegrees": 24.22750904862761,
+          "swissTropicalAscendantDegrees": 159.00411326109815,
+          "swissLahiriAscendantDegrees": 134.77431661416279
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-07-08T08:56:51Z",
+          "jdUt": 2461229.8728125,
+          "greenwichApparentSiderealTimeHours": 4.036307221615703,
+          "trueObliquityDegrees": 23.437966065777413,
+          "nutationLongitudeDegrees": 0.002287592879055144,
+          "meanLahiriAyanamshaDegrees": 24.22750907474682,
+          "swissTropicalAscendantDegrees": 159.17696448434077,
+          "swissLahiriAscendantDegrees": 134.9471678167149
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-07-08T08:56:52Z",
+          "jdUt": 2461229.8728240742,
+          "greenwichApparentSiderealTimeHours": 4.036585758426267,
+          "trueObliquityDegrees": 23.437966065646776,
+          "nutationLongitudeDegrees": 0.0022875927870973085,
+          "meanLahiriAyanamshaDegrees": 24.227509075189516,
+          "swissTropicalAscendantDegrees": 159.17989426617171,
+          "swissLahiriAscendantDegrees": 134.9500975981951
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-07-08T08:56:53Z",
+          "jdUt": 2461229.8728356482,
+          "greenwichApparentSiderealTimeHours": 4.0368642952057865,
+          "trueObliquityDegrees": 23.437966065516132,
+          "nutationLongitudeDegrees": 0.0022875926951413054,
+          "meanLahiriAyanamshaDegrees": 24.22750907563227,
+          "swissTropicalAscendantDegrees": 159.182824051539,
+          "swissLahiriAscendantDegrees": 134.95302738321158
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-07-08T08:57:09Z",
+          "jdUt": 2461229.8730208334,
+          "greenwichApparentSiderealTimeHours": 4.041320906278209,
+          "trueObliquityDegrees": 23.43796606342574,
+          "nutationLongitudeDegrees": 0.0022875912240836105,
+          "meanLahiriAyanamshaDegrees": 24.227509082715414,
+          "swissTropicalAscendantDegrees": 159.2297013805213,
+          "swissLahiriAscendantDegrees": 134.99990470658182
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-07-08T08:57:10Z",
+          "jdUt": 2461229.8730324074,
+          "greenwichApparentSiderealTimeHours": 4.041599443088774,
+          "trueObliquityDegrees": 23.437966063295086,
+          "nutationLongitudeDegrees": 0.00228759113215826,
+          "meanLahiriAyanamshaDegrees": 24.22750908315811,
+          "swissTropicalAscendantDegrees": 159.23263123188977,
+          "swissLahiriAscendantDegrees": 135.0028345575995
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-07-08T08:57:52Z",
+          "jdUt": 2461229.8735185186,
+          "greenwichApparentSiderealTimeHours": 4.053298055535924,
+          "trueObliquityDegrees": 23.437966057806925,
+          "nutationLongitudeDegrees": 0.0022875872728892414,
+          "meanLahiriAyanamshaDegrees": 24.22750910175148,
+          "swissTropicalAscendantDegrees": 159.35568917693112,
+          "swissLahiriAscendantDegrees": 135.12589248790675
+        }
+      ]
+    },
+    {
+      "name": "newyork-winter",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "centreUtc": "2026-01-08T14:55:39Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-01-08T14:54:39Z",
+          "jdUt": 2461049.1212847224,
+          "greenwichApparentSiderealTimeHours": 22.122455051954848,
+          "trueObliquityDegrees": 23.43820743032045,
+          "nutationLongitudeDegrees": 0.001726618367293721,
+          "meanLahiriAyanamshaDegrees": 24.220595487049764,
+          "swissTropicalAscendantDegrees": 339.18830667468274,
+          "swissLahiriAscendantDegrees": 314.9659845692657
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-01-08T14:55:38Z",
+          "jdUt": 2461049.1219675927,
+          "greenwichApparentSiderealTimeHours": 22.138888811921625,
+          "trueObliquityDegrees": 23.43820743299188,
+          "nutationLongitudeDegrees": 0.0017266059895736689,
+          "meanLahiriAyanamshaDegrees": 24.220595513168917,
+          "swissTropicalAscendantDegrees": 339.5968857808091,
+          "swissLahiriAscendantDegrees": 315.3745636616506
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-01-08T14:55:39Z",
+          "jdUt": 2461049.1219791668,
+          "greenwichApparentSiderealTimeHours": 22.139167348693938,
+          "trueObliquityDegrees": 23.438207433037135,
+          "nutationLongitudeDegrees": 0.0017266057797754376,
+          "meanLahiriAyanamshaDegrees": 24.220595513611613,
+          "swissTropicalAscendantDegrees": 339.6038173690561,
+          "swissLahiriAscendantDegrees": 315.38149524966474
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-01-08T14:55:40Z",
+          "jdUt": 2461049.1219907408,
+          "greenwichApparentSiderealTimeHours": 22.13944588546625,
+          "trueObliquityDegrees": 23.438207433082386,
+          "nutationLongitudeDegrees": 0.0017266055699771974,
+          "meanLahiriAyanamshaDegrees": 24.22059551405431,
+          "swissTropicalAscendantDegrees": 339.61074917472257,
+          "swissLahiriAscendantDegrees": 315.3884270550983
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-01-08T14:55:56Z",
+          "jdUt": 2461049.122175926,
+          "greenwichApparentSiderealTimeHours": 22.143902496454373,
+          "trueObliquityDegrees": 23.438207433806312,
+          "nutationLongitudeDegrees": 0.0017266022131556167,
+          "meanLahiriAyanamshaDegrees": 24.220595521137454,
+          "swissTropicalAscendantDegrees": 339.72168815202656,
+          "swissLahiriAscendantDegrees": 315.4993660286759
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-01-08T14:55:57Z",
+          "jdUt": 2461049.1221875,
+          "greenwichApparentSiderealTimeHours": 22.144181033226683,
+          "trueObliquityDegrees": 23.43820743385155,
+          "nutationLongitudeDegrees": 0.001726602003353102,
+          "meanLahiriAyanamshaDegrees": 24.22059552158015,
+          "swissTropicalAscendantDegrees": 339.72862364522774,
+          "swissLahiriAscendantDegrees": 315.5063015216442
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-01-08T14:56:39Z",
+          "jdUt": 2461049.122673611,
+          "greenwichApparentSiderealTimeHours": 22.155879645432975,
+          "trueObliquityDegrees": 23.438207435750794,
+          "nutationLongitudeDegrees": 0.0017265931913849576,
+          "meanLahiriAyanamshaDegrees": 24.220595540173463,
+          "swissTropicalAscendantDegrees": 340.02011076279337,
+          "swissLahiriAscendantDegrees": 315.7977886294285
+        }
+      ]
+    },
+    {
+      "name": "newyork-summer",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "centreUtc": "2026-07-08T14:55:07Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-07-08T14:54:07Z",
+          "jdUt": 2461230.1209143517,
+          "greenwichApparentSiderealTimeHours": 10.007054290936303,
+          "trueObliquityDegrees": 23.43796310893477,
+          "nutationLongitudeDegrees": 0.0022860512117612395,
+          "meanLahiriAyanamshaDegrees": 24.227518564435854,
+          "swissTropicalAscendantDegrees": 168.9740591562543,
+          "swissLahiriAscendantDegrees": 144.74425454060668
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-07-08T14:55:06Z",
+          "jdUt": 2461230.121597222,
+          "greenwichApparentSiderealTimeHours": 10.023488051476052,
+          "trueObliquityDegrees": 23.437963100382248,
+          "nutationLongitudeDegrees": 0.002286048201370304,
+          "meanLahiriAyanamshaDegrees": 24.227518590555007,
+          "swissTropicalAscendantDegrees": 169.1693246489622,
+          "swissLahiriAscendantDegrees": 144.93952001020583
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-07-08T14:55:07Z",
+          "jdUt": 2461230.121608796,
+          "greenwichApparentSiderealTimeHours": 10.023766588258077,
+          "trueObliquityDegrees": 23.43796310023727,
+          "nutationLongitudeDegrees": 0.002286048150407583,
+          "meanLahiriAyanamshaDegrees": 24.227518590997704,
+          "swissTropicalAscendantDegrees": 169.17263433672161,
+          "swissLahiriAscendantDegrees": 144.9428296975735
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-07-08T14:55:08Z",
+          "jdUt": 2461230.1216203705,
+          "greenwichApparentSiderealTimeHours": 10.024045136247018,
+          "trueObliquityDegrees": 23.437963100092283,
+          "nutationLongitudeDegrees": 0.002286048099444617,
+          "meanLahiriAyanamshaDegrees": 24.2275185914404,
+          "swissTropicalAscendantDegrees": 169.1759441616701,
+          "swissLahiriAscendantDegrees": 144.94613952213024
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-07-08T14:55:24Z",
+          "jdUt": 2461230.1218055557,
+          "greenwichApparentSiderealTimeHours": 10.028501747421654,
+          "trueObliquityDegrees": 23.437963097772567,
+          "nutationLongitudeDegrees": 0.0022860472843431773,
+          "meanLahiriAyanamshaDegrees": 24.227518598523602,
+          "swissTropicalAscendantDegrees": 169.22890004585682,
+          "swissLahiriAscendantDegrees": 144.99909540004887
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-07-08T14:55:25Z",
+          "jdUt": 2461230.1218171297,
+          "greenwichApparentSiderealTimeHours": 10.028780284172639,
+          "trueObliquityDegrees": 23.437963097627577,
+          "nutationLongitudeDegrees": 0.0022860472334167467,
+          "meanLahiriAyanamshaDegrees": 24.2275185989663,
+          "swissTropicalAscendantDegrees": 169.23220980551434,
+          "swissLahiriAscendantDegrees": 145.00240515931463
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-07-08T14:56:07Z",
+          "jdUt": 2461230.122303241,
+          "greenwichApparentSiderealTimeHours": 10.040478896787212,
+          "trueObliquityDegrees": 23.437963091537508,
+          "nutationLongitudeDegrees": 0.002286045096315469,
+          "meanLahiriAyanamshaDegrees": 24.22751861755961,
+          "swissTropicalAscendantDegrees": 169.37122413548119,
+          "swissLahiriAscendantDegrees": 145.14141947282525
+        }
+      ]
+    },
+    {
+      "name": "sydney",
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "centreUtc": "2026-09-20T23:56:12Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-09-20T23:55:12Z",
+          "jdUt": 2461304.4966666666,
+          "greenwichApparentSiderealTimeHours": 23.91233992272961,
+          "trueObliquityDegrees": 23.438102961013605,
+          "nutationLongitudeDegrees": 0.002489325570148745,
+          "meanLahiriAyanamshaDegrees": 24.23036337622716,
+          "swissTropicalAscendantDegrees": 257.4083608909213,
+          "swissLahiriAscendantDegrees": 233.175508189124
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-09-20T23:56:11Z",
+          "jdUt": 2461304.497349537,
+          "greenwichApparentSiderealTimeHours": 23.928773683700786,
+          "trueObliquityDegrees": 23.438102966860697,
+          "nutationLongitudeDegrees": 0.0024893306286535694,
+          "meanLahiriAyanamshaDegrees": 24.230363402346427,
+          "swissTropicalAscendantDegrees": 257.6539672200031,
+          "swissLahiriAscendantDegrees": 233.421114487028
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-09-20T23:56:12Z",
+          "jdUt": 2461304.497361111,
+          "greenwichApparentSiderealTimeHours": 23.92905222052222,
+          "trueObliquityDegrees": 23.438102966959818,
+          "nutationLongitudeDegrees": 0.0024893307143582094,
+          "meanLahiriAyanamshaDegrees": 24.230363402789123,
+          "swissTropicalAscendantDegrees": 257.65812621160194,
+          "swissLahiriAscendantDegrees": 233.42527347809846
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-09-20T23:56:13Z",
+          "jdUt": 2461304.497372685,
+          "greenwichApparentSiderealTimeHours": 23.929330757312606,
+          "trueObliquityDegrees": 23.43810296705893,
+          "nutationLongitudeDegrees": 0.002489330800061651,
+          "meanLahiriAyanamshaDegrees": 24.23036340323182,
+          "swissTropicalAscendantDegrees": 257.6622850761963,
+          "swissLahiriAscendantDegrees": 233.42943234216443
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-09-20T23:56:29Z",
+          "jdUt": 2461304.4975578706,
+          "greenwichApparentSiderealTimeHours": 23.933787379796826,
+          "trueObliquityDegrees": 23.438102968644902,
+          "nutationLongitudeDegrees": 0.0024893321711841453,
+          "meanLahiriAyanamshaDegrees": 24.23036341031502,
+          "swissTropicalAscendantDegrees": 257.72881021696634,
+          "swissLahiriAscendantDegrees": 233.49595747448012
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-09-20T23:56:30Z",
+          "jdUt": 2461304.4975694446,
+          "greenwichApparentSiderealTimeHours": 23.934065916556168,
+          "trueObliquityDegrees": 23.438102968744026,
+          "nutationLongitudeDegrees": 0.0024893322568696643,
+          "meanLahiriAyanamshaDegrees": 24.230363410757718,
+          "swissTropicalAscendantDegrees": 257.73296693210716,
+          "swissLahiriAscendantDegrees": 233.50011418909259
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-09-20T23:57:12Z",
+          "jdUt": 2461304.4980555554,
+          "greenwichApparentSiderealTimeHours": 23.945764518314594,
+          "trueObliquityDegrees": 23.438102972907778,
+          "nutationLongitudeDegrees": 0.0024893358547037796,
+          "meanLahiriAyanamshaDegrees": 24.230363429351087,
+          "swissTropicalAscendantDegrees": 257.9074359791165,
+          "swissLahiriAscendantDegrees": 233.6745832139107
+        }
+      ]
+    },
+    {
+      "name": "quito",
+      "latitude": -0.1807,
+      "longitude": -78.4678,
+      "centreUtc": "2026-06-21T11:55:16Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-06-21T11:54:16Z",
+          "jdUt": 2461212.9960185187,
+          "greenwichApparentSiderealTimeHours": 5.884273025185883,
+          "trueObliquityDegrees": 23.437976341727087,
+          "nutationLongitudeDegrees": 0.0021655126349934962,
+          "meanLahiriAyanamshaDegrees": 24.226863551515123,
+          "swissTropicalAscendantDegrees": 98.93066188854428,
+          "swissLahiriAscendantDegrees": 74.70163282439417
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-06-21T11:55:15Z",
+          "jdUt": 2461212.996701389,
+          "greenwichApparentSiderealTimeHours": 5.900706785114283,
+          "trueObliquityDegrees": 23.437976341618068,
+          "nutationLongitudeDegrees": 0.0021655001372345626,
+          "meanLahiriAyanamshaDegrees": 24.226863577634333,
+          "swissTropicalAscendantDegrees": 99.15793290569614,
+          "swissLahiriAscendantDegrees": 74.92890382792457
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-06-21T11:55:16Z",
+          "jdUt": 2461212.996712963,
+          "greenwichApparentSiderealTimeHours": 5.9009853219175135,
+          "trueObliquityDegrees": 23.437976341616192,
+          "nutationLongitudeDegrees": 0.0021654999254041383,
+          "meanLahiriAyanamshaDegrees": 24.22686357807703,
+          "swissTropicalAscendantDegrees": 99.16178540061917,
+          "swissLahiriAscendantDegrees": 74.93275632261674
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-06-21T11:55:17Z",
+          "jdUt": 2461212.996724537,
+          "greenwichApparentSiderealTimeHours": 5.901263858689703,
+          "trueObliquityDegrees": 23.43797634161432,
+          "nutationLongitudeDegrees": 0.0021654997135732777,
+          "meanLahiriAyanamshaDegrees": 24.226863578519783,
+          "swissTropicalAscendantDegrees": 99.16563791072443,
+          "swissLahiriAscendantDegrees": 74.93660883249107
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-06-21T11:55:33Z",
+          "jdUt": 2461212.996909722,
+          "greenwichApparentSiderealTimeHours": 5.905720469644791,
+          "trueObliquityDegrees": 23.437976341584207,
+          "nutationLongitudeDegrees": 0.002165496324241828,
+          "meanLahiriAyanamshaDegrees": 24.226863585602928,
+          "swissTropicalAscendantDegrees": 99.22728051328477,
+          "swissLahiriAscendantDegrees": 74.9982514313576
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-06-21T11:55:34Z",
+          "jdUt": 2461212.996921296,
+          "greenwichApparentSiderealTimeHours": 5.905999006448023,
+          "trueObliquityDegrees": 23.43797634158232,
+          "nutationLongitudeDegrees": 0.0021654961124077123,
+          "meanLahiriAyanamshaDegrees": 24.226863586045624,
+          "swissTropicalAscendantDegrees": 99.23113329017265,
+          "swissLahiriAscendantDegrees": 75.00210420801461
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-06-21T11:56:16Z",
+          "jdUt": 2461212.9974074075,
+          "greenwichApparentSiderealTimeHours": 5.917697618649109,
+          "trueObliquityDegrees": 23.437976341502196,
+          "nutationLongitudeDegrees": 0.002165487215186458,
+          "meanLahiriAyanamshaDegrees": 24.226863604638936,
+          "swissTropicalAscendantDegrees": 99.39296511473508,
+          "swissLahiriAscendantDegrees": 75.16393602288096
+        }
+      ]
+    },
+    {
+      "name": "cape-town",
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "centreUtc": "2026-06-21T11:55:32Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-06-21T11:54:32Z",
+          "jdUt": 2461212.996203704,
+          "greenwichApparentSiderealTimeHours": 5.888729636140982,
+          "trueObliquityDegrees": 23.437976341697816,
+          "nutationLongitudeDegrees": 0.002165509245832314,
+          "meanLahiriAyanamshaDegrees": 24.226863558598268,
+          "swissTropicalAscendantDegrees": 205.2584750990159,
+          "swissLahiriAscendantDegrees": 181.0294460311718
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-06-21T11:55:31Z",
+          "jdUt": 2461212.996886574,
+          "greenwichApparentSiderealTimeHours": 5.905163396100416,
+          "trueObliquityDegrees": 23.43797634158799,
+          "nutationLongitudeDegrees": 0.0021654967479086975,
+          "meanLahiriAyanamshaDegrees": 24.226863584717535,
+          "swissTropicalAscendantDegrees": 205.61533420684202,
+          "swissLahiriAscendantDegrees": 181.38630512537657
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-06-21T11:55:32Z",
+          "jdUt": 2461212.996898148,
+          "greenwichApparentSiderealTimeHours": 5.905441932872605,
+          "trueObliquityDegrees": 23.437976341586094,
+          "nutationLongitudeDegrees": 0.0021654965360752595,
+          "meanLahiriAyanamshaDegrees": 24.226863585160174,
+          "swissTropicalAscendantDegrees": 205.62137750551756,
+          "swissLahiriAscendantDegrees": 181.39234842382132
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-06-21T11:55:33Z",
+          "jdUt": 2461212.996909722,
+          "greenwichApparentSiderealTimeHours": 5.905720469644791,
+          "trueObliquityDegrees": 23.437976341584207,
+          "nutationLongitudeDegrees": 0.002165496324241828,
+          "meanLahiriAyanamshaDegrees": 24.226863585602928,
+          "swissTropicalAscendantDegrees": 205.62742063273956,
+          "swissLahiriAscendantDegrees": 181.3983915508124
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-06-21T11:55:49Z",
+          "jdUt": 2461212.9970949073,
+          "greenwichApparentSiderealTimeHours": 5.9101770806309215,
+          "trueObliquityDegrees": 23.43797634155388,
+          "nutationLongitudeDegrees": 0.0021654929348654075,
+          "meanLahiriAyanamshaDegrees": 24.22686359268613,
+          "swissTropicalAscendantDegrees": 205.7240878199667,
+          "swissLahiriAscendantDegrees": 181.49505873434572
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-06-21T11:55:50Z",
+          "jdUt": 2461212.9971064813,
+          "greenwichApparentSiderealTimeHours": 5.910455617403108,
+          "trueObliquityDegrees": 23.43797634155198,
+          "nutationLongitudeDegrees": 0.0021654927230290453,
+          "meanLahiriAyanamshaDegrees": 24.22686359312877,
+          "swissTropicalAscendantDegrees": 205.7301280284508,
+          "swissLahiriAscendantDegrees": 181.501098942599
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-06-21T11:56:32Z",
+          "jdUt": 2461212.9975925926,
+          "greenwichApparentSiderealTimeHours": 5.922154229604186,
+          "trueObliquityDegrees": 23.437976341471273,
+          "nutationLongitudeDegrees": 0.002165483825690531,
+          "meanLahiriAyanamshaDegrees": 24.226863611722138,
+          "swissTropicalAscendantDegrees": 205.98366268302087,
+          "swissLahiriAscendantDegrees": 181.75463358747305
+        }
+      ]
+    },
+    {
+      "name": "tokyo",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "centreUtc": "2026-06-21T11:56:21Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-06-21T11:55:21Z",
+          "jdUt": 2461212.996770833,
+          "greenwichApparentSiderealTimeHours": 5.902378005840539,
+          "trueObliquityDegrees": 23.437976341606817,
+          "nutationLongitudeDegrees": 0.002165498866249111,
+          "meanLahiriAyanamshaDegrees": 24.226863580290512,
+          "swissTropicalAscendantDegrees": 300.8513121489896,
+          "swissLahiriAscendantDegrees": 276.62228306983286
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-06-21T11:56:20Z",
+          "jdUt": 2461212.9974537035,
+          "greenwichApparentSiderealTimeHours": 5.9188117657689,
+          "trueObliquityDegrees": 23.437976341494487,
+          "nutationLongitudeDegrees": 0.002165486367820854,
+          "meanLahiriAyanamshaDegrees": 24.22686360640978,
+          "swissTropicalAscendantDegrees": 301.13967453045166,
+          "swissLahiriAscendantDegrees": 276.9106454376741
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-06-21T11:56:21Z",
+          "jdUt": 2461212.9974652776,
+          "greenwichApparentSiderealTimeHours": 5.919090302541086,
+          "trueObliquityDegrees": 23.437976341492558,
+          "nutationLongitudeDegrees": 0.0021654861559791054,
+          "meanLahiriAyanamshaDegrees": 24.22686360685242,
+          "swissTropicalAscendantDegrees": 301.1445681032186,
+          "swissLahiriAscendantDegrees": 276.9155390102102
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-06-21T11:56:22Z",
+          "jdUt": 2461212.997476852,
+          "greenwichApparentSiderealTimeHours": 5.919368850520189,
+          "trueObliquityDegrees": 23.437976341490625,
+          "nutationLongitudeDegrees": 0.0021654859441284017,
+          "meanLahiriAyanamshaDegrees": 24.226863607295172,
+          "swissTropicalAscendantDegrees": 301.14946207656794,
+          "swissLahiriAscendantDegrees": 276.9204329833286
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-06-21T11:56:38Z",
+          "jdUt": 2461212.997662037,
+          "greenwichApparentSiderealTimeHours": 5.9238254615063095,
+          "trueObliquityDegrees": 23.43797634145962,
+          "nutationLongitudeDegrees": 0.0021654825546156406,
+          "meanLahiriAyanamshaDegrees": 24.226863614378374,
+          "swissTropicalAscendantDegrees": 301.22779060943,
+          "swissLahiriAscendantDegrees": 276.99876151249697
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-06-21T11:56:39Z",
+          "jdUt": 2461212.997673611,
+          "greenwichApparentSiderealTimeHours": 5.924103998278496,
+          "trueObliquityDegrees": 23.437976341457677,
+          "nutationLongitudeDegrees": 0.0021654823427705756,
+          "meanLahiriAyanamshaDegrees": 24.226863614821013,
+          "swissTropicalAscendantDegrees": 301.23268785058985,
+          "swissLahiriAscendantDegrees": 277.00365875342607
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-06-21T11:57:21Z",
+          "jdUt": 2461212.9981597224,
+          "greenwichApparentSiderealTimeHours": 5.935802610479555,
+          "trueObliquityDegrees": 23.437976341375194,
+          "nutationLongitudeDegrees": 0.002165473445074562,
+          "meanLahiriAyanamshaDegrees": 24.226863633414325,
+          "swissTropicalAscendantDegrees": 301.4385574994228,
+          "swissLahiriAscendantDegrees": 277.2095283925634
+        }
+      ]
+    },
+    {
+      "name": "anchorage",
+      "latitude": 61.2181,
+      "longitude": -149.9003,
+      "centreUtc": "2026-03-21T11:55:51Z",
+      "expectedD60Bracket": [
+        17,
+        18
+      ],
+      "samples": [
+        {
+          "offsetSeconds": -60,
+          "utc": "2026-03-21T11:54:51Z",
+          "jdUt": 2461120.996423611,
+          "greenwichApparentSiderealTimeHours": 23.8486899033033,
+          "trueObliquityDegrees": 23.43839203522283,
+          "nutationLongitudeDegrees": 0.0017062643298389163,
+          "meanLahiriAyanamshaDegrees": 24.223344646386693,
+          "swissTropicalAscendantDegrees": 251.50903993187114,
+          "swissLahiriAscendantDegrees": 227.2839890211546
+        },
+        {
+          "offsetSeconds": -1,
+          "utc": "2026-03-21T11:55:50Z",
+          "jdUt": 2461120.9971064813,
+          "greenwichApparentSiderealTimeHours": 23.865123663257926,
+          "trueObliquityDegrees": 23.43839202303198,
+          "nutationLongitudeDegrees": 0.0017062522606016669,
+          "meanLahiriAyanamshaDegrees": 24.223344672505846,
+          "swissTropicalAscendantDegrees": 251.673456252044,
+          "swissLahiriAscendantDegrees": 227.44840532727756
+        },
+        {
+          "offsetSeconds": 0,
+          "utc": "2026-03-21T11:55:51Z",
+          "jdUt": 2461120.9971180554,
+          "greenwichApparentSiderealTimeHours": 23.865402200030562,
+          "trueObliquityDegrees": 23.438392022825344,
+          "nutationLongitudeDegrees": 0.0017062520561141792,
+          "meanLahiriAyanamshaDegrees": 24.2233446729486,
+          "swissTropicalAscendantDegrees": 251.6762453915983,
+          "swissLahiriAscendantDegrees": 227.45119446659356
+        },
+        {
+          "offsetSeconds": 1,
+          "utc": "2026-03-21T11:55:52Z",
+          "jdUt": 2461120.99712963,
+          "greenwichApparentSiderealTimeHours": 23.865680748010114,
+          "trueObliquityDegrees": 23.4383920226187,
+          "nutationLongitudeDegrees": 0.0017062518516211794,
+          "meanLahiriAyanamshaDegrees": 24.223344673391296,
+          "swissTropicalAscendantDegrees": 251.67903472501635,
+          "swissLahiriAscendantDegrees": 227.45398379977343
+        },
+        {
+          "offsetSeconds": 17,
+          "utc": "2026-03-21T11:56:08Z",
+          "jdUt": 2461120.997314815,
+          "greenwichApparentSiderealTimeHours": 23.87013735900346,
+          "trueObliquityDegrees": 23.438392019312428,
+          "nutationLongitudeDegrees": 0.0017062485801842455,
+          "meanLahiriAyanamshaDegrees": 24.22334468047444,
+          "swissTropicalAscendantDegrees": 251.72367360916226,
+          "swissLahiriAscendantDegrees": 227.49862268010764
+        },
+        {
+          "offsetSeconds": 18,
+          "utc": "2026-03-21T11:56:09Z",
+          "jdUt": 2461120.997326389,
+          "greenwichApparentSiderealTimeHours": 23.870415895776095,
+          "trueObliquityDegrees": 23.43839201910578,
+          "nutationLongitudeDegrees": 0.0017062483757419985,
+          "meanLahiriAyanamshaDegrees": 24.223344680917137,
+          "swissTropicalAscendantDegrees": 251.72646422112217,
+          "swissLahiriAscendantDegrees": 227.5014132918293
+        },
+        {
+          "offsetSeconds": 60,
+          "utc": "2026-03-21T11:56:51Z",
+          "jdUt": 2461120.9978125,
+          "greenwichApparentSiderealTimeHours": 23.882114507996324,
+          "trueObliquityDegrees": 23.438392010426277,
+          "nutationLongitudeDegrees": 0.0017062397913542274,
+          "meanLahiriAyanamshaDegrees": 24.223344699510506,
+          "swissTropicalAscendantDegrees": 251.84374486850504,
+          "swissLahiriAscendantDegrees": 227.61869392920318
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+--- original/src/components/KundliManagerView.tsx
++++ repaired/src/components/KundliManagerView.tsx
+@@ -1037,6 +1037,13 @@
+       handleSelectBirthPlace(birthPlaceResults[0]);
+     }
+ 
++    try {
++      localTimeToUtc(validation.isoDate, birthTime, effectiveCity);
++    } catch (error) {
++      setBirthDateError(error instanceof Error ? error.message : 'जन्म-समय जाँचें।');
++      return;
++    }
++
+     // ऑटो-सेव (Auto-save on “कुंडली देखें”):
+     // यदि activeKundliId मौजूद है तो उसी रिकॉर्ड को इन-प्लेस अपडेट करेगा (डुप्लिकेट नहीं बनेगा),
+     // अन्यथा नया रिकॉर्ड बनाएगा या फिंगरप्रिंट मिलान से डुप्लिकेट रोकेगा।
+@@ -1058,8 +1065,8 @@
+         timezoneOffset: effectiveCity.timezone,
+         ayanamsha,
+         calculationSettings: {
+-          houseSystem: 'WholeSign',
+-          nodeType: 'Mean',
++          houseSystem: houseSystemSetting,
++          nodeType: nodeTypeSetting,
+           defaultDivision: selectedDivision
+         }
+       },
+@@ -1159,8 +1166,7 @@
+     utcOffset: selectedCity.timezone
+   }), [birthDate, birthTime, selectedCity.latitude, selectedCity.longitude, selectedCity.timezoneId, selectedCity.timezone]);
+ 
+-  // Non-destructive DST fold/gap audit. The legacy conversion is kept until
+-  // the complete calculation path has been regression-tested against reference charts.
++  // Authoritative DST fold/gap resolution shared with every birth-time conversion.
+   const natalTimeResolution = useMemo(() => resolveBirthTimeUTC({
+     date: birthDate,
+     time: birthTime,
+@@ -1170,16 +1176,11 @@
+     utcOffset: selectedCity.timezone
+   }), [birthDate, birthTime, selectedCity.latitude, selectedCity.longitude, selectedCity.timezoneId, selectedCity.timezone]);
+ 
+-  // Convert local birth time to UTC using exact worldwide location & IANA timezone
+-  const parsedDate = useMemo(() => {
+-    try {
+-      const safeDate = birthDate && /^\d{4}-\d{2}-\d{2}$/.test(birthDate.trim()) ? birthDate.trim() : '1990-01-01';
+-      const safeTime = normalizeBirthTimeString(birthTime || '12:00');
+-      return localTimeToUtc(safeDate, safeTime, selectedCity);
+-    } catch {
+-      return localTimeToUtc('1990-01-01', '12:00', selectedCity);
+-    }
+-  }, [birthDate, birthTime, selectedCity]);
++  // The placeholder supports hooks while editing; unresolved input can never
++  // render a result or be saved. No invented date is shown as a birth chart.
++  const parsedDate = useMemo(() => natalTimeResolution.status === 'RESOLVED'
++    ? new Date(natalTimeResolution.utcISO)
++    : new Date('2000-01-01T12:00:00Z'), [natalTimeResolution]);
+   const localDetails = useMemo(
+     () => utcToLocalDetails(parsedDate, selectedCity.timezoneId, selectedCity.timezone),
+     [parsedDate, selectedCity.timezoneId, selectedCity.timezone]
+@@ -1187,8 +1188,8 @@
+ 
+   // Core D1 Natal Planetary Calculations (memoized & backed by calculationCache)
+   const chartData = useMemo(
+-    () => calculateVedicPlanets(parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha),
+-    [parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha, calculationRevision]
++    () => calculateVedicPlanets(parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha, { houseSystem: houseSystemSetting, nodeMode: nodeTypeSetting }),
++    [parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha, calculationRevision, houseSystemSetting, nodeTypeSetting]
+   );
+ 
+   const planetaryAvasthasAndBala = useMemo(
+@@ -1206,7 +1207,7 @@
+ 
+   // Background Web Worker calculation for Ashtakavarga, Shadbala, Jaimini, and KP deep analysis
+   useEffect(() => {
+-    if (!isKundliGenerated || !chartData) return;
++    if (!isKundliGenerated || !chartData || natalTimeResolution.status !== 'RESOLVED') return;
+     const timer = setTimeout(() => {
+       void computeKundliDeepAnalysisAsync({
+         dateMs: parsedDate.getTime(),
+@@ -1214,11 +1215,13 @@
+         longitude: selectedCity.longitude,
+         timezoneOffsetHours: selectedCity.timezone,
+         timezoneId: selectedCity.timezoneId,
+-        ayanamsha
++        ayanamsha,
++        houseSystem: houseSystemSetting,
++        nodeMode: nodeTypeSetting
+       }).catch(() => {});
+     }, 250);
+     return () => clearTimeout(timer);
+-  }, [isKundliGenerated, parsedDate, selectedCity, ayanamsha, calculationRevision]);
++  }, [isKundliGenerated, parsedDate, selectedCity, ayanamsha, calculationRevision, houseSystemSetting, nodeTypeSetting, natalTimeResolution.status]);
+ 
+   const moon = useMemo(
+     () => chartData.planets.find(p => p.id === 'moon')!,
+@@ -1700,6 +1703,7 @@
+ 
+   // Save Kundli with exact locationId, coordinates, IANA timezone, ayanamsha, and calculation settings
+   const handleSaveKundli = () => {
++    if (natalTimeResolution.status !== 'RESOLVED') return;
+     const res = saveKundliRecord(
+       {
+         id: activeKundliId || undefined,
+@@ -1716,8 +1720,8 @@
+         timezoneOffset: selectedCity.timezone,
+         ayanamsha,
+         calculationSettings: {
+-          houseSystem: 'WholeSign',
+-          nodeType: 'Mean',
++          houseSystem: houseSystemSetting,
++          nodeType: nodeTypeSetting,
+           defaultDivision: selectedDivision
+         }
+       },
+@@ -1751,6 +1755,9 @@
+     setSelectedCity(loadedCity);
+     setPlaceSearchText(formatBirthPlaceCleanLabel(loadedCity));
+     setAyanamsha(fresh.ayanamsha || 'Lahiri');
++    const restoredHouse = fresh.calculationSettings?.houseSystem;
++    setHouseSystemSetting(restoredHouse === 'Equal' || restoredHouse === 'Placidus' ? restoredHouse : 'WholeSign');
++    setNodeTypeSetting(fresh.calculationSettings?.nodeType === 'True' ? 'True' : 'Mean');
+     const restoredDiv = fresh.calculationSettings?.defaultDivision;
+     setSelectedDivision(restoredDiv && isVerifiedVarga(restoredDiv) ? restoredDiv : 1);
+     setIsSavedModalOpen(false);
+@@ -2456,7 +2463,7 @@
+ 
+   // PART 1 — KUNDLI FIRST SCREEN STRICT UI:
+   // When user taps Home → कुंडली, show ONLY the 5 required birth-detail fields (or 'कुंडली खोलें' tab when selected).
+-  if (!isKundliGenerated) {
++  if (!isKundliGenerated || natalTimeResolution.status !== 'RESOLVED') {
+     return (
+       <div
+         data-testid="kundli-first-screen"
+@@ -2653,6 +2660,9 @@
+                 />
+               </div>
+             </div>
++            {natalTimeResolution.status !== 'RESOLVED' && (
++              <p role="alert" className="text-sm text-red-700">जन्म विवरण या समयक्षेत्र अमान्य/अस्पष्ट है। सही दिनांक, समय और UTC offset चुनें; पुष्टि के बिना कुंडली नहीं बनेगी।</p>
++            )}
+             {birthDateError && (
+               <p
+                 data-testid="kundli-dob-error"
+@@ -2792,13 +2802,9 @@
+           <strong>जन्म विवरण जाँचें:</strong> {natalInputIssues.map(issue => `${issue.field}: ${issue.message}`).join(' • ')}
+         </div>
+       )}
+-      {natalTimeResolution.status === 'AMBIGUOUS_LOCAL_TIME' || natalTimeResolution.status === 'NONEXISTENT_LOCAL_TIME' ? (
+-        <div role="alert" data-testid="natal-dst-warning" className="rounded-lg border border-red-400 bg-red-50 p-3 text-sm text-red-950">
+-          <strong>जन्मसमय अस्पष्ट है:</strong> {natalTimeResolution.status === 'AMBIGUOUS_LOCAL_TIME'
+-            ? 'इस समय घड़ी पीछे होने के कारण दो अलग UTC समय संभव हैं। कृपया जन्मसमय/समयक्षेत्र की पुष्टि करें।'
+-            : 'इस स्थानीय समय का UTC से मेल नहीं मिला (DST या ऐतिहासिक ऑफसेट)। कृपया समयक्षेत्र जाँचें।'}
+-        </div>
+-      ) : null}
++      {chartData.calculationWarnings.map(warning => (
++        <p key={warning} role="alert" className="rounded-lg bg-amber-50 p-3 text-sm text-amber-950">{warning}</p>
++      ))}
+       {/* Location Selector Modal */}
+       <LocationSelectorModal
+         isOpen={isLocationModalOpen}
+@@ -7238,7 +7244,7 @@
+                 <div data-testid="setting-housesystem-selector" className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                   {[
+                     { key: 'WholeSign' as const, name: 'समस्त राशि = एक भाव (Whole Sign)', desc: 'क्लासिकल पाराशरी पद्धति — 1 राशि = 1 संपूर्ण भाव' },
+-                    { key: 'Placidus' as const, name: 'श्रीपति / प्लासिडस (Placidus)', desc: 'के.पी. एवं चलित कुंडली संधि पद्धति' },
++                    { key: 'Placidus' as const, name: 'प्लासिडस (Placidus)', desc: 'के.पी. एवं चलित कुंडली संधि पद्धति' },
+                     { key: 'Equal' as const, name: 'समान भाव (Equal Houses 30°)', desc: 'लग्न स्पष्ट बिंदु से प्रत्येक भाव 30 अंश' }
+                   ].map(hs => (
+                     <button
+--- original/src/engine/astroTimeResolution.ts
++++ repaired/src/engine/astroTimeResolution.ts
+@@ -20,12 +20,14 @@
+ }
+ function civilString(date: Date, zone: string): string {
+   const p = civilParts(date, zone);
+-  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}`;
++  return `${p.year.padStart(4, '0')}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}`;
+ }
+ function offsetSeconds(utc: number, zone: string): number {
+   const p = civilParts(new Date(utc), zone);
+-  const civilAsUtc = Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day),
+-    Number(p.hour), Number(p.minute), Number(p.second));
++  const civil = new Date(0);
++  civil.setUTCFullYear(Number(p.year), Number(p.month) - 1, Number(p.day));
++  civil.setUTCHours(Number(p.hour), Number(p.minute), Number(p.second), 0);
++  const civilAsUtc = civil.getTime();
+   return Math.round((civilAsUtc - utc) / 1000);
+ }
+ export function resolveBirthTimeUTC(input: AstroInput): TimeResolution {
+--- original/src/engine/astrologyWorker.ts
++++ repaired/src/engine/astrologyWorker.ts
+@@ -43,6 +43,8 @@
+         timezoneOffsetHours: number;
+         timezoneId?: string;
+         ayanamsha: 'Lahiri' | 'Raman' | 'KP';
++        houseSystem?: 'WholeSign' | 'Equal' | 'Placidus';
++        nodeMode?: 'Mean' | 'True';
+       };
+     };
+ 
+@@ -100,7 +102,7 @@
+     case 'KUNDLI_DEEP_ANALYSIS': {
+       const { dateMs, latitude, longitude, timezoneOffsetHours, timezoneId, ayanamsha } = req.payload;
+       const parsedDate = new Date(dateMs);
+-      const chartData = calculateVedicPlanets(parsedDate, latitude, longitude, ayanamsha);
++      const chartData = calculateVedicPlanets(parsedDate, latitude, longitude, ayanamsha, { houseSystem: req.payload.houseSystem, nodeMode: req.payload.nodeMode });
+       const ashtakavarga = calculateAshtakavarga(chartData.planets, chartData.ascendant);
+       const shadbala = calculateShadbala(
+         chartData.planets,
+@@ -121,7 +123,7 @@
+         latitude,
+         longitude,
+         'KP',
+-        { houseSystem: 'Placidus' }
++        { houseSystem: 'Placidus', nodeMode: req.payload.nodeMode }
+       );
+       const kp = calculateKPSystem(
+         kpChartData.planets,
+--- original/src/engine/astronomy.ts
++++ repaired/src/engine/astronomy.ts
+@@ -1,6 +1,6 @@
+ /**
+  * Professional Vedic Astronomy Calculation Engine
+- * High-precision ephemeris calculations using astronomy-engine (JPL DE405 / VSOP87 standard).
++ * Ephemeris calculations using Astronomy Engine (upstream target: approximately ±1 arcminute).
+  * Features:
+  * - Dynamic geocentric apparent planetary longitudes, latitudes, and speeds
+  * - Rigorous central-difference speed derivatives & accurate retrograde detection
+@@ -1175,7 +1175,8 @@
+   } else {
+     // Equal / Whole-Sign default
+     for (let h = 0; h < 12; h++) {
+-      cuspLongitudes[h] = normalizeDeg(siderealAsc + h * 30);
++      const start = system === 'WholeSign' ? Math.floor(normalizeDeg(siderealAsc) / 30) * 30 : siderealAsc;
++      cuspLongitudes[h] = normalizeDeg(start + h * 30);
+     }
+   }
+ 
+@@ -1253,7 +1254,7 @@
+ 
+ /**
+  * Calculates high-accuracy Sidereal Planetary Positions, Dignities, Nakshatras & Houses
+- * Uses JPL DE405 / VSOP87 ephemeris calculations via astronomy-engine with full geocentric aberration corrections.
++ * Uses Astronomy Engine geocentric positions. This is not a bundled JPL DE405 ephemeris; ayanamsha and node approximations require separate validation.
+  */
+ export function calculateVedicPlanets(
+   date: Date,
+@@ -1274,6 +1275,8 @@
+   coordinateSystem: string;
+   ephemerisEngine: string;
+   houseSystem: string;
++  requestedHouseSystem: string;
++  calculationWarnings: string[];
+   nodeMode: string;
+ } {
+   const validDate = ensureValidAstroDate(date, 'calculateVedicPlanets');
+@@ -1286,6 +1289,7 @@
+     options?.houseSystem === 'Placidus'
+       ? options.houseSystem
+       : 'Equal';
++  const effectiveHouseSystem = houseSystemChoice === 'Placidus' && Math.abs(validLat) >= 66 ? 'Equal' : houseSystemChoice;
+   const cacheKey = createVedicPlanetsCacheKey(
+     validDate,
+     validLat,
+@@ -1438,7 +1442,7 @@
+     lat,
+     eps,
+     apparentAyanamsha,
+-    houseSystemChoice
++    effectiveHouseSystem
+   );
+ 
+   // 5. Evaluate Combustion and Dignity for each planet
+@@ -1511,8 +1515,11 @@
+       julianDay: Number(jd.toFixed(5)),
+       calculationDate: date,
+       coordinateSystem: 'Geocentric Apparent Sidereal',
+-      ephemerisEngine: 'Astronomy Engine (JPL DE405 / VSOP87 Standard)',
+-      houseSystem: houseSystemChoice,
++      ephemerisEngine: 'Astronomy Engine (approx. 1 arcminute upstream target; ayanamsha/node models separate)',
++      houseSystem: effectiveHouseSystem,
++      requestedHouseSystem: houseSystemChoice,
++      calculationWarnings: effectiveHouseSystem !== houseSystemChoice
++        ? ['इस अक्षांश पर इस इंजन में Placidus उपलब्ध नहीं है; Equal भाव दिखाए गए हैं।'] : [],
+       nodeMode
+     };
+   });
+@@ -2528,7 +2535,7 @@
+     shivavasa,
+     calculationSettings: {
+       ayanamshaSystem: 'Lahiri (Chitra Paksha) Continuous Standard',
+-      ephemeris: 'JPL DE405 / VSOP87 Full Analytic Ephemeris',
++      ephemeris: 'Astronomy Engine; upstream target approximately 1 arcminute',
+       atmosphericRefraction: '50 arcminutes Standard True Horizon',
+       timezoneDisplay: timezoneId || `UTC${effectiveTzOffset >= 0 ? '+' : ''}${effectiveTzOffset}`
+     },
+--- original/src/engine/calculationCache.ts
++++ repaired/src/engine/calculationCache.ts
+@@ -153,7 +153,7 @@
+   const ayanStr = params.ayanamsha || 'Lahiri';
+   const nodeStr = params.nodeMode || 'Mean';
+   const houseStr = params.houseSystem || 'Equal';
+-  return `birth:${params.birthDate}|${params.birthTime}|${latStr}|${lonStr}|${tzOffStr}|${tzIdStr}|${ayanStr}|${nodeStr}|${houseStr}`;
++  return `birth:v2:${params.birthDate}|${params.birthTime}|${latStr}|${lonStr}|${tzOffStr}|${tzIdStr}|${ayanStr}|${nodeStr}|${houseStr}`;
+ }
+ 
+ /**
+@@ -168,7 +168,7 @@
+   houseSystemChoice: string = 'Equal'
+ ): string {
+   const timeMs = date instanceof Date ? date.getTime() : Number(date);
+-  return `vp:${timeMs}|${String(Number(lat))}|${String(Number(lon))}|${ayanamshaChoice}|${nodeMode}|${houseSystemChoice}`;
++  return `vp:v2:${timeMs}|${String(Number(lat))}|${String(Number(lon))}|${ayanamshaChoice}|${nodeMode}|${houseSystemChoice}`;
+ }
+ 
+ /**
+--- original/src/engine/timezoneEngine.ts
++++ repaired/src/engine/timezoneEngine.ts
+@@ -11,6 +11,7 @@
+  * - 100% offline-first architecture with zero external network requests
+  */
+ 
++import { resolveBirthTimeUTC } from './astroTimeResolution.ts';
+ import { CityLocation, OFFLINE_CITIES } from './citiesData.ts';
+ 
+ export interface LocationCoordinates {
+@@ -188,12 +189,13 @@
+     }
+ 
+     // Matches formats like GMT+05:30, GMT-04:00, GMT+1, GMT-8
+-    const match = tzPart.match(/GMT([+-])(\d{1,2}):?(\d{2})?/);
++    const match = tzPart.match(/^GMT([+-])(\d{1,2})(?::(\d{2}))?(?::(\d{2}))?$/);
+     if (match) {
+       const sign = match[1] === '-' ? -1 : 1;
+       const hours = parseInt(match[2], 10);
+       const minutes = match[3] ? parseInt(match[3], 10) : 0;
+-      const resolved = sign * (hours + minutes / 60);
++      const seconds = match[4] ? parseInt(match[4], 10) : 0;
++      const resolved = sign * (hours + minutes / 60 + seconds / 3600);
+       if (Number.isFinite(resolved) && resolved >= -14 && resolved <= 14) {
+         return resolved;
+       }
+@@ -219,68 +221,23 @@
+   timeStr: string,
+   location?: { timezone?: number; timezoneId?: string } | CityLocation | null
+ ): Date {
+-  const { year: y, month: m, day: d } = parseAndValidateLocalDateParts(dateStr);
++  const { normalizedDateStr } = parseAndValidateLocalDateParts(dateStr);
+   const { hour, minute, second } = parseAndValidateLocalTimeParts(timeStr);
+-
+-  const timezoneId =
+-    location && typeof location.timezoneId === 'string' && location.timezoneId.trim().length > 0
+-      ? location.timezoneId.trim()
+-      : undefined;
+-  const rawOffset = location && location.timezone !== undefined && location.timezone !== null ? Number(location.timezone) : 5.5;
+-  const standardOffsetHours = Number.isFinite(rawOffset) && rawOffset >= -14 && rawOffset <= 14 ? rawOffset : 5.5;
+-
+-  if (timezoneId) {
+-    try {
+-      // Step 1: Initial UTC estimate using safe UTC construction (preventing 1900-offset bug for years < 100)
+-      const utcGuess = createSafeUtcDate(y, m - 1, d, hour, minute, second);
+-
+-      const dtf = new Intl.DateTimeFormat('en-US', {
+-        timeZone: timezoneId,
+-        year: 'numeric',
+-        month: '2-digit',
+-        day: '2-digit',
+-        hour: '2-digit',
+-        minute: '2-digit',
+-        second: '2-digit',
+-        hourCycle: 'h23'
+-      });
+-
+-      const getParts = (targetDate: Date) => {
+-        const parts = dtf.formatToParts(targetDate);
+-        const map: Record<string, number> = {};
+-        for (const p of parts) {
+-          if (p.type !== 'literal') {
+-            map[p.type] = parseInt(p.value, 10);
+-          }
+-        }
+-        return map;
+-      };
+-
+-      // Pass 1: measure offset difference between guess and local wall time
+-      const p1 = getParts(utcGuess);
+-      const targetWallMs = getSafeUtcTimeMs(y, m - 1, d, hour, minute, second);
+-      const guessWallMs = getSafeUtcTimeMs(p1.year, p1.month - 1, p1.day, p1.hour, p1.minute, p1.second);
+-      const offsetDiffMs = targetWallMs - guessWallMs;
+-
+-      const refinedUtc = new Date(utcGuess.getTime() + offsetDiffMs);
+-
+-      // Pass 2: verify and correct any boundary discontinuities (e.g. DST shift boundary)
+-      const p2 = getParts(refinedUtc);
+-      const wall2Ms = getSafeUtcTimeMs(p2.year, p2.month - 1, p2.day, p2.hour, p2.minute, p2.second);
+-      const finalUtc = new Date(refinedUtc.getTime() + (targetWallMs - wall2Ms));
+-
+-      if (Number.isFinite(finalUtc.getTime())) {
+-        return finalUtc;
+-      }
+-    } catch {
+-      // Fall through to manual offset if Intl formatting fails
+-    }
+-  }
+-
+-  // Fallback to decimal offset arithmetic
+-  const offsetMs = Math.round(standardOffsetHours * 3600000);
+-  const targetWallMs = getSafeUtcTimeMs(y, m - 1, d, hour, minute, second);
+-  return new Date(targetWallMs - offsetMs);
++  const timezoneId = location?.timezoneId?.trim() || undefined;
++  const utcOffset = location?.timezone;
++  const result = resolveBirthTimeUTC({
++    date: normalizedDateStr,
++    time: [hour, minute, second].map(v => String(v).padStart(2, '0')).join(':'),
++    latitude: 0, longitude: 0, timezoneId, utcOffset,
++  });
++  if (result.status === 'RESOLVED') return new Date(result.utcISO);
++  if (result.status === 'AMBIGUOUS_LOCAL_TIME') {
++    throw new Error('यह स्थानीय समय DST के कारण दो बार आता है। सही UTC offset चुनकर timezoneId हटाएँ। [AMBIGUOUS_LOCAL_TIME]');
++  }
++  if (result.status === 'NONEXISTENT_LOCAL_TIME') {
++    throw new Error('यह स्थानीय समय घड़ी बदलने के कारण अस्तित्व में नहीं है। जन्म-समय जाँचें। [NONEXISTENT_LOCAL_TIME]');
++  }
++  throw new Error(`अमान्य जन्म-समय या टाइमज़ोन: ${result.issues.join(', ')}`);
+ }
+ 
+ /**
+@@ -294,10 +251,9 @@
+   minute: number = 0,
+   second: number = 0
+ ): Date {
+-  const d = new Date(Date.UTC(year, monthIndex, day, hour, minute, second));
+-  if (year >= 0 && year < 100) {
+-    d.setUTCFullYear(year);
+-  }
++  const d = new Date(0);
++  d.setUTCFullYear(year, monthIndex, day);
++  d.setUTCHours(hour, minute, second, 0);
+   return d;
+ }
+ 
+--- original/src/engine/workerClient.ts
++++ repaired/src/engine/workerClient.ts
+@@ -235,8 +235,10 @@
+   timezoneOffsetHours: number;
+   timezoneId?: string;
+   ayanamsha: 'Lahiri' | 'Raman' | 'KP';
++        houseSystem?: 'WholeSign' | 'Equal' | 'Placidus';
++        nodeMode?: 'Mean' | 'True';
+ }): Promise<KundliDeepAnalysisPayload> {
+-  const cacheKey = `deep:${params.dateMs}|${params.latitude.toFixed(6)}|${params.longitude.toFixed(6)}|${params.timezoneOffsetHours}|${params.timezoneId || ''}|${params.ayanamsha}`;
++  const cacheKey = `deep:v2:${params.dateMs}|${params.latitude.toFixed(6)}|${params.longitude.toFixed(6)}|${params.timezoneOffsetHours}|${params.timezoneId || ''}|${params.ayanamsha}|${params.houseSystem || 'Equal'}|${params.nodeMode || 'Mean'}`;
+   return dispatchAstrologyWorkerTask<KundliDeepAnalysisPayload>(
+     'KUNDLI_DEEP_ANALYSIS',
+     params,
+--- original/src/tests/astronomyAuditPhase1.test.ts
++++ repaired/src/tests/astronomyAuditPhase1.test.ts
+@@ -37,7 +37,7 @@
+ 
+     assert.equal(chart.planets.length, 9);
+     assert.equal(chart.coordinateSystem, 'Geocentric Apparent Sidereal');
+-    assert.ok(chart.ephemerisEngine.includes('JPL DE405 / VSOP87'));
++    assert.ok(chart.ephemerisEngine.includes('Astronomy Engine') && chart.ephemerisEngine.includes('1 arcminute'));
+ 
+     const sun = chart.planets.find(p => p.id === 'sun')!;
+     const moon = chart.planets.find(p => p.id === 'moon')!;
+--- original/src/tests/compactFormLayout.test.ts
++++ repaired/src/tests/compactFormLayout.test.ts
+@@ -10,7 +10,7 @@
+       'utf-8'
+     );
+ 
+-    const firstScreenStart = fileContent.indexOf('if (!isKundliGenerated)');
++    const firstScreenStart = fileContent.indexOf("if (!isKundliGenerated || natalTimeResolution.status !== 'RESOLVED')");
+     const firstScreenEnd = fileContent.indexOf('data-testid="kundli-result-screen"');
+     const firstScreenBlock = fileContent.slice(firstScreenStart, firstScreenEnd);
+ 
+--- original/src/tests/kpActiveHouseEngine.test.ts
++++ repaired/src/tests/kpActiveHouseEngine.test.ts
+@@ -264,7 +264,7 @@
+ 
+   // 2. Verify non-KP chartData still uses user `ayanamsha` independently
+   assert.ok(
+-    kundliViewSource.includes('calculateVedicPlanets(parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha)'),
++    kundliViewSource.includes('calculateVedicPlanets(parsedDate, selectedCity.latitude, selectedCity.longitude, ayanamsha, { houseSystem: houseSystemSetting, nodeMode: nodeTypeSetting })'),
+     'Non-KP tabs must remain independent and continue using user ayanamsha setting'
+   );
+ 
+--- original/src/tests/kundliFirstScreenPart1.test.ts
++++ repaired/src/tests/kundliFirstScreenPart1.test.ts
+@@ -19,7 +19,7 @@
+   );
+ 
+   it('1. First screen (!isKundliGenerated) renders ONLY the 5 required birth-detail fields (नाम, जन्म तारीख, जन्म समय, लिंग, जन्म स्थान)', () => {
+-    const firstScreenStart = kundliViewSource.indexOf('if (!isKundliGenerated)');
++    const firstScreenStart = kundliViewSource.indexOf("if (!isKundliGenerated || natalTimeResolution.status !== 'RESOLVED')");
+     const firstScreenEnd = kundliViewSource.indexOf('data-testid="kundli-result-screen"');
+     assert.ok(firstScreenStart > 0 && firstScreenEnd > firstScreenStart, 'First screen block must precede the generated Kundli view');
+ 

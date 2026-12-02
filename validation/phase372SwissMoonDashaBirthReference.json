@@ -1,0 +1,127 @@
+{
+  "source": "PySwissEph 2.10.03, MOSEPH (Moshier) + Lahiri sidereal geocentric Moon, UT",
+  "yearDays": 365.2425,
+  "warning": "Independent lunar reference only; Moshier vs Astronomy Engine and ayanamsha implementation can differ. Not certification of APK dates.",
+  "cases": [
+    {
+      "id": "delhi_1947",
+      "utc": "1947-08-15T00:00:00Z",
+      "moonSiderealLongitudeDeg": 97.443903594705,
+      "nakshatraIndex": 7,
+      "nakshatraElapsedFraction": 0.308292769603,
+      "vimshottariLord": "Saturn",
+      "vimshottariRemainingYears": 13.142437377545,
+      "yoginiLord": "Dhanya",
+      "yoginiRemainingYears": 2.075121691191,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "kolkata_1900",
+      "utc": "1900-01-01T00:38:50Z",
+      "moonSiderealLongitudeDeg": 250.337364183758,
+      "nakshatraIndex": 18,
+      "nakshatraElapsedFraction": 0.775302313782,
+      "vimshottariLord": "Ketu",
+      "vimshottariRemainingYears": 1.572883803527,
+      "yoginiLord": "Ulka",
+      "yoginiRemainingYears": 1.348186117309,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "epoch_2000",
+      "utc": "2000-01-01T12:00:00Z",
+      "moonSiderealLongitudeDeg": 199.47055295238,
+      "nakshatraIndex": 14,
+      "nakshatraElapsedFraction": 0.960291471429,
+      "vimshottariLord": "Rahu",
+      "vimshottariRemainingYears": 0.714753514286,
+      "yoginiLord": "Pingala",
+      "yoginiRemainingYears": 0.079417057143,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "mumbai_2004",
+      "utc": "2004-03-20T06:45:00Z",
+      "moonSiderealLongitudeDeg": 328.039815532837,
+      "nakshatraIndex": 24,
+      "nakshatraElapsedFraction": 0.602986164963,
+      "vimshottariLord": "Jupiter",
+      "vimshottariRemainingYears": 6.352221360595,
+      "yoginiLord": "Bhramari",
+      "yoginiRemainingYears": 1.588055340149,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "kathmandu_1985",
+      "utc": "1985-01-01T06:30:00Z",
+      "moonSiderealLongitudeDeg": 9.283835675825,
+      "nakshatraIndex": 0,
+      "nakshatraElapsedFraction": 0.696287675687,
+      "vimshottariLord": "Ketu",
+      "vimshottariRemainingYears": 2.125986270192,
+      "yoginiLord": "Bhramari",
+      "yoginiRemainingYears": 1.214849297253,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "london_1945",
+      "utc": "1945-07-01T10:00:00Z",
+      "moonSiderealLongitudeDeg": 328.415252272157,
+      "nakshatraIndex": 24,
+      "nakshatraElapsedFraction": 0.631143920412,
+      "vimshottariLord": "Jupiter",
+      "vimshottariRemainingYears": 5.901697273411,
+      "yoginiLord": "Bhramari",
+      "yoginiRemainingYears": 1.475424318353,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "ny_2026_dst",
+      "utc": "2026-11-01T05:30:00Z",
+      "moonSiderealLongitudeDeg": 96.467576717561,
+      "nakshatraIndex": 7,
+      "nakshatraElapsedFraction": 0.235068253817,
+      "vimshottariLord": "Saturn",
+      "vimshottariRemainingYears": 14.533703177476,
+      "yoginiLord": "Dhanya",
+      "yoginiRemainingYears": 2.294795238549,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "new_2026",
+      "utc": "2026-11-16T12:00:00Z",
+      "moonSiderealLongitudeDeg": 288.9399378618,
+      "nakshatraIndex": 21,
+      "nakshatraElapsedFraction": 0.670495339635,
+      "vimshottariLord": "Moon",
+      "vimshottariRemainingYears": 3.29504660365,
+      "yoginiLord": "Mangala",
+      "yoginiRemainingYears": 0.329504660365,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "hyderabad_2010",
+      "utc": "2010-09-11T14:25:00Z",
+      "moonSiderealLongitudeDeg": 189.039887886858,
+      "nakshatraIndex": 14,
+      "nakshatraElapsedFraction": 0.177991591514,
+      "vimshottariLord": "Rahu",
+      "vimshottariRemainingYears": 14.796151352742,
+      "yoginiLord": "Pingala",
+      "yoginiRemainingYears": 1.644016816971,
+      "sourceFlag": 65604
+    },
+    {
+      "id": "remote_1890",
+      "utc": "1890-06-30T03:40:00Z",
+      "moonSiderealLongitudeDeg": 222.337264091186,
+      "nakshatraIndex": 16,
+      "nakshatraElapsedFraction": 0.675294806839,
+      "vimshottariLord": "Saturn",
+      "vimshottariRemainingYears": 6.169398670061,
+      "yoginiLord": "Bhramari",
+      "yoginiRemainingYears": 1.298820772644,
+      "sourceFlag": 65604
+    }
+  ]
+}

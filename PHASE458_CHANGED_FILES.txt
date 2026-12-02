@@ -1,0 +1,35 @@
+PHASE458 | 1.48.107 | Android code 154
+
+CHANGED (15):
+android/app/build.gradle
+package-lock.json
+package.json
+src/components/AdminPDFStudio.tsx
+src/components/HomePageHub.tsx
+src/components/Kundli46PageDocument.tsx
+src/components/KundliManagerView.tsx
+src/components/LagnaExtrasSettings.tsx
+src/engine/backupStorageAdapter.ts
+src/engine/lagnaExtrasPreferences.ts
+src/engine/vedicUnicodePdfEngine.ts
+src/tests/phase390CacheCleanup.test.mjs
+src/tests/phase430PanchangYoniKoota.test.mjs
+src/tests/phase440HomeToolsScreen.test.mjs
+src/tests/phase457WeekdayVersionSync.test.mjs
+
+ADDED (11):
+PHASE458_GRAHA_UPAGRAHA_VISIBILITY_REPORT_HI.md
+VERIFY_PHASE458_WINDOWS.cmd
+src/engine/extraBodyPdfOverlay.ts
+src/engine/extraBodyVisibility.ts
+src/tests/phase458ExtraBodyVisibility.test.mjs
+validation/phase458/focused_tests.log
+validation/phase458/full_build_attempt.log
+validation/phase458/full_typescript_attempt.log
+validation/phase458/related_source_tests.log
+validation/phase458/syntax_transpile.log
+validation/phase458/version_check.log
+
+REMOVED (0):
+
+Comparison: CRC32 against the exact Phase457 full-source ZIP.

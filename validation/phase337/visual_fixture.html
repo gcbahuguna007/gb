@@ -1,0 +1,25 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>Phase337 cover and watermark layout fixture</title>
+<style>
+@page {size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;font-family:Arial,'Noto Sans Devanagari',sans-serif}
+.sheet{width:210mm;height:297mm;border:1.2pt solid #D94B4B;padding:7mm;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.kundli-document-page:not([data-brand-cover-page])::before{
+content:"";position:absolute;inset:25% 14%;background:url('../../public/assets/aistudio/IMG_20261019_200609_b2560f1b.png') center center/contain no-repeat;opacity:.05;z-index:2;pointer-events:none;user-select:none}
+.kundli-document-page>*{position:relative}
+.header{text-align:center;color:#832729;font-size:25pt;font-weight:700}
+.center{margin:auto;text-align:center;width:100%}
+.center img{width:min(72%,430px);height:auto;max-height:470px;object-fit:contain;margin:auto;display:block}
+.bottom{text-align:center;font-size:14pt;color:#0f766e}
+.content{border:1px solid #b91c1c;background:#fff;min-height:700px;padding:20px;font-size:16pt}
+.content h2{font-size:23pt;color:#991b1b;text-align:center}
+.content p{border-bottom:1px solid #ddd;padding:25px}
+footer{text-align:center;color:#555;border-top:1px solid #ccc;padding-top:8px;font-size:10pt}
+</style></head><body>
+<div class="sheet kundli-document-page" data-brand-cover-page="true"><div><h1 class="header">परीक्षण जन्मकुंडली</h1><p style="text-align:center">15 नवम्बर 2026 | भारत</p></div>
+<div class="center"><img src="../../public/assets/pdf/ganesh-kundali-cover.png" alt="गणेश जी के साथ जन्मपत्रिका"/><p>॥ श्री गणेशाय नमः ॥</p></div>
+<div class="bottom">सौजन्य<br><b>ज्योतिषाचार्य गणेश बहुगुणा</b></div><footer>पृष्ठ 1</footer></div>
+<div class="sheet kundli-document-page"><div class="content"><h2>जन्म विवरण</h2><p>जन्मतिथि और ग्रह स्थिति</p><p>जन्मकालीन पंचांग</p><p>ग्रह गणना: यह केवल डिस्प्ले परीक्षण है</p><p>दशा और नक्षत्र विवरण</p></div><footer>पृष्ठ 2</footer></div>
+<div class="sheet kundli-document-page"><div class="content"><h2>कुंडली एवं अष्टकवर्ग</h2><p>भाव एवं ग्रह-संबंधी सारणी</p><p>सर्वाष्टकवर्ग के बिंदु</p><p>गोचर का विश्लेषण</p><p>स्रोत-प्रमाण</p></div><footer>पृष्ठ 3</footer></div>
+</body></html>

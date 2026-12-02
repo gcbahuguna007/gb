@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-07",
+  "project": "ज्योतिषाचार्य गणेश बहुगुणा",
+  "theoreticalMaximum": 36,
+  "allEightKootaMaxima": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "testedMoonPadaPairs": 11664,
+  "rangeOfRaw36Scores": [
+    2.5,
+    36
+  ],
+  "withAtLeastOneClassicalException": 4111,
+  "withoutExceptions": 7553,
+  "rawZeroCounts": {
+    "Gana": 3888,
+    "Bhakoot": 5832,
+    "Nadi": 3888
+  },
+  "exceptionCounts": {
+    "Gana": 2425,
+    "Bhakoot": 2152,
+    "Nadi": 468
+  },
+  "classicalPariharaAddsGunaPoints": false,
+  "secondarySourceTableCellsCompared": 2160,
+  "secondarySourceDifferencesVsApp": 833,
+  "confirmedTextualSources": [
+    {
+      "source": "मुहूर्तचिन्तामणि विवाह प्रकरण",
+      "verses": "6.21–24",
+      "scope": "8 कूट, 1–8 भार; तारा और वश्य का श्लोक-आधार",
+      "url": "https://vedicpupil.in/library/books/muhurta-chintamani/chapter-6"
+    },
+    {
+      "source": "मुहूर्तचिन्तामणि विवाह प्रकरण",
+      "verses": "6.25–34, 6.36",
+      "scope": "योनि/गण/नाड़ी के वर्ग, ग्रह मैत्री, भकूट; परिहार",
+      "url": "https://vedicpupil.in/library/books/muhurta-chintamani/chapter-6"
+    },
+    {
+      "source": "नेमीचन्द्र शास्त्री, भारतीय ज्योतिष, नवम संस्करण 1981",
+      "pages": "460–465",
+      "scope": "कुछ प्रत्यक्ष पठनीय उदाहरण, भकूट दूरी और नाड़ी वर्ग",
+      "url": "https://jainqq.org/pagetext/Bharatiya_Jyotish/002676/482"
+    }
+  ],
+  "sourceRegister": [
+    {
+      "koota": "Varna",
+      "maximum": 1,
+      "verses": "6.21–22",
+      "evidenceStatus": "text-supported-score-conventional",
+      "remainingLimit": "0/1 की हर व्यवहारगत परिस्थिति के लिए आधुनिक अंकतालिका का स्वतंत्र संस्करणवार प्रमाण शेष।"
+    },
+    {
+      "koota": "Vashya",
+      "maximum": 2,
+      "verses": "6.21, 6.23",
+      "evidenceStatus": "convention-unverified",
+      "remainingLimit": "दो संस्करणों के प्रकाशित लिप्यंतरण से 24 अर्ध-राशि × 24 अर्ध-राशि तुलना दर्ज है। ऐप की 5×5 अर्धांक-तालिका की वर्ग-व्यवस्था दोनों से अलग; हर मूल मुद्रित कोशिका का स्वतंत्र चित्र-पठन शेष।"
+    },
+    {
+      "koota": "Tara",
+      "maximum": 3,
+      "verses": "6.21, 6.24",
+      "evidenceStatus": "text-supported-score-conventional",
+      "remainingLimit": "3/1.5/0 की आधुनिक अंकीय सारणी की अलग मूल-सारणी तुलना शेष।"
+    },
+    {
+      "koota": "Yoni",
+      "maximum": 4,
+      "verses": "6.21, 6.25–26",
+      "evidenceStatus": "convention-unverified",
+      "remainingLimit": "14×14 की सभी 196 कोशिकाओं की दो प्रकाशित संस्करण-लिप्यंतरणों से अलग-अलग तुलना हो चुकी है; अनेक अंकों में मतभेद हैं। मूल चित्र की पूर्ण स्वतंत्र पुष्टि अभी शेष।"
+    },
+    {
+      "koota": "Graha Maitri",
+      "maximum": 5,
+      "verses": "6.21, 6.27–28",
+      "evidenceStatus": "convention-unverified",
+      "remainingLimit": "7×7 की सभी 49 कोशिकाएँ दो प्रकाशित संस्करण-लिप्यंतरणों से संगत हैं; मूल छवि की हर कोशिका का प्रत्यक्ष स्वतंत्र पाठ अभी अप्रमाणित है।"
+    },
+    {
+      "koota": "Gana",
+      "maximum": 6,
+      "verses": "6.21, 6.29–30, 6.33, 6.36",
+      "evidenceStatus": "text-supported-score-conventional",
+      "remainingLimit": "दिशात्मक 3×3 अंक-सारणी के सभी अंक प्रकाशित मूल श्लोकों से सीधे प्रमाणित नहीं।"
+    },
+    {
+      "koota": "Bhakoot",
+      "maximum": 7,
+      "verses": "6.21, 6.31–33",
+      "evidenceStatus": "text-supported-score-conventional",
+      "remainingLimit": "परिहार से मूल 0/7 अंक नहीं बढ़ते; कुछ अन्य परिहार मार्गों का चरणवार परीक्षण शेष है।"
+    },
+    {
+      "koota": "Nadi",
+      "maximum": 8,
+      "verses": "6.21, 6.34, 6.36",
+      "evidenceStatus": "text-supported-score-conventional",
+      "remainingLimit": "श्लोक 6.35 नाड़ी-परिहार नहीं बल्कि अक्षर-वर्ग विचार है; परिहार से मूल 0/8 अंक नहीं बढ़ते।"
+    }
+  ],
+  "notes": [
+    "11,664 सॉफ्टवेयर-सम्पूर्ण परीक्षण, शास्त्रीय अंक-सारणियों की सभी मूल कोशिकाओं का प्रत्यक्ष छवि-प्रमाण नहीं है।",
+    "वश्य 5×5 और योनि 14×14 का मूल मुद्रित अंकवार सत्यापन शेष है।",
+    "लिखित परिहार नियम मूल 36-अंकीय सारणी का स्कोर नहीं बढ़ाते।",
+    "पारंपरिक ज्योतिषीय परिणाम अनुभवजन्य वैवाहिक या चिकित्सकीय भविष्यवाणी का प्रमाण नहीं हैं।"
+  ]
+}

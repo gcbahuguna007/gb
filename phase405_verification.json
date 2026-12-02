@@ -1,0 +1,15 @@
+{
+  "phase": 405,
+  "base": "Phase404 Full Source",
+  "date": "2026-11-17",
+  "scope": "BTR true astronomical Hindu sunrise UTC evidence, candidate boundary, sunrise-second precision",
+  "node_runtime": "22.16.0 (project requires >=24.12.0)",
+  "source_mjs_tests": {"passed": 1922, "failed": 0, "status": "PASS"},
+  "phase405_targeted_tests": {"passed": 15, "failed": 0, "status": "PASS"},
+  "typescript_ast_syntax": "PASS for changed TS/TSX files (not typechecking)",
+  "declaration_strict_typescript": "PASS",
+  "real_engine_integration": "BLOCKED: ERR_MODULE_NOT_FOUND: tsx",
+  "production_build": "NOT_RUN: Node >=24.12, npm dependencies and real fonts absent",
+  "android_apk": "NOT_RUN: Android SDK/dependencies absent",
+  "font_binaries_distributed": false
+}

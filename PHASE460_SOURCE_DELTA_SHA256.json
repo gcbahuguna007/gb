@@ -1,0 +1,109 @@
+{
+  "phase": 460,
+  "base_archive": "JGB_Phase459_Visibility_Risk_Hardening_Full_Source.zip",
+  "base_archive_sha256": "9fbc9479cf10ff5047883bfacba4f2c65d8d2100028dfe2413a24c236b45e490",
+  "base_version": "1.48.108",
+  "new_version": "1.48.109",
+  "base_android_version_code": 155,
+  "new_android_version_code": 156,
+  "added_before_this_manifest": [
+    "PHASE460_RELEASE_NOTES_HI.md",
+    "PHASE460_SOURCE_INTEGRATION_BUILD_GATES_HI.md",
+    "VERIFY_PHASE460_WINDOWS.cmd",
+    "src/engine/extraPointPresentation.ts",
+    "src/tests/phase460ExtraPointPdfIntegration.test.mjs",
+    "validation/phase460/android_probe.log",
+    "validation/phase460/build_attempt.log",
+    "validation/phase460/focused_before_bump.log",
+    "validation/phase460/selected_regression_496.log",
+    "validation/phase460/typescript_attempt.log",
+    "validation/phase460/version_regression_after_bump.log",
+    "validation/phase460/web_build_probe.log"
+  ],
+  "modified": [
+    "android/app/build.gradle",
+    "package-lock.json",
+    "package.json",
+    "src/engine/extraBodyPdfOverlay.ts",
+    "src/engine/pdfGeneratorEngine.ts",
+    "src/engine/vedicUnicodePdfEngine.ts",
+    "src/tests/phase398CheshtaSafeStudy.test.mjs",
+    "src/tests/phase401GrahaYuddhaAudit.test.mjs",
+    "src/tests/phase402SphutaNatureBhava.test.mjs",
+    "src/tests/phase423CleanSettingsScreen.test.mjs",
+    "src/tests/phase424CompactDescriptions.test.mjs",
+    "src/tests/phase426TransparentBoxedTabs.test.mjs",
+    "src/tests/phase458ExtraBodyVisibility.test.mjs",
+    "validation/PHASE394_BUILD_EVIDENCE.json",
+    "validation/PHASE395_ANDROID_APK_EVIDENCE.json"
+  ],
+  "removed": [],
+  "protected_code_file_integrity": {
+    "src/engine/astronomy.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/lagnaExtrasEngine.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/lagnaExtrasMath.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/upagrahaBoundaryMath.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/vargaEngine.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/shadbalaEngine.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/dashaEngine.ts": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/components/VimshottariToolView.tsx": {
+      "present_in_both": true,
+      "unchanged": true
+    },
+    "src/engine/vimshottariReference.mjs": {
+      "present_in_both": true,
+      "unchanged": true
+    }
+  },
+  "changed_file_sha256": {
+    "PHASE460_RELEASE_NOTES_HI.md": "9dd2b851d16de3cdd115ecc399ccc76f413e2efffe0d42b7d8f79bfe7828e03e",
+    "PHASE460_SOURCE_INTEGRATION_BUILD_GATES_HI.md": "dc53d65caf420efae255a66fa1034745cf6b5aec56ab238618ba6288720aa7ca",
+    "VERIFY_PHASE460_WINDOWS.cmd": "ccda01d6f3aaeea4f7e27133eff98df38f794009cc572f4b4bdd8957b7091e34",
+    "src/engine/extraPointPresentation.ts": "44c424fb28342890794950e2f8418e396fea020e676ab80006120f0612dab131",
+    "src/tests/phase460ExtraPointPdfIntegration.test.mjs": "ec2787918437e16bd4f11487138e9e1616539e85f7c291c0c86c46172da09716",
+    "validation/phase460/android_probe.log": "2b6795f55e6299f14f3d86df9bbb4f0acf1662adcde1c6616f7ae3e22d3df718",
+    "validation/phase460/build_attempt.log": "65fceabb342e2adec6a23d579270b101ca47c6cfb744ed7c7a46f0b09a9c835b",
+    "validation/phase460/focused_before_bump.log": "2021a096d4a1bf413f203f6709758b6a1a50c0bfd30f39c022f9e092b9d8a1cf",
+    "validation/phase460/selected_regression_496.log": "1c9d8aa0001c55fca4c421b57d2ccb74360bf3efad411a66df937ea76085c1c7",
+    "validation/phase460/typescript_attempt.log": "c7450e4f6e756497efb51aaef8947cd7d727dc856d188f92a0900dddff808b9f",
+    "validation/phase460/version_regression_after_bump.log": "f6b3e20742b030760558cf138c49951220444a77b9a38895fe96c15287de01b9",
+    "validation/phase460/web_build_probe.log": "dffd1abb4d8afc561eb319aae9e024d5354846e692477f909e0fe101334925ff",
+    "android/app/build.gradle": "f848abb3ba580ca79b5b4949a1e34f2382ea1c93c5c25167e6f40ba8b2497839",
+    "package-lock.json": "3f4c1d105c3a5c55bc4cc4111aa819b7d8ae2b6ab5925a42195ecdb4331897da",
+    "package.json": "f6b795b23eceae359a3752783dac4f9772bd2d1530f7148d4c9f7d3673cb9f81",
+    "src/engine/extraBodyPdfOverlay.ts": "3072608b02b135e60239bcd4c99402aa6592545b2d6b7b73149b6832ea29b78d",
+    "src/engine/pdfGeneratorEngine.ts": "010358222b7a7137da004d6d24625cb46520d4eee2c290608afa98224e81e358",
+    "src/engine/vedicUnicodePdfEngine.ts": "76bc41237e4e7b9cab7a16e75cbf55194e0f3abd88f4aa1bd872ae5e73f464a3",
+    "src/tests/phase398CheshtaSafeStudy.test.mjs": "f9c935aba723c3fb19027ae7592358042ba3965dbf00d613c755f393c2c5e257",
+    "src/tests/phase401GrahaYuddhaAudit.test.mjs": "14cd477bd5ba22ac0fd5117ad17bf05dd02781a19b6982fbc7b7914e7b79080f",
+    "src/tests/phase402SphutaNatureBhava.test.mjs": "eaa9f63324295d93d4e297486f2378106f7bc0c1f4eac8f493d512ca5425706d",
+    "src/tests/phase423CleanSettingsScreen.test.mjs": "9f0a079613148e10e9cf4a98853fb8f283440d7652766ba93707ca945d26b62a",
+    "src/tests/phase424CompactDescriptions.test.mjs": "e2362c25f0ebfd49525d73e0778b5d9ba8bfb3b5aade84a54daca3ffd8e22839",
+    "src/tests/phase426TransparentBoxedTabs.test.mjs": "30e8bf84fedf69c17ee2b55f2ce458556239df094b3c7d2bb4bdf4ca93e7711f",
+    "src/tests/phase458ExtraBodyVisibility.test.mjs": "e44976e6aefceb8f5a4b5b06261469e99d96be9f4b4429cc43d575e57df2b9c3",
+    "validation/PHASE394_BUILD_EVIDENCE.json": "a3a43e352a8d3ae2bd205643b9fa3ad31802085b75b1ca27b93d3f8d1031bb6c",
+    "validation/PHASE395_ANDROID_APK_EVIDENCE.json": "acda20c51f582e9e372231dc580722c13922041afb038cea623b40125f773046"
+  },
+  "note": "Manifest excludes its own SHA256 to avoid recursion. Baseline is the available Phase459 Risk Hardening Full Source, not an unavailable second PDF-QA source package."
+}

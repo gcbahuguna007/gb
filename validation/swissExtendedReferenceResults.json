@@ -1,0 +1,614 @@
+{
+  "total": 45,
+  "passed": 45,
+  "failed": 0,
+  "maxArcminuteDifference": {
+    "utc": "2026-01-01T00:00:00Z",
+    "planet": "rahuTrue",
+    "expectedTropicalDegrees": 340.96666667,
+    "actualTropicalDegrees": 340.95786337,
+    "absoluteDifferenceArcminutes": 0.5282,
+    "toleranceArcminutes": 1.5,
+    "result": "PASS",
+    "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+  },
+  "supplementary": {
+    "total": 14,
+    "passed": 12,
+    "failed": 2,
+    "rows": [
+      {
+        "id": "1950-01-01 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 23.158681638888886,
+        "actualDegrees": 23.15872514577573,
+        "differenceArcseconds": 0.1566,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "1989-01-01 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 23.703436583333332,
+        "actualDegrees": 23.70344795006775,
+        "differenceArcseconds": 0.0409,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "1990-01-01 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 23.71739608333333,
+        "actualDegrees": 23.71740662399719,
+        "differenceArcseconds": 0.0379,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-01 12:00 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 23.857092333333334,
+        "actualDegrees": 23.857092348572234,
+        "differenceArcseconds": 0.0001,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2019-01-01 12:00 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 24.122537583333333,
+        "actualDegrees": 24.122521708673666,
+        "differenceArcseconds": 0.0571,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2020-01-01 12:00 TT",
+        "kind": "HISTORIC_LAHIRI_AYANAMSHA",
+        "expectedDegrees": 24.136498944444444,
+        "actualDegrees": 24.13648222396577,
+        "differenceArcseconds": 0.0602,
+        "toleranceArcseconds": 2,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "Swiss Raman J1900",
+        "kind": "HISTORIC_OTHER_AYANAMSHA",
+        "expectedDegrees": 21.01444,
+        "actualDegrees": 21.014210020594287,
+        "differenceArcseconds": 0.8279,
+        "toleranceArcseconds": 1,
+        "status": "PASS",
+        "source": "https://github.com/aloistr/swisseph/blob/master/sweph.h"
+      },
+      {
+        "id": "Swiss Krishnamurti-table J1900",
+        "kind": "HISTORIC_OTHER_AYANAMSHA",
+        "expectedDegrees": 22.363889,
+        "actualDegrees": 22.363659020594294,
+        "differenceArcseconds": 0.8279,
+        "toleranceArcseconds": 1,
+        "status": "PASS",
+        "source": "https://github.com/aloistr/swisseph/blob/master/sweph.h"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H1",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 93.18077038888889,
+        "actualDegrees": 93.18071587017653,
+        "differenceArcseconds": 0.1963,
+        "toleranceArcseconds": 6,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H2",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 93.59236005555555,
+        "actualDegrees": 93.81901293081972,
+        "differenceArcseconds": 815.9504,
+        "toleranceArcseconds": 6,
+        "status": "FAIL",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H3",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 94.75037816666666,
+        "actualDegrees": 94.77622699995402,
+        "differenceArcseconds": 93.0558,
+        "toleranceArcseconds": 6,
+        "status": "FAIL",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H4",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 96.37200358333332,
+        "actualDegrees": 96.3719743041022,
+        "differenceArcseconds": 0.1054,
+        "toleranceArcseconds": 6,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H5",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 99.56831747222222,
+        "actualDegrees": 99.56828702870945,
+        "differenceArcseconds": 0.1096,
+        "toleranceArcseconds": 6,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      },
+      {
+        "id": "2000-01-26T08:08:00Z lat=66.562 H6",
+        "kind": "HIGH_LATITUDE_PLACIDUS",
+        "expectedDegrees": 109.23457488888889,
+        "actualDegrees": 109.23451330204057,
+        "differenceArcseconds": 0.2217,
+        "toleranceArcseconds": 6,
+        "status": "PASS",
+        "source": "https://www.astro.com/swisseph-download/doc/swisseph.pdf"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "sun",
+      "expectedTropicalDegrees": 279.73027778,
+      "actualTropicalDegrees": 279.73038223,
+      "absoluteDifferenceArcminutes": 0.00627,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "moon",
+      "expectedTropicalDegrees": 15.71666667,
+      "actualTropicalDegrees": 15.70981238,
+      "absoluteDifferenceArcminutes": 0.41126,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "mercury",
+      "expectedTropicalDegrees": 266.85,
+      "actualTropicalDegrees": 266.84438256,
+      "absoluteDifferenceArcminutes": 0.33705,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "venus",
+      "expectedTropicalDegrees": 236.5,
+      "actualTropicalDegrees": 236.50811791,
+      "absoluteDifferenceArcminutes": 0.48707,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "mars",
+      "expectedTropicalDegrees": 281.06666667,
+      "actualTropicalDegrees": 281.06411037,
+      "absoluteDifferenceArcminutes": 0.15338,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "jupiter",
+      "expectedTropicalDegrees": 230.36666667,
+      "actualTropicalDegrees": 230.3589912,
+      "absoluteDifferenceArcminutes": 0.46053,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "saturn",
+      "expectedTropicalDegrees": 127.38333333,
+      "actualTropicalDegrees": 127.38596129,
+      "absoluteDifferenceArcminutes": 0.15768,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "rahuTrue",
+      "expectedTropicalDegrees": 71.4,
+      "actualTropicalDegrees": 71.39129837,
+      "absoluteDifferenceArcminutes": 0.5221,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-01-01T00:00:00Z",
+      "planet": "rahuMean",
+      "expectedTropicalDegrees": 70.15,
+      "actualTropicalDegrees": 70.15060224,
+      "absoluteDifferenceArcminutes": 0.03613,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "sun",
+      "expectedTropicalDegrees": 141.33111111,
+      "actualTropicalDegrees": 141.33070968,
+      "absoluteDifferenceArcminutes": 0.02409,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "moon",
+      "expectedTropicalDegrees": 120.56666667,
+      "actualTropicalDegrees": 120.56590997,
+      "absoluteDifferenceArcminutes": 0.0454,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "mercury",
+      "expectedTropicalDegrees": 127.21666667,
+      "actualTropicalDegrees": 127.20991533,
+      "absoluteDifferenceArcminutes": 0.40508,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "venus",
+      "expectedTropicalDegrees": 135.96666667,
+      "actualTropicalDegrees": 135.96575571,
+      "absoluteDifferenceArcminutes": 0.05466,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "mars",
+      "expectedTropicalDegrees": 90.73333333,
+      "actualTropicalDegrees": 90.72857038,
+      "absoluteDifferenceArcminutes": 0.28578,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "jupiter",
+      "expectedTropicalDegrees": 229.01666667,
+      "actualTropicalDegrees": 229.01804715,
+      "absoluteDifferenceArcminutes": 0.08283,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "saturn",
+      "expectedTropicalDegrees": 133.61666667,
+      "actualTropicalDegrees": 133.62405081,
+      "absoluteDifferenceArcminutes": 0.44305,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "rahuTrue",
+      "expectedTropicalDegrees": 58.83333333,
+      "actualTropicalDegrees": 58.83334434,
+      "absoluteDifferenceArcminutes": 0.00066,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "1947-08-15T00:00:00Z",
+      "planet": "rahuMean",
+      "expectedTropicalDegrees": 58.18333333,
+      "actualTropicalDegrees": 58.18303769,
+      "absoluteDifferenceArcminutes": 0.01774,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/1900/ae_1947.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "sun",
+      "expectedTropicalDegrees": 280.56861111,
+      "actualTropicalDegrees": 280.56868019,
+      "absoluteDifferenceArcminutes": 0.00414,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "moon",
+      "expectedTropicalDegrees": 66.71666667,
+      "actualTropicalDegrees": 66.71669546,
+      "absoluteDifferenceArcminutes": 0.00173,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "mercury",
+      "expectedTropicalDegrees": 268.65,
+      "actualTropicalDegrees": 268.65128812,
+      "absoluteDifferenceArcminutes": 0.07729,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "venus",
+      "expectedTropicalDegrees": 279.2,
+      "actualTropicalDegrees": 279.20712376,
+      "absoluteDifferenceArcminutes": 0.42743,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "mars",
+      "expectedTropicalDegrees": 282.68333333,
+      "actualTropicalDegrees": 282.68831603,
+      "absoluteDifferenceArcminutes": 0.29896,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "jupiter",
+      "expectedTropicalDegrees": 111.35,
+      "actualTropicalDegrees": 111.35674704,
+      "absoluteDifferenceArcminutes": 0.40482,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "saturn",
+      "expectedTropicalDegrees": 356.16666667,
+      "actualTropicalDegrees": 356.16508905,
+      "absoluteDifferenceArcminutes": 0.09466,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "rahuTrue",
+      "expectedTropicalDegrees": 340.96666667,
+      "actualTropicalDegrees": 340.95786337,
+      "absoluteDifferenceArcminutes": 0.5282,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-01-01T00:00:00Z",
+      "planet": "rahuMean",
+      "expectedTropicalDegrees": 342.16666667,
+      "actualTropicalDegrees": 342.16925307,
+      "absoluteDifferenceArcminutes": 0.15518,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "sun",
+      "expectedTropicalDegrees": 312.12472222,
+      "actualTropicalDegrees": 312.12488398,
+      "absoluteDifferenceArcminutes": 0.00971,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "moon",
+      "expectedTropicalDegrees": 119.91666667,
+      "actualTropicalDegrees": 119.91144311,
+      "absoluteDifferenceArcminutes": 0.31341,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "mercury",
+      "expectedTropicalDegrees": 319.46666667,
+      "actualTropicalDegrees": 319.47329306,
+      "absoluteDifferenceArcminutes": 0.39758,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "venus",
+      "expectedTropicalDegrees": 318.18333333,
+      "actualTropicalDegrees": 318.17802882,
+      "absoluteDifferenceArcminutes": 0.31827,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "mars",
+      "expectedTropicalDegrees": 306.73333333,
+      "actualTropicalDegrees": 306.72796876,
+      "absoluteDifferenceArcminutes": 0.32187,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "jupiter",
+      "expectedTropicalDegrees": 107.36666667,
+      "actualTropicalDegrees": 107.35971813,
+      "absoluteDifferenceArcminutes": 0.41691,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "saturn",
+      "expectedTropicalDegrees": 358.63333333,
+      "actualTropicalDegrees": 358.63853086,
+      "absoluteDifferenceArcminutes": 0.31185,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "rahuTrue",
+      "expectedTropicalDegrees": 339.11666667,
+      "actualTropicalDegrees": 339.11608619,
+      "absoluteDifferenceArcminutes": 0.03483,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-02-01T00:00:00Z",
+      "planet": "rahuMean",
+      "expectedTropicalDegrees": 340.53333333,
+      "actualTropicalDegrees": 340.52768725,
+      "absoluteDifferenceArcminutes": 0.33876,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "sun",
+      "expectedTropicalDegrees": 340.40611111,
+      "actualTropicalDegrees": 340.40618825,
+      "absoluteDifferenceArcminutes": 0.00463,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "moon",
+      "expectedTropicalDegrees": 129.11666667,
+      "actualTropicalDegrees": 129.1174651,
+      "absoluteDifferenceArcminutes": 0.04791,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "mercury",
+      "expectedTropicalDegrees": 351.96666667,
+      "actualTropicalDegrees": 351.97305554,
+      "absoluteDifferenceArcminutes": 0.38333,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "venus",
+      "expectedTropicalDegrees": 353.21666667,
+      "actualTropicalDegrees": 353.21499193,
+      "absoluteDifferenceArcminutes": 0.10048,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "mars",
+      "expectedTropicalDegrees": 328.75,
+      "actualTropicalDegrees": 328.74384561,
+      "absoluteDifferenceArcminutes": 0.36926,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "jupiter",
+      "expectedTropicalDegrees": 105.25,
+      "actualTropicalDegrees": 105.25487691,
+      "absoluteDifferenceArcminutes": 0.29261,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "saturn",
+      "expectedTropicalDegrees": 1.71666667,
+      "actualTropicalDegrees": 1.72192035,
+      "absoluteDifferenceArcminutes": 0.31522,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "rahuTrue",
+      "expectedTropicalDegrees": 338.98333333,
+      "actualTropicalDegrees": 338.97818315,
+      "absoluteDifferenceArcminutes": 0.30901,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    },
+    {
+      "utc": "2026-03-01T00:00:00Z",
+      "planet": "rahuMean",
+      "expectedTropicalDegrees": 339.05,
+      "actualTropicalDegrees": 339.04498265,
+      "absoluteDifferenceArcminutes": 0.30104,
+      "toleranceArcminutes": 1.5,
+      "result": "PASS",
+      "source": "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf"
+    }
+  ]
+}

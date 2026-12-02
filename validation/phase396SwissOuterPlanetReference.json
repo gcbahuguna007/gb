@@ -1,0 +1,1181 @@
+{
+  "phase": 396,
+  "source": "Independent Swiss Ephemeris 2.10.03 Moshier (pyswisseph)",
+  "sidereal": "SIDM_LAHIRI",
+  "referenceOnly": true,
+  "appRuntimeVerified": false,
+  "note": "Fixtures not a passing production Astronomy Engine test",
+  "caseCount": 30,
+  "cases": [
+    {
+      "utc": "1980-05-09T17:45:00Z",
+      "planet": "uranus",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 233.74720169831716,
+        "tropicalLatitudeDeg": 0.2855667174908402,
+        "apparentAyanamshaDeg": 23.579574220179712
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 233.74741059205476,
+          "tropicalLatitudeDeg": 0.2855674211405364,
+          "apparentAyanamshaDeg": 23.579574135709453
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 233.7469928010391,
+          "tropicalLatitudeDeg": 0.28556601373257545,
+          "apparentAyanamshaDeg": 23.57957430442546
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 233.74929053169018,
+          "tropicalLatitudeDeg": 0.2855737487365718,
+          "apparentAyanamshaDeg": 23.579573365268814
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 233.74511262281314,
+          "tropicalLatitudeDeg": 0.28555967464209536,
+          "apparentAyanamshaDeg": 23.579575052635523
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 210.16762747813746,
+        "siderealLatitudeDeg": 0.2855667174908458,
+        "siderealSpeedDegPerDay": -0.04179579854067083
+      }
+    },
+    {
+      "utc": "1980-05-09T17:45:00Z",
+      "planet": "neptune",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 262.14072397928294,
+        "tropicalLatitudeDeg": 1.4063029651731784,
+        "apparentAyanamshaDeg": 23.579574220179712
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 262.14083132315324,
+          "tropicalLatitudeDeg": 1.4063013159958975,
+          "apparentAyanamshaDeg": 23.579574135709453
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 262.14061662725226,
+          "tropicalLatitudeDeg": 1.4063046140741866,
+          "apparentAyanamshaDeg": 23.57957430442546
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 262.14179703879825,
+          "tropicalLatitudeDeg": 1.406286460427304,
+          "apparentAyanamshaDeg": 23.579573365268814
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 262.13965008357184,
+          "tropicalLatitudeDeg": 1.4063194412429003,
+          "apparentAyanamshaDeg": 23.579575052635523
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 238.5611497591032,
+        "siderealLatitudeDeg": 1.406302965173178,
+        "siderealSpeedDegPerDay": -0.021486261509336933
+      }
+    },
+    {
+      "utc": "1980-05-09T17:45:00Z",
+      "planet": "pluto",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 199.6108098913635,
+        "tropicalLatitudeDeg": 17.645552185997136,
+        "apparentAyanamshaDeg": 23.579574220179712
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 199.6109274843154,
+          "tropicalLatitudeDeg": 17.64557631642862,
+          "apparentAyanamshaDeg": 23.579574135709453
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 199.61069230512584,
+          "tropicalLatitudeDeg": 17.645528051924842,
+          "apparentAyanamshaDeg": 23.57957430442546
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 199.61198615440446,
+          "tropicalLatitudeDeg": 17.645793320130792,
+          "apparentAyanamshaDeg": 23.579573365268814
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 199.60963436531966,
+          "tropicalLatitudeDeg": 17.645310674983197,
+          "apparentAyanamshaDeg": 23.579575052635523
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 176.03123567118377,
+        "siderealLatitudeDeg": 17.645552185997136,
+        "siderealSpeedDegPerDay": -0.02353471577699427
+      }
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planet": "uranus",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 314.8092231658263,
+        "tropicalLatitudeDeg": -0.6583328776085637,
+        "apparentAyanamshaDeg": 23.853222486029065
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 314.8089714525664,
+          "tropicalLatitudeDeg": -0.6583341064120938,
+          "apparentAyanamshaDeg": 23.8532222850473
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 314.80947489031564,
+          "tropicalLatitudeDeg": -0.6583316490140735,
+          "apparentAyanamshaDeg": 23.853222687237402
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 314.8067065324615,
+          "tropicalLatitudeDeg": -0.6583451747767747,
+          "apparentAyanamshaDeg": 23.85322048639175
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 314.8117409112193,
+          "tropicalLatitudeDeg": -0.6583206007573474,
+          "apparentAyanamshaDeg": 23.853224508317226
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 290.9560006797972,
+        "siderealLatitudeDeg": -0.6583328776085626,
+        "siderealSpeedDegPerDay": 0.05030338209110133
+      }
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planet": "neptune",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 303.19298122364415,
+        "tropicalLatitudeDeg": 0.23499118275176933,
+        "apparentAyanamshaDeg": 23.853222486029065
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 303.1928033749035,
+          "tropicalLatitudeDeg": 0.23499232633362938,
+          "apparentAyanamshaDeg": 23.8532222850473
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 303.19315907735887,
+          "tropicalLatitudeDeg": 0.2349900392187375,
+          "apparentAyanamshaDeg": 23.853222687237402
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 303.19120297863833,
+          "tropicalLatitudeDeg": 0.23500262064080057,
+          "apparentAyanamshaDeg": 23.85322048639175
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 303.19476001112133,
+          "tropicalLatitudeDeg": 0.23497974956835274,
+          "apparentAyanamshaDeg": 23.853224508317226
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 279.3397587376151,
+        "siderealLatitudeDeg": 0.23499118275176575,
+        "siderealSpeedDegPerDay": 0.03552989299734957
+      }
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "planet": "pluto",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 251.45470884674097,
+        "tropicalLatitudeDeg": 10.855202461622458,
+        "apparentAyanamshaDeg": 23.853222486029065
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 251.45453307666529,
+          "tropicalLatitudeDeg": 10.85519515438839,
+          "apparentAyanamshaDeg": 23.8532222850473
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 251.4548846110813,
+          "tropicalLatitudeDeg": 10.85520977105512,
+          "apparentAyanamshaDeg": 23.853222687237402
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 251.45295086469847,
+          "tropicalLatitudeDeg": 10.855129491371748,
+          "apparentAyanamshaDeg": 23.85322048639175
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 251.45646621014484,
+          "tropicalLatitudeDeg": 10.8552756574242,
+          "apparentAyanamshaDeg": 23.853224508317226
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 227.60148636071187,
+        "siderealLatitudeDeg": 10.855202461622458,
+        "siderealSpeedDegPerDay": 0.03511303107945256
+      }
+    },
+    {
+      "utc": "2010-07-14T05:30:00Z",
+      "planet": "uranus",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 0.5625104416696979,
+        "tropicalLatitudeDeg": -0.7647356414481803,
+        "apparentAyanamshaDeg": 24.00917937438527
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 0.5625446567362932,
+          "tropicalLatitudeDeg": -0.764732781024208,
+          "apparentAyanamshaDeg": 24.009179202532543
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 0.5624762062968884,
+          "tropicalLatitudeDeg": -0.7647385017890354,
+          "apparentAyanamshaDeg": 24.009179545801224
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 0.5628516811512089,
+          "tropicalLatitudeDeg": -0.7647070333250088,
+          "apparentAyanamshaDeg": 24.00917763609322
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 0.5621671794582042,
+          "tropicalLatitudeDeg": -0.7647642409639969,
+          "apparentAyanamshaDeg": 24.009181068997755
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 336.5533310672844,
+        "siderealLatitudeDeg": -0.7647356414481798,
+        "siderealSpeedDegPerDay": -0.006879251573008671
+      }
+    },
+    {
+      "utc": "2010-07-14T05:30:00Z",
+      "planet": "neptune",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 328.22735046979517,
+        "tropicalLatitudeDeg": -0.4758817002029973,
+        "apparentAyanamshaDeg": 24.00917937438527
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 328.22745285755445,
+          "tropicalLatitudeDeg": -0.4758799584461602,
+          "apparentAyanamshaDeg": 24.009179202532543
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 328.2272480728621,
+          "tropicalLatitudeDeg": -0.4758834418655774,
+          "apparentAyanamshaDeg": 24.009179545801224
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 328.22837393430433,
+          "tropicalLatitudeDeg": -0.4758642783491502,
+          "apparentAyanamshaDeg": 24.00917763609322
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 328.2263260862607,
+          "tropicalLatitudeDeg": -0.475899112584065,
+          "apparentAyanamshaDeg": 24.009181068997755
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 304.21817109540984,
+        "siderealLatitudeDeg": -0.4758817002029954,
+        "siderealSpeedDegPerDay": -0.020512626500593288
+      }
+    },
+    {
+      "utc": "2010-07-14T05:30:00Z",
+      "planet": "pluto",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 273.6479716430256,
+        "tropicalLatitudeDeg": 5.084981645033216,
+        "apparentAyanamshaDeg": 24.00917937438527
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 273.64809186133954,
+          "tropicalLatitudeDeg": 5.084994565750187,
+          "apparentAyanamshaDeg": 24.009179202532543
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 273.6478514275659,
+          "tropicalLatitudeDeg": 5.0849687231784495,
+          "apparentAyanamshaDeg": 24.009179545801224
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 273.64917401043556,
+          "tropicalLatitudeDeg": 5.08511080199451,
+          "apparentAyanamshaDeg": 24.00917763609322
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 273.64676966924026,
+          "tropicalLatitudeDeg": 5.084852376282083,
+          "apparentAyanamshaDeg": 24.009181068997755
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 249.63879226864034,
+        "siderealLatitudeDeg": 5.084981645033216,
+        "siderealSpeedDegPerDay": -0.02407756268628098
+      }
+    },
+    {
+      "utc": "2026-11-17T12:30:00Z",
+      "planet": "uranus",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 64.02749058719512,
+        "tropicalLatitudeDeg": -0.14931138996342713,
+        "apparentAyanamshaDeg": 24.234901369856537
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 64.02769743924924,
+          "tropicalLatitudeDeg": -0.14931210098858574,
+          "apparentAyanamshaDeg": 24.234901214685237
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 64.02728373121138,
+          "tropicalLatitudeDeg": -0.1493106788742931,
+          "apparentAyanamshaDeg": 24.234901524763497
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 64.02955892194605,
+          "tropicalLatitudeDeg": -0.14931849735997618,
+          "apparentAyanamshaDeg": 24.234899806219833
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 64.02542184270769,
+          "tropicalLatitudeDeg": -0.14930427619568182,
+          "apparentAyanamshaDeg": 24.234902907060334
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 39.792589217338595,
+        "siderealLatitudeDeg": -0.14931138996342852,
+        "siderealSpeedDegPerDay": -0.04140162767326817
+      }
+    },
+    {
+      "utc": "2026-11-17T12:30:00Z",
+      "planet": "neptune",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 1.7936182915914476,
+        "tropicalLatitudeDeg": -1.4065964247584999,
+        "apparentAyanamshaDeg": 24.234901369856537
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 1.7936874955508177,
+          "tropicalLatitudeDeg": -1.406599191379373,
+          "apparentAyanamshaDeg": 24.234901214685237
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 1.7935490995971783,
+          "tropicalLatitudeDeg": -1.4065936579282567,
+          "apparentAyanamshaDeg": 24.234901524763497
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 1.7943108699860904,
+          "tropicalLatitudeDeg": -1.406624081749629,
+          "apparentAyanamshaDeg": 24.234899806219833
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 1.7929269108240509,
+          "tropicalLatitudeDeg": -1.4065687472325408,
+          "apparentAyanamshaDeg": 24.234902907060334
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 337.5587169217349,
+        "siderealLatitudeDeg": -1.4065964247585003,
+        "siderealSpeedDegPerDay": -0.013870522666349193
+      }
+    },
+    {
+      "utc": "2026-11-17T12:30:00Z",
+      "planet": "pluto",
+      "source": "Phase391 four epochs",
+      "center": {
+        "tropicalLongitudeDeg": 303.31652700865135,
+        "tropicalLatitudeDeg": -4.262006045910733,
+        "apparentAyanamshaDeg": 24.234901369856537
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 303.3164514597332,
+          "tropicalLatitudeDeg": -4.262008832251688,
+          "apparentAyanamshaDeg": 24.234901214685237
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 303.31660256793646,
+          "tropicalLatitudeDeg": -4.2620032599250735,
+          "apparentAyanamshaDeg": 24.234901524763497
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 303.31577198732555,
+          "tropicalLatitudeDeg": -4.262033924590482,
+          "apparentAyanamshaDeg": 24.234899806219833
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 303.31728309005825,
+          "tropicalLatitudeDeg": -4.261978201259733,
+          "apparentAyanamshaDeg": 24.234902907060334
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 279.08162563879483,
+        "siderealLatitudeDeg": -4.262006045910733,
+        "siderealSpeedDegPerDay": 0.015079879924483173
+      }
+    },
+    {
+      "utc": "2020-01-10T03:57:01Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 32.65022377874973,
+        "tropicalLatitudeDeg": -0.48882140172222804,
+        "apparentAyanamshaDeg": 24.132299926085057
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 32.650227721773526,
+          "tropicalLatitudeDeg": -0.48882409644718083,
+          "apparentAyanamshaDeg": 24.13229951476692
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 32.6502198573677,
+          "tropicalLatitudeDeg": -0.4888187069713756,
+          "apparentAyanamshaDeg": 24.13230033736955
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 32.650264184999834,
+          "tropicalLatitudeDeg": -0.48884834806845523,
+          "apparentAyanamshaDeg": 24.132295811551444
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 32.65018553995199,
+          "tropicalLatitudeDeg": -0.48879445330207716,
+          "apparentAyanamshaDeg": 24.132304037242694
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 8.517923852664675,
+        "siderealLatitudeDeg": -0.48882140172222766,
+        "siderealSpeedDegPerDay": -0.0008687369818354995
+      }
+    },
+    {
+      "utc": "2020-01-11T03:57:01Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 32.64986958869986,
+        "tropicalLatitudeDeg": -0.4882820791964477,
+        "apparentAyanamshaDeg": 24.13238014886995
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 32.64986921529072,
+          "tropicalLatitudeDeg": -0.48828477748355,
+          "apparentAyanamshaDeg": 24.132379764565822
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 32.6498699837963,
+          "tropicalLatitudeDeg": -0.48827938090087336,
+          "apparentAyanamshaDeg": 24.1323805329392
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 32.64986682079413,
+          "tropicalLatitudeDeg": -0.4883090613436394,
+          "apparentAyanamshaDeg": 24.132376295417572
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 32.64987450610245,
+          "tropicalLatitudeDeg": -0.4882550955702834,
+          "apparentAyanamshaDeg": 24.13238397884147
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 8.517489439829905,
+        "siderealLatitudeDeg": -0.4882820791964525,
+        "siderealSpeedDegPerDay": -1.0850869728888607e-08
+      }
+    },
+    {
+      "utc": "2020-01-12T03:57:01Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 32.65037530445236,
+        "tropicalLatitudeDeg": -0.4877421647477115,
+        "apparentAyanamshaDeg": 24.13245114318184
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 32.650370646830176,
+          "tropicalLatitudeDeg": -0.4877448654062911,
+          "apparentAyanamshaDeg": 24.13245082233838
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 32.65037998349489,
+          "tropicalLatitudeDeg": -0.4877394640833623,
+          "apparentAyanamshaDeg": 24.132451463638276
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 32.65032968794047,
+          "tropicalLatitudeDeg": -0.4877691709048397,
+          "apparentAyanamshaDeg": 24.132447917420397
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 32.65042305724166,
+          "tropicalLatitudeDeg": -0.48771515769274,
+          "apparentAyanamshaDeg": 24.132454330243313
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 8.517924161270534,
+        "siderealLatitudeDeg": -0.48774216474771487,
+        "siderealSpeedDegPerDay": 0.0008695426375239655
+      }
+    },
+    {
+      "utc": "2020-08-14T12:34:35Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 40.691397974168034,
+        "tropicalLatitudeDeg": -0.46234413786496614,
+        "apparentAyanamshaDeg": 24.14064305633007
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 40.69139351333648,
+          "tropicalLatitudeDeg": -0.46234281058532095,
+          "apparentAyanamshaDeg": 24.14064275490907
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 40.69140241474975,
+          "tropicalLatitudeDeg": -0.4623454651202027,
+          "apparentAyanamshaDeg": 24.140643357912552
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 40.6913524382751,
+          "tropicalLatitudeDeg": -0.46233086407395446,
+          "apparentAyanamshaDeg": 24.14064004947503
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 40.69144145239428,
+          "tropicalLatitudeDeg": -0.4623574094039395,
+          "apparentAyanamshaDeg": 24.140646079332356
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 16.550754917837967,
+        "siderealLatitudeDeg": -0.4623441378649665,
+        "siderealSpeedDegPerDay": 0.0008298833199225084
+      }
+    },
+    {
+      "utc": "2020-08-15T12:34:35Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 40.69187563370042,
+        "tropicalLatitudeDeg": -0.46260913684335075,
+        "apparentAyanamshaDeg": 24.14070578697259
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 40.69187530210659,
+          "tropicalLatitudeDeg": -0.46260781412950686,
+          "apparentAyanamshaDeg": 24.140705465575028
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 40.69187594461798,
+          "tropicalLatitudeDeg": -0.4626104595403543,
+          "apparentAyanamshaDeg": 24.140706108400078
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 40.69187138539421,
+          "tropicalLatitudeDeg": -0.46259590864892075,
+          "apparentAyanamshaDeg": 24.140702574470012
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 40.69187780986842,
+          "tropicalLatitudeDeg": -0.46262236272861235,
+          "apparentAyanamshaDeg": 24.140709002467506
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 16.551169846727838,
+        "siderealLatitudeDeg": -0.46260913684335175,
+        "siderealSpeedDegPerDay": 1.6410606098345168e-08
+      }
+    },
+    {
+      "utc": "2020-08-16T12:34:35Z",
+      "planet": "uranus",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 40.69152440201701,
+        "tropicalLatitudeDeg": -0.4628732116546545,
+        "apparentAyanamshaDeg": 24.14076959229132
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 40.69152823068792,
+          "tropicalLatitudeDeg": -0.46287189362259,
+          "apparentAyanamshaDeg": 24.140769281171362
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 40.69152055256773,
+          "tropicalLatitudeDeg": -0.46287452966185405,
+          "apparentAyanamshaDeg": 24.140769903274062
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 40.6915617486652,
+          "tropicalLatitudeDeg": -0.4628600302444774,
+          "apparentAyanamshaDeg": 24.140766475066254
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 40.69148496697693,
+          "tropicalLatitudeDeg": -0.4628863906877889,
+          "apparentAyanamshaDeg": 24.140772695805772
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 16.550754809725692,
+        "siderealLatitudeDeg": -0.4628732116546521,
+        "siderealSpeedDegPerDay": -0.0008299724193199915
+      }
+    },
+    {
+      "utc": "2020-06-22T01:16:48Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 350.9597520681687,
+        "tropicalLatitudeDeg": -1.0723745924549413,
+        "apparentAyanamshaDeg": 24.13832808622767
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 350.95974893827366,
+          "tropicalLatitudeDeg": -1.0723708593234387,
+          "apparentAyanamshaDeg": 24.138327691232565
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 350.95975518437865,
+          "tropicalLatitudeDeg": -1.0723783255686603,
+          "apparentAyanamshaDeg": 24.138328481199128
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 350.9597201532164,
+          "tropicalLatitudeDeg": -1.0723372600334107,
+          "apparentAyanamshaDeg": 24.13832413534772
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 350.95978261564073,
+          "tropicalLatitudeDeg": -1.0724119225265376,
+          "apparentAyanamshaDeg": 24.138332034742778
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 326.82142398194105,
+        "siderealLatitudeDeg": -1.072374592454942,
+        "siderealSpeedDegPerDay": 0.000545680897053713
+      }
+    },
+    {
+      "utc": "2020-06-23T01:16:48Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 350.9601021897418,
+        "tropicalLatitudeDeg": -1.0731207273014929,
+        "apparentAyanamshaDeg": 24.138405511763892
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 350.9601018099628,
+          "tropicalLatitudeDeg": -1.0731169991611704,
+          "apparentAyanamshaDeg": 24.138405137846792
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 350.9601025564874,
+          "tropicalLatitudeDeg": -1.07312445541479,
+          "apparentAyanamshaDeg": 24.138405885494624
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 350.96009776369584,
+          "tropicalLatitudeDeg": -1.0730834447201139,
+          "apparentAyanamshaDeg": 24.138401764333977
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 350.9601052344937,
+          "tropicalLatitudeDeg": -1.073158007238854,
+          "apparentAyanamshaDeg": 24.13840924055754
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 326.82169667797797,
+        "siderealLatitudeDeg": -1.0731207273014922,
+        "siderealSpeedDegPerDay": -8.574972269830763e-10
+      }
+    },
+    {
+      "utc": "2020-06-24T01:16:48Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 350.9598998658167,
+        "tropicalLatitudeDeg": -1.0738658044199647,
+        "apparentAyanamshaDeg": 24.13847558655847
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 350.95990225940847,
+          "tropicalLatitudeDeg": -1.073862081857528,
+          "apparentAyanamshaDeg": 24.1384752638856
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 350.9598974592983,
+          "tropicalLatitudeDeg": -1.073869526951336,
+          "apparentAyanamshaDeg": 24.138475908913417
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 350.95992317052287,
+          "tropicalLatitudeDeg": -1.0738285774764509,
+          "apparentAyanamshaDeg": 24.13847234560484
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 350.959875170361,
+          "tropicalLatitudeDeg": -1.073903028431426,
+          "apparentAyanamshaDeg": 24.138478795715166
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 326.8214242792582,
+        "siderealLatitudeDeg": -1.0738658044199654,
+        "siderealSpeedDegPerDay": -0.0005444496361090226
+      }
+    },
+    {
+      "utc": "2020-11-28T02:34:19Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 348.1628526840403,
+        "tropicalLatitudeDeg": -1.0971146995442935,
+        "apparentAyanamshaDeg": 24.14411371050219
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 348.16285537049697,
+          "tropicalLatitudeDeg": -1.0971170984991085,
+          "apparentAyanamshaDeg": 24.144113527143407
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 348.1628500124135,
+          "tropicalLatitudeDeg": -1.097112300544886,
+          "apparentAyanamshaDeg": 24.14411389413192
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 348.16288020072153,
+          "tropicalLatitudeDeg": -1.0971386869138753,
+          "apparentAyanamshaDeg": 24.144111889074683
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 348.1628266243991,
+          "tropicalLatitudeDeg": -1.0970907073751726,
+          "apparentAyanamshaDeg": 24.14411555902359
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 324.01873897353806,
+        "siderealLatitudeDeg": -1.0971146995442949,
+        "siderealSpeedDegPerDay": -0.0005724663896573901
+      }
+    },
+    {
+      "utc": "2020-11-29T02:34:19Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 348.1626086801515,
+        "tropicalLatitudeDeg": -1.096633980888923,
+        "apparentAyanamshaDeg": 24.144156020254478
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 348.1626084469571,
+          "tropicalLatitudeDeg": -1.09663638888617,
+          "apparentAyanamshaDeg": 24.144155780167704
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 348.1626089277955,
+          "tropicalLatitudeDeg": -1.0966315728490843,
+          "apparentAyanamshaDeg": 24.144156260630968
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 348.1626070089342,
+          "tropicalLatitudeDeg": -1.0966580589557442,
+          "apparentAyanamshaDeg": 24.144153632424644
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 348.1626118132561,
+          "tropicalLatitudeDeg": -1.0966098985826478,
+          "apparentAyanamshaDeg": 24.144158437054745
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 324.01845265989704,
+        "siderealLatitudeDeg": -1.0966339808889232,
+        "siderealSpeedDegPerDay": -4.603865303359698e-09
+      }
+    },
+    {
+      "utc": "2020-11-30T02:34:19Z",
+      "planet": "neptune",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 348.1629490490848,
+        "tropicalLatitudeDeg": -1.0961515682710148,
+        "apparentAyanamshaDeg": 24.144209776493184
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 348.16294589237447,
+          "tropicalLatitudeDeg": -1.0961539841662202,
+          "apparentAyanamshaDeg": 24.144209480084456
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 348.16295221880694,
+          "tropicalLatitudeDeg": -1.0961491523368716,
+          "apparentAyanamshaDeg": 24.144210073167912
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 348.16291814500977,
+          "tropicalLatitudeDeg": -1.0961757255840865,
+          "apparentAyanamshaDeg": 24.1442068244139
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 348.1629814128126,
+          "tropicalLatitudeDeg": -1.096127407297262,
+          "apparentAyanamshaDeg": 24.144212755171786
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 324.0187392725916,
+        "siderealLatitudeDeg": -1.0961515682710166,
+        "siderealSpeedDegPerDay": 0.0005733584112057671
+      }
+    },
+    {
+      "utc": "2020-04-24T16:40:04Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 294.99182116010917,
+        "tropicalLatitudeDeg": -0.8516115561172665,
+        "apparentAyanamshaDeg": 24.135691770958562
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 294.9918185452041,
+          "tropicalLatitudeDeg": -0.851601765840557,
+          "apparentAyanamshaDeg": 24.135691607417584
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 294.9918237643542,
+          "tropicalLatitudeDeg": -0.8516213465808377,
+          "apparentAyanamshaDeg": 24.135691934798988
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 294.99179446443,
+          "tropicalLatitudeDeg": -0.8515136533396633,
+          "apparentAyanamshaDeg": 24.135690149020018
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 294.9918466609351,
+          "tropicalLatitudeDeg": -0.8517094600425472,
+          "apparentAyanamshaDeg": 24.135693422846774
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 270.8561293891506,
+        "siderealLatitudeDeg": -0.8516115561172695,
+        "siderealSpeedDegPerDay": 0.0004893015192745662
+      }
+    },
+    {
+      "utc": "2020-04-25T16:40:04Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 294.9921043271034,
+        "tropicalLatitudeDeg": -0.8535698267139439,
+        "apparentAyanamshaDeg": 24.135730468612174
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 294.9921040993208,
+          "tropicalLatitudeDeg": -0.8535600344693863,
+          "apparentAyanamshaDeg": 24.135730246038722
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 294.9921045454319,
+          "tropicalLatitudeDeg": -0.853579619008248,
+          "apparentAyanamshaDeg": 24.135730691467902
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 294.9921015070906,
+          "tropicalLatitudeDeg": -0.8534719043078778,
+          "apparentAyanamshaDeg": 24.135728255617572
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 294.99210595537505,
+          "tropicalLatitudeDeg": -0.8536677500608709,
+          "apparentAyanamshaDeg": 24.13573270983937
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 270.8563738584912,
+        "siderealLatitudeDeg": -0.8535698267139498,
+        "siderealSpeedDegPerDay": 7.409415880061713e-09
+      }
+    },
+    {
+      "utc": "2020-04-26T16:40:04Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 294.99191002763865,
+        "tropicalLatitudeDeg": -0.8555284368001259,
+        "apparentAyanamshaDeg": 24.13578029353662
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 294.9919121872719,
+          "tropicalLatitudeDeg": -0.8555186430736642,
+          "apparentAyanamshaDeg": 24.135780020330802
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 294.99190785474843,
+          "tropicalLatitudeDeg": -0.855538230543726,
+          "apparentAyanamshaDeg": 24.135780566958353
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 294.991931090926,
+          "tropicalLatitudeDeg": -0.8554304997017742,
+          "apparentAyanamshaDeg": 24.135777571264885
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 294.991887764468,
+          "tropicalLatitudeDeg": -0.8556263745589379,
+          "apparentAyanamshaDeg": 24.135783037393583
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 270.85612973410207,
+        "siderealLatitudeDeg": -0.8555284368001168,
+        "siderealSpeedDegPerDay": -0.00048786685442691284
+      }
+    },
+    {
+      "utc": "2020-10-03T14:17:03Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 292.4867594435735,
+        "tropicalLatitudeDeg": -1.1004472678180293,
+        "apparentAyanamshaDeg": 24.142070220506625
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 292.4867618568354,
+          "tropicalLatitudeDeg": -1.1004423644591663,
+          "apparentAyanamshaDeg": 24.142070189528976
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 292.4867570437528,
+          "tropicalLatitudeDeg": -1.1004521711234454,
+          "apparentAyanamshaDeg": 24.142070251689
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 292.4867841264417,
+          "tropicalLatitudeDeg": -1.100398230456135,
+          "apparentAyanamshaDeg": 24.142069919877734
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 292.4867359995409,
+          "tropicalLatitudeDeg": -1.1004962973109946,
+          "apparentAyanamshaDeg": 24.142070541595988
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 268.34468922306684,
+        "siderealLatitudeDeg": -1.1004472678180321,
+        "siderealSpeedDegPerDay": -0.0004874914685207761
+      }
+    },
+    {
+      "utc": "2020-10-04T14:17:03Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 292.48652630711706,
+        "tropicalLatitudeDeg": -1.1014263866145901,
+        "apparentAyanamshaDeg": 24.14208095755018
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 292.48652623502124,
+          "tropicalLatitudeDeg": -1.1014214984934,
+          "apparentAyanamshaDeg": 24.142080879500913
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 292.4865263916555,
+          "tropicalLatitudeDeg": -1.101431274554385,
+          "apparentAyanamshaDeg": 24.142081035860585
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 292.48652614937015,
+          "tropicalLatitudeDeg": -1.1013775029269182,
+          "apparentAyanamshaDeg": 24.142080188775406
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 292.48652771161704,
+          "tropicalLatitudeDeg": -1.101475262782932,
+          "apparentAyanamshaDeg": 24.142081752438205
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 268.3444453495669,
+        "siderealLatitudeDeg": -1.101426386614591,
+        "siderealSpeedDegPerDay": -1.1966965243385757e-08
+      }
+    },
+    {
+      "utc": "2020-10-05T14:17:03Z",
+      "planet": "pluto",
+      "source": "Swiss detected station ±1 day",
+      "center": {
+        "tropicalLongitudeDeg": 292.4867916422644,
+        "tropicalLatitudeDeg": -1.102402522722671,
+        "apparentAyanamshaDeg": 24.142102020513207
+      },
+      "samples": {
+        "minusShort": {
+          "tropicalLongitudeDeg": 292.48678907033235,
+          "tropicalLatitudeDeg": -1.102397649158435,
+          "apparentAyanamshaDeg": 24.142101887508932
+        },
+        "plusShort": {
+          "tropicalLongitudeDeg": 292.48679422488107,
+          "tropicalLatitudeDeg": -1.1024073961132674,
+          "apparentAyanamshaDeg": 24.142102153799318
+        },
+        "minusWide": {
+          "tropicalLongitudeDeg": 292.48676649767185,
+          "tropicalLatitudeDeg": -1.1023537839953785,
+          "apparentAyanamshaDeg": 24.142100703155233
+        },
+        "plusWide": {
+          "tropicalLongitudeDeg": 292.4868180379225,
+          "tropicalLatitudeDeg": -1.1024512544081804,
+          "apparentAyanamshaDeg": 24.142103366059295
+        },
+        "shortHalfIntervalDays": 0.005,
+        "wideHalfIntervalDays": 0.05
+      },
+      "swiss": {
+        "siderealLongitudeDeg": 268.34468962175123,
+        "siderealLatitudeDeg": -1.1024025227226784,
+        "siderealSpeedDegPerDay": 0.0004887814930159653
+      }
+    }
+  ]
+}

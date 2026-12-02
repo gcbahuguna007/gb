@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {parseVerifiedCoordinateCsv,findCoordinates} from '../engine/indiaLgdCoordinates.ts';
+const header='unit,lgdCode,stateCode,districtCode,latitude,longitude,source,sourceId,accuracy';
+const row='TEHSIL,100,3,22,31.1,75.2,Survey,REF-1,surveyed';
+const records=parseVerifiedCoordinateCsv(`${header}\n${row}`);
+assert.equal(records.length,1);
+assert.equal(findCoordinates(records,'TEHSIL','100','3','22')?.latitude,31.1);
+assert.equal(findCoordinates(records,'BLOCK','100','3','22'),undefined);
+assert.throws(()=>parseVerifiedCoordinateCsv(`${header}\n${row}\n${row}`));
+assert.throws(()=>parseVerifiedCoordinateCsv(`${header}\nTEHSIL,100,3,22,91,75,Survey,REF-1,surveyed`));
+assert.throws(()=>parseVerifiedCoordinateCsv(`${header}\nTEHSIL,100,3,22,31,75,,,surveyed`));
+console.log('PASS 6 coordinate validation assertions');

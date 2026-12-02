@@ -1,0 +1,15 @@
+Stage2 v1.46.32 — changes from Phase267 v1.46.31 full source
+src/engine/masterCalculationIntegrity.mjs
+src/engine/masterCalculationEngine.ts
+src/engine/phase265OneClick3503.ts
+src/components/SutraOneClick3503Panel.tsx
+src/components/KundliManagerView.tsx
+src/tests/masterCalculationStage2.test.mjs
+package.json
+package-lock.json
+android/app/build.gradle
+STAGE2_MASTER_CALCULATION_REPORT_HI.md
+STAGE2_BUILD_QA_HI.md
+STAGE2_CHANGED_FILES.txt
+validation/JGB_Master_Defect_Completion_Register_Stage2_v1.46.32.xlsx
+JGB_MASTER_DEFECT_COMPLETION_REGISTER_HI.md

@@ -1,0 +1,54 @@
+{
+  "phase": 292,
+  "source_archive": "JGB_Phase291_UI_Accessibility_Card_Repairs_Source.zip",
+  "source_sha256": "eed4c21f00649bed0fc74f33dd619ef4d06610d0b635fff306ddbfcf4297951b",
+  "source_mjs_tests": {
+    "passed": 701,
+    "failed": 0
+  },
+  "typescript_parser": {
+    "files": 789,
+    "parse_errors": 0
+  },
+  "chromium_fixture": {
+    "widths": [
+      320,
+      360,
+      390,
+      412,
+      768
+    ],
+    "scales": [
+      100,
+      150
+    ],
+    "layout_tests_passed": 10,
+    "palette_checks_passed": 4,
+    "scope": "isolated browser fixture, not full React app"
+  },
+  "formula_integrity_exit": 0,
+  "font_setup": {
+    "user_font_install_qa": "6/6 pass in temporary dir; no binaries distributed",
+    "noto_assets_present_in_source": false,
+    "strict_release_preflight": "FAIL (missing Noto fonts)"
+  },
+  "full_build_verified": false,
+  "android_apk_verified": false,
+  "changes": [
+    "src/App.tsx",
+    "src/components/KundliMatchmakingView.tsx",
+    "src/components/ScreenExportMenu.tsx",
+    "src/components/BottomNavigationBar.tsx",
+    "src/hooks/useFullscreenDialogFocus.ts",
+    "src/index.css",
+    "package.json",
+    "src/tests/phase291UiRepair.test.mjs"
+  ],
+  "added": [
+    "src/tests/phase292UiCompletion.test.mjs",
+    "PREPARE_PHASE292_RELEASE_WINDOWS.cmd",
+    "PHASE292_EIGHT_UI_ISSUES_REPAIR_HI.md",
+    "PHASE292_VERIFICATION_MANIFEST.json",
+    "validation/PHASE292_Responsive_Browser_Results.json"
+  ]
+}

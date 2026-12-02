@@ -1,0 +1,2928 @@
+{
+  "source": "PySwissEph 2.10.03 Moshier; geocentric sidereal Lahiri, independent of app",
+  "scope": "108 lunar-pada cusp crossings, 30-second bracketing; lunar app engine not executed",
+  "flags": 65540,
+  "cuspCount": 108,
+  "samplingSeconds": [
+    -30,
+    30
+  ],
+  "cases": [
+    {
+      "index": 1,
+      "boundarySector": 28,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-01T00:09:53.986Z",
+      "moonDegAtCrossing": 93.333333335168,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-01T00:09:23.986Z",
+          "siderealMoonDeg": 93.328427570417,
+          "nakshatraIndex": 6,
+          "padaSector": 27,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.660747
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-01T00:10:23.986Z",
+          "siderealMoonDeg": 93.338239068728,
+          "nakshatraIndex": 7,
+          "padaSector": 28,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.660647
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "boundarySector": 29,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-01T05:50:22.654Z",
+      "moonDegAtCrossing": 96.666666667046,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-01T05:49:52.654Z",
+          "siderealMoonDeg": 96.661782265687,
+          "nakshatraIndex": 7,
+          "padaSector": 28,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.583844
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-01T05:50:52.654Z",
+          "siderealMoonDeg": 96.671551036943,
+          "nakshatraIndex": 7,
+          "padaSector": 29,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.583733
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "boundarySector": 30,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-01T11:32:21.339Z",
+      "moonDegAtCrossing": 99.999999995274,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-01T11:31:51.339Z",
+          "siderealMoonDeg": 99.995137161269,
+          "nakshatraIndex": 7,
+          "padaSector": 29,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.506219
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-01T11:32:51.339Z",
+          "siderealMoonDeg": 100.004862797695,
+          "nakshatraIndex": 7,
+          "padaSector": 30,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.506072
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "boundarySector": 31,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-01T17:15:51.466Z",
+      "moonDegAtCrossing": 103.333333330319,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-01T17:15:21.466Z",
+          "siderealMoonDeg": 103.328492156404,
+          "nakshatraIndex": 7,
+          "padaSector": 30,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.428237
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-01T17:16:21.466Z",
+          "siderealMoonDeg": 103.338174472698,
+          "nakshatraIndex": 7,
+          "padaSector": 31,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.428102
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "boundarySector": 32,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-01T23:00:54.028Z",
+      "moonDegAtCrossing": 106.666666669009,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-01T23:00:24.028Z",
+          "siderealMoonDeg": 106.661847146443,
+          "nakshatraIndex": 7,
+          "padaSector": 31,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.350273
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-01T23:01:24.028Z",
+          "siderealMoonDeg": 106.671486160308,
+          "nakshatraIndex": 8,
+          "padaSector": 32,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.350177
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "boundarySector": 33,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-02T04:47:29.618Z",
+      "moonDegAtCrossing": 109.999999998298,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-02T04:46:59.618Z",
+          "siderealMoonDeg": 109.995202026977,
+          "nakshatraIndex": 8,
+          "padaSector": 32,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.272703
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-02T04:47:59.618Z",
+          "siderealMoonDeg": 110.004797938704,
+          "nakshatraIndex": 8,
+          "padaSector": 33,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.272579
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "boundarySector": 34,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-02T10:35:38.461Z",
+      "moonDegAtCrossing": 113.333333329718,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-02T10:35:08.461Z",
+          "siderealMoonDeg": 113.328556729357,
+          "nakshatraIndex": 8,
+          "padaSector": 33,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.195774
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-02T10:36:08.461Z",
+          "siderealMoonDeg": 113.338109899558,
+          "nakshatraIndex": 8,
+          "padaSector": 34,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.195638
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "boundarySector": 35,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-02T16:25:20.445Z",
+      "moonDegAtCrossing": 116.66666666768,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-02T16:24:50.445Z",
+          "siderealMoonDeg": 116.661911189239,
+          "nakshatraIndex": 8,
+          "padaSector": 34,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.119719
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-02T16:25:50.445Z",
+          "siderealMoonDeg": 116.67142211619,
+          "nakshatraIndex": 8,
+          "padaSector": 35,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.119618
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "boundarySector": 36,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-02T22:16:35.167Z",
+      "moonDegAtCrossing": 119.999999997985,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-02T22:16:05.167Z",
+          "siderealMoonDeg": 119.995265335008,
+          "nakshatraIndex": 8,
+          "padaSector": 35,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.044794
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-02T22:17:05.167Z",
+          "siderealMoonDeg": 120.004734631705,
+          "nakshatraIndex": 9,
+          "padaSector": 36,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.044674
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "boundarySector": 37,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-03T04:09:21.972Z",
+      "moonDegAtCrossing": 123.333333335393,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-03T04:08:51.972Z",
+          "siderealMoonDeg": 123.328619135743,
+          "nakshatraIndex": 9,
+          "padaSector": 36,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.971111
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-03T04:09:51.972Z",
+          "siderealMoonDeg": 123.338047506323,
+          "nakshatraIndex": 9,
+          "padaSector": 37,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.971023
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "boundarySector": 38,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-03T10:03:39.993Z",
+      "moonDegAtCrossing": 126.666666666774,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-03T10:03:09.993Z",
+          "siderealMoonDeg": 126.661972544438,
+          "nakshatraIndex": 9,
+          "padaSector": 37,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.89884
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-03T10:04:09.993Z",
+          "siderealMoonDeg": 126.671360761133,
+          "nakshatraIndex": 9,
+          "padaSector": 38,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.89874
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "boundarySector": 39,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-03T15:59:28.205Z",
+      "moonDegAtCrossing": 129.99999999646,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-03T15:58:58.205Z",
+          "siderealMoonDeg": 129.995325542519,
+          "nakshatraIndex": 9,
+          "padaSector": 38,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.828047
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-03T15:59:58.205Z",
+          "siderealMoonDeg": 130.004674423064,
+          "nakshatraIndex": 9,
+          "padaSector": 39,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.827923
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "boundarySector": 40,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-03T21:56:45.467Z",
+      "moonDegAtCrossing": 133.333333333039,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-03T21:56:15.467Z",
+          "siderealMoonDeg": 133.328678126912,
+          "nakshatraIndex": 9,
+          "padaSector": 39,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.758743
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-03T21:57:15.467Z",
+          "siderealMoonDeg": 133.337988512639,
+          "nakshatraIndex": 10,
+          "padaSector": 40,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.758646
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "boundarySector": 41,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-04T03:55:30.567Z",
+      "moonDegAtCrossing": 136.666666667481,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-04T03:55:00.567Z",
+          "siderealMoonDeg": 136.662030287059,
+          "nakshatraIndex": 10,
+          "padaSector": 40,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.690967
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-04T03:56:00.567Z",
+          "siderealMoonDeg": 136.671303022106,
+          "nakshatraIndex": 10,
+          "padaSector": 41,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.69088
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "boundarySector": 42,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-04T09:55:42.273Z",
+      "moonDegAtCrossing": 139.999999994426,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-04T09:55:12.273Z",
+          "siderealMoonDeg": 139.995382025723,
+          "nakshatraIndex": 10,
+          "padaSector": 41,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.624707
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-04T09:56:12.273Z",
+          "siderealMoonDeg": 140.004617937881,
+          "nakshatraIndex": 10,
+          "padaSector": 42,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.624576
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "boundarySector": 43,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-04T15:57:19.372Z",
+      "moonDegAtCrossing": 143.333333327678,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-04T15:56:49.372Z",
+          "siderealMoonDeg": 143.328733373857,
+          "nakshatraIndex": 10,
+          "padaSector": 42,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.559854
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-04T15:57:49.372Z",
+          "siderealMoonDeg": 143.337933256946,
+          "nakshatraIndex": 10,
+          "padaSector": 43,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.559725
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "boundarySector": 44,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-04T22:00:20.715Z",
+      "moonDegAtCrossing": 146.666666669251,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-04T21:59:50.715Z",
+          "siderealMoonDeg": 146.662084358224,
+          "nakshatraIndex": 10,
+          "padaSector": 43,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.49631
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-04T22:00:50.715Z",
+          "siderealMoonDeg": 146.671248956312,
+          "nakshatraIndex": 11,
+          "padaSector": 44,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.496243
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "boundarySector": 45,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-05T04:04:45.253Z",
+      "moonDegAtCrossing": 149.999999996963,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-05T04:04:15.253Z",
+          "siderealMoonDeg": 149.995434988104,
+          "nakshatraIndex": 11,
+          "padaSector": 44,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.434043
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-05T04:05:15.253Z",
+          "siderealMoonDeg": 150.004564982298,
+          "nakshatraIndex": 11,
+          "padaSector": 45,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.433936
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "boundarySector": 46,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-05T10:10:32.070Z",
+      "moonDegAtCrossing": 153.333333335009,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-05T10:10:02.070Z",
+          "siderealMoonDeg": 153.328785324725,
+          "nakshatraIndex": 11,
+          "padaSector": 45,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.372831
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-05T10:11:02.070Z",
+          "siderealMoonDeg": 153.337881322257,
+          "nakshatraIndex": 11,
+          "padaSector": 46,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.37276
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "boundarySector": 47,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-05T16:17:40.415Z",
+      "moonDegAtCrossing": 156.666666671175,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-05T16:17:10.415Z",
+          "siderealMoonDeg": 156.66213539702,
+          "nakshatraIndex": 11,
+          "padaSector": 46,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.312571
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-05T16:18:10.415Z",
+          "siderealMoonDeg": 156.671197922701,
+          "nakshatraIndex": 11,
+          "padaSector": 47,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.312522
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "boundarySector": 48,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-05T22:26:09.717Z",
+      "moonDegAtCrossing": 159.999999996963,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-05T22:25:39.717Z",
+          "siderealMoonDeg": 159.995485240377,
+          "nakshatraIndex": 11,
+          "padaSector": 47,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.253135
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-05T22:26:39.717Z",
+          "siderealMoonDeg": 160.004514731294,
+          "nakshatraIndex": 12,
+          "padaSector": 48,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.253033
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "boundarySector": 49,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-06T04:35:59.610Z",
+      "moonDegAtCrossing": 163.333333329754,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-06T04:35:29.610Z",
+          "siderealMoonDeg": 163.328834917551,
+          "nakshatraIndex": 12,
+          "padaSector": 48,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.194297
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-06T04:36:29.610Z",
+          "siderealMoonDeg": 163.337831720049,
+          "nakshatraIndex": 12,
+          "padaSector": 49,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.194192
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "boundarySector": 50,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-06T10:47:09.938Z",
+      "moonDegAtCrossing": 166.666666662221,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-06T10:46:39.938Z",
+          "siderealMoonDeg": 166.662184466461,
+          "nakshatraIndex": 12,
+          "padaSector": 49,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.135921
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-06T10:47:39.938Z",
+          "siderealMoonDeg": 166.67114883625,
+          "nakshatraIndex": 12,
+          "padaSector": 50,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.135811
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "boundarySector": 51,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-06T16:59:40.757Z",
+      "moonDegAtCrossing": 170.000000004583,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-06T16:59:10.757Z",
+          "siderealMoonDeg": 169.995533941122,
+          "nakshatraIndex": 12,
+          "padaSector": 50,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.077812
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-06T17:00:10.757Z",
+          "siderealMoonDeg": 170.004466046424,
+          "nakshatraIndex": 12,
+          "padaSector": 51,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.077767
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "boundarySector": 52,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-06T23:13:32.334Z",
+      "moonDegAtCrossing": 173.33333333305,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-06T23:13:02.334Z",
+          "siderealMoonDeg": 173.32888335898,
+          "nakshatraIndex": 12,
+          "padaSector": 51,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.019908
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-06T23:14:02.334Z",
+          "siderealMoonDeg": 173.337783285697,
+          "nakshatraIndex": 13,
+          "padaSector": 52,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.019829
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "boundarySector": 53,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-07T05:28:45.131Z",
+      "moonDegAtCrossing": 176.666666666355,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-07T05:28:15.131Z",
+          "siderealMoonDeg": 176.662232775523,
+          "nakshatraIndex": 13,
+          "padaSector": 52,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.962008
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-07T05:29:15.131Z",
+          "siderealMoonDeg": 176.671100535828,
+          "nakshatraIndex": 13,
+          "padaSector": 53,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.961929
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "boundarySector": 54,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-07T11:45:19.791Z",
+      "moonDegAtCrossing": 179.999999994692,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-07T11:44:49.791Z",
+          "siderealMoonDeg": 179.995582212703,
+          "nakshatraIndex": 13,
+          "padaSector": 53,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.904034
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-07T11:45:49.791Z",
+          "siderealMoonDeg": 180.004417755289,
+          "nakshatraIndex": 13,
+          "padaSector": 54,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.903919
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "boundarySector": 55,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-07T18:03:17.112Z",
+      "moonDegAtCrossing": 183.333333330155,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-07T18:02:47.112Z",
+          "siderealMoonDeg": 183.328931707698,
+          "nakshatraIndex": 13,
+          "padaSector": 54,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.845852
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-07T18:03:47.112Z",
+          "siderealMoonDeg": 183.337734931188,
+          "nakshatraIndex": 13,
+          "padaSector": 55,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.845752
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "boundarySector": 56,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-08T00:22:38.014Z",
+      "moonDegAtCrossing": 186.666666663388,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-08T00:22:08.014Z",
+          "siderealMoonDeg": 186.662281269137,
+          "nakshatraIndex": 13,
+          "padaSector": 55,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.787431
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-08T00:23:08.014Z",
+          "siderealMoonDeg": 186.671052036295,
+          "nakshatraIndex": 14,
+          "padaSector": 56,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.787331
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "boundarySector": 57,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-08T06:43:23.500Z",
+      "moonDegAtCrossing": 190.000000001858,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-08T06:42:53.500Z",
+          "siderealMoonDeg": 189.995630913774,
+          "nakshatraIndex": 14,
+          "padaSector": 56,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.72871
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-08T06:43:53.500Z",
+          "siderealMoonDeg": 190.004369068559,
+          "nakshatraIndex": 14,
+          "padaSector": 57,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.728647
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "boundarySector": 58,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-08T13:05:34.617Z",
+      "moonDegAtCrossing": 193.333333332606,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-08T13:05:04.617Z",
+          "siderealMoonDeg": 193.328980629043,
+          "nakshatraIndex": 14,
+          "padaSector": 57,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.669735
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-08T13:06:04.617Z",
+          "siderealMoonDeg": 193.337686014779,
+          "nakshatraIndex": 14,
+          "padaSector": 58,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.669653
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "boundarySector": 59,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-08T19:29:12.404Z",
+      "moonDegAtCrossing": 196.666666661202,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-08T19:28:42.404Z",
+          "siderealMoonDeg": 196.66233041119,
+          "nakshatraIndex": 14,
+          "padaSector": 58,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.61052
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-08T19:29:42.404Z",
+          "siderealMoonDeg": 196.671002889681,
+          "nakshatraIndex": 14,
+          "padaSector": 59,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.610403
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "boundarySector": 60,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-09T01:54:17.841Z",
+      "moonDegAtCrossing": 199.999999994509,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-09T01:53:47.841Z",
+          "siderealMoonDeg": 199.995680247738,
+          "nakshatraIndex": 14,
+          "padaSector": 59,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.551108
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-09T01:54:47.841Z",
+          "siderealMoonDeg": 200.004319719923,
+          "nakshatraIndex": 15,
+          "padaSector": 60,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.550992
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "boundarySector": 61,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-09T08:20:51.787Z",
+      "moonDegAtCrossing": 203.33333333833,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-09T08:20:21.787Z",
+          "siderealMoonDeg": 203.329030114141,
+          "nakshatraIndex": 15,
+          "padaSector": 60,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.491589
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-09T08:21:21.787Z",
+          "siderealMoonDeg": 203.337636541134,
+          "nakshatraIndex": 15,
+          "padaSector": 61,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.491548
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "boundarySector": 62,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-09T14:48:54.923Z",
+      "moonDegAtCrossing": 206.666666662626,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-09T14:48:24.923Z",
+          "siderealMoonDeg": 206.662379939753,
+          "nakshatraIndex": 15,
+          "padaSector": 61,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.432217
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-09T14:49:24.923Z",
+          "siderealMoonDeg": 206.670953364254,
+          "nakshatraIndex": 15,
+          "padaSector": 62,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.432111
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "boundarySector": 63,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-09T21:18:27.685Z",
+      "moonDegAtCrossing": 209.999999994964,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-09T21:17:57.685Z",
+          "siderealMoonDeg": 209.995729700388,
+          "nakshatraIndex": 15,
+          "padaSector": 62,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.373079
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-09T21:18:57.685Z",
+          "siderealMoonDeg": 210.004270268538,
+          "nakshatraIndex": 15,
+          "padaSector": 63,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.372967
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "boundarySector": 64,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-10T03:49:30.194Z",
+      "moonDegAtCrossing": 213.333333328743,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-10T03:49:00.194Z",
+          "siderealMoonDeg": 213.329079326972,
+          "nakshatraIndex": 15,
+          "padaSector": 63,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.314423
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-10T03:50:00.194Z",
+          "siderealMoonDeg": 213.337587309875,
+          "nakshatraIndex": 16,
+          "padaSector": 64,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.314316
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "boundarySector": 65,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-10T10:22:02.194Z",
+      "moonDegAtCrossing": 216.666666670198,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-10T10:21:32.194Z",
+          "siderealMoonDeg": 216.662428752625,
+          "nakshatraIndex": 16,
+          "padaSector": 64,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.256491
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-10T10:22:32.194Z",
+          "siderealMoonDeg": 216.670904567465,
+          "nakshatraIndex": 16,
+          "padaSector": 65,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.256443
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "boundarySector": 66,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-10T16:56:02.976Z",
+      "moonDegAtCrossing": 220.000000002199,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-10T16:55:32.976Z",
+          "siderealMoonDeg": 219.995777877101,
+          "nakshatraIndex": 16,
+          "padaSector": 65,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.199642
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-10T16:56:32.976Z",
+          "siderealMoonDeg": 220.004222107529,
+          "nakshatraIndex": 16,
+          "padaSector": 66,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.199587
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "boundarySector": 67,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-10T23:31:31.310Z",
+      "moonDegAtCrossing": 223.333333335049,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-10T23:31:01.310Z",
+          "siderealMoonDeg": 223.329126617812,
+          "nakshatraIndex": 16,
+          "padaSector": 66,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.144176
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-10T23:32:01.310Z",
+          "siderealMoonDeg": 223.337540033071,
+          "nakshatraIndex": 16,
+          "padaSector": 67,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.144119
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "boundarySector": 68,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-11T06:08:25.382Z",
+      "moonDegAtCrossing": 226.666666667182,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-11T06:07:55.382Z",
+          "siderealMoonDeg": 226.662474871545,
+          "nakshatraIndex": 16,
+          "padaSector": 67,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.090462
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-11T06:08:55.382Z",
+          "siderealMoonDeg": 226.670858444396,
+          "nakshatraIndex": 17,
+          "padaSector": 68,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.0904
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "boundarySector": 69,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-11T12:46:42.725Z",
+      "moonDegAtCrossing": 229.99999999552,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-11T12:46:12.725Z",
+          "siderealMoonDeg": 229.995822525251,
+          "nakshatraIndex": 17,
+          "padaSector": 68,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.038909
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-11T12:47:12.725Z",
+          "siderealMoonDeg": 230.004177442581,
+          "nakshatraIndex": 17,
+          "padaSector": 69,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.038793
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "boundarySector": 70,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-11T19:26:20.162Z",
+      "moonDegAtCrossing": 233.333333332706,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-11T19:25:50.162Z",
+          "siderealMoonDeg": 233.329169475034,
+          "nakshatraIndex": 17,
+          "padaSector": 69,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.98989
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-11T19:26:50.162Z",
+          "siderealMoonDeg": 233.337497173962,
+          "nakshatraIndex": 17,
+          "padaSector": 70,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.989826
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "boundarySector": 71,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-12T02:07:13.753Z",
+      "moonDegAtCrossing": 236.666666663538,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-12T02:06:43.753Z",
+          "siderealMoonDeg": 236.662515582792,
+          "nakshatraIndex": 17,
+          "padaSector": 70,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.943902
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-12T02:07:43.753Z",
+          "siderealMoonDeg": 236.670817728982,
+          "nakshatraIndex": 17,
+          "padaSector": 71,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.943824
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "boundarySector": 72,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-12T08:49:18.751Z",
+      "moonDegAtCrossing": 240.000000002528,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-12T08:48:48.751Z",
+          "siderealMoonDeg": 239.995860736001,
+          "nakshatraIndex": 17,
+          "padaSector": 71,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.90135
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-12T08:49:48.751Z",
+          "siderealMoonDeg": 240.004139255037,
+          "nakshatraIndex": 18,
+          "padaSector": 72,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.901318
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "boundarySector": 73,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-12T15:32:29.565Z",
+      "moonDegAtCrossing": 243.333333335201,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-12T15:31:59.565Z",
+          "siderealMoonDeg": 243.32920478988,
+          "nakshatraIndex": 18,
+          "padaSector": 72,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.862756
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-12T15:32:59.565Z",
+          "siderealMoonDeg": 243.337461867991,
+          "nakshatraIndex": 18,
+          "padaSector": 73,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.862725
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "boundarySector": 74,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-12T22:16:39.736Z",
+      "moonDegAtCrossing": 246.666666671547,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-12T22:16:09.736Z",
+          "siderealMoonDeg": 246.662547622431,
+          "nakshatraIndex": 18,
+          "padaSector": 73,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.828559
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-12T22:17:09.736Z",
+          "siderealMoonDeg": 246.670785709709,
+          "nakshatraIndex": 18,
+          "padaSector": 74,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.828555
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "boundarySector": 75,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-13T05:01:41.930Z",
+      "moonDegAtCrossing": 249.999999998652,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-13T05:01:11.930Z",
+          "siderealMoonDeg": 249.995889088707,
+          "nakshatraIndex": 18,
+          "padaSector": 74,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.799281
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-13T05:02:11.930Z",
+          "siderealMoonDeg": 250.004110899494,
+          "nakshatraIndex": 18,
+          "padaSector": 75,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.799238
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "boundarySector": 76,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-13T11:47:27.934Z",
+      "moonDegAtCrossing": 253.333333335262,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-13T11:46:57.934Z",
+          "siderealMoonDeg": 253.329229076583,
+          "nakshatraIndex": 18,
+          "padaSector": 75,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.775324
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-13T11:47:57.934Z",
+          "siderealMoonDeg": 253.337437586772,
+          "nakshatraIndex": 19,
+          "padaSector": 76,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.775312
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "boundarySector": 77,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-13T18:33:48.678Z",
+      "moonDegAtCrossing": 256.666666667945,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-13T18:33:18.678Z",
+          "siderealMoonDeg": 256.662567444877,
+          "nakshatraIndex": 19,
+          "padaSector": 76,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.757198
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-13T18:34:18.678Z",
+          "siderealMoonDeg": 256.670765885922,
+          "nakshatraIndex": 19,
+          "padaSector": 77,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.757189
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "boundarySector": 78,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-14T01:20:34.262Z",
+      "moonDegAtCrossing": 259.999999995064,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-14T01:20:04.262Z",
+          "siderealMoonDeg": 259.995904068704,
+          "nakshatraIndex": 19,
+          "padaSector": 77,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.745353
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-14T01:21:04.262Z",
+          "siderealMoonDeg": 260.004095918452,
+          "nakshatraIndex": 19,
+          "padaSector": 78,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.745306
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "boundarySector": 79,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-14T08:07:34.013Z",
+      "moonDegAtCrossing": 263.333333334261,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-14T08:07:04.013Z",
+          "siderealMoonDeg": 263.329238848589,
+          "nakshatraIndex": 19,
+          "padaSector": 78,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.740145
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-14T08:08:04.013Z",
+          "siderealMoonDeg": 263.337427819375,
+          "nakshatraIndex": 19,
+          "padaSector": 79,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.74015
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "boundarySector": 80,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-14T14:54:36.539Z",
+      "moonDegAtCrossing": 266.666666666334,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-14T14:54:06.539Z",
+          "siderealMoonDeg": 266.662571655647,
+          "nakshatraIndex": 19,
+          "padaSector": 79,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.74204
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-14T14:55:06.539Z",
+          "siderealMoonDeg": 266.67076167886,
+          "nakshatraIndex": 20,
+          "padaSector": 80,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.742044
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "boundarySector": 81,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-14T21:41:29.816Z",
+      "moonDegAtCrossing": 269.999999997247,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-14T21:40:59.816Z",
+          "siderealMoonDeg": 269.995902395444,
+          "nakshatraIndex": 20,
+          "padaSector": 80,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.751376
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-14T21:41:59.816Z",
+          "siderealMoonDeg": 270.004097603573,
+          "nakshatraIndex": 20,
+          "padaSector": 81,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.751373
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "boundarySector": 82,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-15T04:28:01.279Z",
+      "moonDegAtCrossing": 273.333333338818,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-15T04:27:31.279Z",
+          "siderealMoonDeg": 273.329230989742,
+          "nakshatraIndex": 20,
+          "padaSector": 81,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.768437
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-15T04:28:31.279Z",
+          "siderealMoonDeg": 273.33743569511,
+          "nakshatraIndex": 20,
+          "padaSector": 82,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.768502
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "boundarySector": 83,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-15T11:13:57.933Z",
+      "moonDegAtCrossing": 276.666666670913,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-15T11:13:27.933Z",
+          "siderealMoonDeg": 276.662557340521,
+          "nakshatraIndex": 20,
+          "padaSector": 82,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.793574
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-15T11:14:27.933Z",
+          "siderealMoonDeg": 276.670776011355,
+          "nakshatraIndex": 20,
+          "padaSector": 83,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.793641
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "boundarySector": 84,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-15T17:59:06.473Z",
+      "moonDegAtCrossing": 280.000000004051,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-15T17:58:36.473Z",
+          "siderealMoonDeg": 279.995881393933,
+          "nakshatraIndex": 20,
+          "padaSector": 83,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.826982
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-15T17:59:36.473Z",
+          "siderealMoonDeg": 280.004118627058,
+          "nakshatraIndex": 21,
+          "padaSector": 84,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.827057
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "boundarySector": 85,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-16T00:43:13.415Z",
+      "moonDegAtCrossing": 283.333333337942,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-16T00:42:43.415Z",
+          "siderealMoonDeg": 283.329203099916,
+          "nakshatraIndex": 21,
+          "padaSector": 84,
+          "pada": 1,
+          "arcsecondsFromCusp": 14.86884
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-16T00:43:43.415Z",
+          "siderealMoonDeg": 283.337463591786,
+          "nakshatraIndex": 21,
+          "padaSector": 85,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.86893
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "boundarySector": 86,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-16T07:26:05.238Z",
+      "moonDegAtCrossing": 286.666666665745,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-16T07:25:35.238Z",
+          "siderealMoonDeg": 286.662522418055,
+          "nakshatraIndex": 21,
+          "padaSector": 85,
+          "pada": 2,
+          "arcsecondsFromCusp": 14.919295
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-16T07:26:35.238Z",
+          "siderealMoonDeg": 286.670810932393,
+          "nakshatraIndex": 21,
+          "padaSector": 86,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.919357
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "boundarySector": 87,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-16T14:07:28.527Z",
+      "moonDegAtCrossing": 289.99999999459,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-16T14:06:58.527Z",
+          "siderealMoonDeg": 289.995839338766,
+          "nakshatraIndex": 21,
+          "padaSector": 86,
+          "pada": 3,
+          "arcsecondsFromCusp": 14.97838
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-16T14:07:58.527Z",
+          "siderealMoonDeg": 290.004160672432,
+          "nakshatraIndex": 21,
+          "padaSector": 87,
+          "pada": 4,
+          "arcsecondsFromCusp": 14.978421
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "boundarySector": 88,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-16T20:47:10.123Z",
+      "moonDegAtCrossing": 293.333333332145,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-16T20:46:40.123Z",
+          "siderealMoonDeg": 293.329153871113,
+          "nakshatraIndex": 21,
+          "padaSector": 87,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.046064
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-16T20:47:40.123Z",
+          "siderealMoonDeg": 293.337512818267,
+          "nakshatraIndex": 22,
+          "padaSector": 88,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.046146
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "boundarySector": 89,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-17T03:24:57.269Z",
+      "moonDegAtCrossing": 296.666666669099,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-17T03:24:27.269Z",
+          "siderealMoonDeg": 296.662466025849,
+          "nakshatraIndex": 22,
+          "padaSector": 88,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.122307
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-17T03:25:27.269Z",
+          "siderealMoonDeg": 296.670867340453,
+          "nakshatraIndex": 22,
+          "padaSector": 89,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.122426
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "boundarySector": 90,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-17T10:00:37.750Z",
+      "moonDegAtCrossing": 299.999999996444,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-17T10:00:07.750Z",
+          "siderealMoonDeg": 299.995775833425,
+          "nakshatraIndex": 22,
+          "padaSector": 89,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.207
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-17T10:01:07.750Z",
+          "siderealMoonDeg": 300.004224190782,
+          "nakshatraIndex": 22,
+          "padaSector": 90,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.207087
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "boundarySector": 91,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-17T16:34:00.029Z",
+      "moonDegAtCrossing": 303.333333331216,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-17T16:33:30.029Z",
+          "siderealMoonDeg": 303.329083369403,
+          "nakshatraIndex": 22,
+          "padaSector": 90,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.29987
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-17T16:34:30.029Z",
+          "siderealMoonDeg": 303.337583327367,
+          "nakshatraIndex": 22,
+          "padaSector": 91,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.299979
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "boundarySector": 92,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-17T23:04:53.370Z",
+      "moonDegAtCrossing": 306.666666664184,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-17T23:04:23.370Z",
+          "siderealMoonDeg": 306.662388702779,
+          "nakshatraIndex": 22,
+          "padaSector": 91,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.40067
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-17T23:05:23.370Z",
+          "siderealMoonDeg": 306.670944662856,
+          "nakshatraIndex": 23,
+          "padaSector": 92,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.400786
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "boundarySector": 93,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-18T05:33:07.949Z",
+      "moonDegAtCrossing": 310.000000005622,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-18T05:32:37.949Z",
+          "siderealMoonDeg": 309.995691941116,
+          "nakshatraIndex": 23,
+          "padaSector": 92,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.509012
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-18T05:33:37.949Z",
+          "siderealMoonDeg": 310.004308110387,
+          "nakshatraIndex": 23,
+          "padaSector": 93,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.509197
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "boundarySector": 94,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-18T11:58:34.947Z",
+      "moonDegAtCrossing": 313.333333334775,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-18T11:58:04.947Z",
+          "siderealMoonDeg": 313.328993179557,
+          "nakshatraIndex": 23,
+          "padaSector": 93,
+          "pada": 2,
+          "arcsecondsFromCusp": 15.624554
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-18T11:59:04.947Z",
+          "siderealMoonDeg": 313.337673533048,
+          "nakshatraIndex": 23,
+          "padaSector": 94,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.624719
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "boundarySector": 95,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-18T18:21:06.628Z",
+      "moonDegAtCrossing": 316.666666666904,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-18T18:20:36.628Z",
+          "siderealMoonDeg": 316.662292567141,
+          "nakshatraIndex": 23,
+          "padaSector": 94,
+          "pada": 3,
+          "arcsecondsFromCusp": 15.746758
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-18T18:21:36.628Z",
+          "siderealMoonDeg": 316.671040812317,
+          "nakshatraIndex": 23,
+          "padaSector": 95,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.746924
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "boundarySector": 96,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-19T00:40:36.398Z",
+      "moonDegAtCrossing": 319.999999997822,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-19T00:40:06.398Z",
+          "siderealMoonDeg": 319.995590250934,
+          "nakshatraIndex": 23,
+          "padaSector": 95,
+          "pada": 4,
+          "arcsecondsFromCusp": 15.875097
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-19T00:41:06.398Z",
+          "siderealMoonDeg": 320.004409792983,
+          "nakshatraIndex": 24,
+          "padaSector": 96,
+          "pada": 1,
+          "arcsecondsFromCusp": 15.875255
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "boundarySector": 97,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-19T06:56:58.852Z",
+      "moonDegAtCrossing": 323.333333333548,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-19T06:56:28.852Z",
+          "siderealMoonDeg": 323.328886403813,
+          "nakshatraIndex": 24,
+          "padaSector": 96,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.008946
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-19T06:57:28.852Z",
+          "siderealMoonDeg": 323.337780313811,
+          "nakshatraIndex": 24,
+          "padaSector": 97,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.00913
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "boundarySector": 98,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-19T13:10:09.796Z",
+      "moonDegAtCrossing": 326.666666667711,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-19T13:09:39.796Z",
+          "siderealMoonDeg": 326.662181201447,
+          "nakshatraIndex": 24,
+          "padaSector": 97,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.147675
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-19T13:10:39.796Z",
+          "siderealMoonDeg": 326.671152186597,
+          "nakshatraIndex": 24,
+          "padaSector": 98,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.147872
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "boundarySector": 99,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-19T19:20:06.253Z",
+      "moonDegAtCrossing": 330.000000003809,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-19T19:19:36.253Z",
+          "siderealMoonDeg": 329.995474842827,
+          "nakshatraIndex": 24,
+          "padaSector": 98,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.290566
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-19T19:20:36.253Z",
+          "siderealMoonDeg": 330.004525219271,
+          "nakshatraIndex": 24,
+          "padaSector": 99,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.290789
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "boundarySector": 100,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-20T01:26:46.464Z",
+      "moonDegAtCrossing": 333.333333330043,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-20T01:26:16.464Z",
+          "siderealMoonDeg": 333.328767523817,
+          "nakshatraIndex": 24,
+          "padaSector": 99,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.436914
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-20T01:27:16.464Z",
+          "siderealMoonDeg": 333.33789919245,
+          "nakshatraIndex": 25,
+          "padaSector": 100,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.437093
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "boundarySector": 101,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-20T07:30:09.862Z",
+      "moonDegAtCrossing": 336.666666660837,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-20T07:29:39.862Z",
+          "siderealMoonDeg": 336.662059476961,
+          "nakshatraIndex": 25,
+          "padaSector": 100,
+          "pada": 1,
+          "arcsecondsFromCusp": 16.585883
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-20T07:30:39.862Z",
+          "siderealMoonDeg": 336.671273902287,
+          "nakshatraIndex": 25,
+          "padaSector": 101,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.586048
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "boundarySector": 102,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-20T13:30:17.045Z",
+      "moonDegAtCrossing": 339.99999999769,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-20T13:29:47.045Z",
+          "siderealMoonDeg": 339.99535093078,
+          "nakshatraIndex": 25,
+          "padaSector": 101,
+          "pada": 2,
+          "arcsecondsFromCusp": 16.736649
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-20T13:30:47.045Z",
+          "siderealMoonDeg": 340.004649123174,
+          "nakshatraIndex": 25,
+          "padaSector": 102,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.736843
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "boundarySector": 103,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-20T19:27:09.728Z",
+      "moonDegAtCrossing": 343.33333333863,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-20T19:26:39.728Z",
+          "siderealMoonDeg": 343.328642117658,
+          "nakshatraIndex": 25,
+          "padaSector": 102,
+          "pada": 3,
+          "arcsecondsFromCusp": 16.888376
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-20T19:27:39.728Z",
+          "siderealMoonDeg": 343.338024619057,
+          "nakshatraIndex": 25,
+          "padaSector": 103,
+          "pada": 4,
+          "arcsecondsFromCusp": 16.888629
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "boundarySector": 104,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-21T01:20:50.698Z",
+      "moonDegAtCrossing": 346.666666668966,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-21T01:20:20.698Z",
+          "siderealMoonDeg": 346.661933262156,
+          "nakshatraIndex": 25,
+          "padaSector": 103,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.040256
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-21T01:21:20.698Z",
+          "siderealMoonDeg": 346.671400135606,
+          "nakshatraIndex": 26,
+          "padaSector": 104,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.040488
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "boundarySector": 105,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-21T07:11:23.752Z",
+      "moonDegAtCrossing": 349.999999993637,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-21T07:10:53.752Z",
+          "siderealMoonDeg": 349.995224611967,
+          "nakshatraIndex": 26,
+          "padaSector": 104,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.191397
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-21T07:11:53.752Z",
+          "siderealMoonDeg": 350.004775435259,
+          "nakshatraIndex": 26,
+          "padaSector": 105,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.191567
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "boundarySector": 106,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-21T12:58:53.635Z",
+      "moonDegAtCrossing": 353.33333333547,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-21T12:58:23.635Z",
+          "siderealMoonDeg": 353.328516433699,
+          "nakshatraIndex": 26,
+          "padaSector": 105,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.340839
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-21T12:59:23.635Z",
+          "siderealMoonDeg": 353.338150296852,
+          "nakshatraIndex": 26,
+          "padaSector": 106,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.341069
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "boundarySector": 107,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-21T18:43:25.972Z",
+      "moonDegAtCrossing": 356.666666669316,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-21T18:42:55.972Z",
+          "siderealMoonDeg": 356.661808945303,
+          "nakshatraIndex": 26,
+          "padaSector": 106,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.487797
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-21T18:43:55.972Z",
+          "siderealMoonDeg": 356.671524452199,
+          "nakshatraIndex": 26,
+          "padaSector": 107,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.488028
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "boundarySector": 0,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-22T00:25:07.201Z",
+      "moonDegAtCrossing": 6.088e-09,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-22T00:24:37.201Z",
+          "siderealMoonDeg": 359.995102397671,
+          "nakshatraIndex": 26,
+          "padaSector": 107,
+          "pada": 4,
+          "arcsecondsFromCusp": 17.631368
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-22T00:25:37.201Z",
+          "siderealMoonDeg": 0.004897672233,
+          "nakshatraIndex": 0,
+          "padaSector": 0,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.63162
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "boundarySector": 1,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-22T06:04:04.495Z",
+      "moonDegAtCrossing": 3.333333330674,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-22T06:03:34.495Z",
+          "siderealMoonDeg": 3.32839701074,
+          "nakshatraIndex": 0,
+          "padaSector": 0,
+          "pada": 1,
+          "arcsecondsFromCusp": 17.770761
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-22T06:04:34.495Z",
+          "siderealMoonDeg": 3.338269706875,
+          "nakshatraIndex": 0,
+          "padaSector": 1,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.770945
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "boundarySector": 2,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-22T11:40:25.698Z",
+      "moonDegAtCrossing": 6.666666672113,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-22T11:39:55.698Z",
+          "siderealMoonDeg": 6.661693041329,
+          "nakshatraIndex": 0,
+          "padaSector": 1,
+          "pada": 2,
+          "arcsecondsFromCusp": 17.905051
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-22T11:40:55.698Z",
+          "siderealMoonDeg": 6.671640357348,
+          "nakshatraIndex": 0,
+          "padaSector": 2,
+          "pada": 3,
+          "arcsecondsFromCusp": 17.905286
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "boundarySector": 3,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-22T17:14:19.250Z",
+      "moonDegAtCrossing": 9.999999999593,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-22T17:13:49.250Z",
+          "siderealMoonDeg": 9.994990677324,
+          "nakshatraIndex": 0,
+          "padaSector": 2,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.033562
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-22T17:14:49.250Z",
+          "siderealMoonDeg": 10.005009374132,
+          "nakshatraIndex": 0,
+          "padaSector": 3,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.033747
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "boundarySector": 4,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-22T22:45:54.118Z",
+      "moonDegAtCrossing": 13.333333330982,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-22T22:45:24.118Z",
+          "siderealMoonDeg": 13.328290144179,
+          "nakshatraIndex": 0,
+          "padaSector": 3,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.155481
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-22T22:46:24.118Z",
+          "siderealMoonDeg": 13.338376567492,
+          "nakshatraIndex": 1,
+          "padaSector": 4,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.155643
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "boundarySector": 5,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-23T04:15:19.730Z",
+      "moonDegAtCrossing": 16.666666671593,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-23T04:14:49.730Z",
+          "siderealMoonDeg": 16.661591642195,
+          "nakshatraIndex": 1,
+          "padaSector": 4,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.270088
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-23T04:15:49.730Z",
+          "siderealMoonDeg": 16.671741747843,
+          "nakshatraIndex": 1,
+          "padaSector": 5,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.270292
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "boundarySector": 6,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-23T09:42:45.907Z",
+      "moonDegAtCrossing": 19.999999994998,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-23T09:42:15.907Z",
+          "siderealMoonDeg": 19.994895325178,
+          "nakshatraIndex": 1,
+          "padaSector": 5,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.376829
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-23T09:43:15.907Z",
+          "siderealMoonDeg": 20.005104708419,
+          "nakshatraIndex": 1,
+          "padaSector": 6,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.37695
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "boundarySector": 7,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-23T15:08:22.806Z",
+      "moonDegAtCrossing": 23.333333329255,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-23T15:07:52.806Z",
+          "siderealMoonDeg": 23.328201385653,
+          "nakshatraIndex": 1,
+          "padaSector": 6,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.475012
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-23T15:08:52.806Z",
+          "siderealMoonDeg": 23.33846531287,
+          "nakshatraIndex": 1,
+          "padaSector": 7,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.475126
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "boundarySector": 8,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-23T20:32:20.860Z",
+      "moonDegAtCrossing": 26.666666670637,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-23T20:31:50.860Z",
+          "siderealMoonDeg": 26.661509967297,
+          "nakshatraIndex": 1,
+          "padaSector": 7,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.564118
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-23T20:32:50.860Z",
+          "siderealMoonDeg": 26.671823410201,
+          "nakshatraIndex": 2,
+          "padaSector": 8,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.564277
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "boundarySector": 9,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-24T01:54:50.718Z",
+      "moonDegAtCrossing": 30.000000006708,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-24T01:54:20.718Z",
+          "siderealMoonDeg": 29.994821186551,
+          "nakshatraIndex": 2,
+          "padaSector": 8,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.643728
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-24T01:55:20.718Z",
+          "siderealMoonDeg": 30.005178859193,
+          "nakshatraIndex": 2,
+          "padaSector": 9,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.643893
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "boundarySector": 10,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-24T07:16:03.201Z",
+      "moonDegAtCrossing": 33.333333335349,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-24T07:15:33.201Z",
+          "siderealMoonDeg": 33.328135150733,
+          "nakshatraIndex": 2,
+          "padaSector": 9,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.713457
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-24T07:16:33.201Z",
+          "siderealMoonDeg": 33.338531547953,
+          "nakshatraIndex": 2,
+          "padaSector": 10,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.713573
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "boundarySector": 11,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-24T12:36:09.243Z",
+      "moonDegAtCrossing": 36.666666668731,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-24T12:35:39.243Z",
+          "siderealMoonDeg": 36.66145196177,
+          "nakshatraIndex": 2,
+          "padaSector": 10,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.772938
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-24T12:36:39.243Z",
+          "siderealMoonDeg": 36.671881399288,
+          "nakshatraIndex": 2,
+          "padaSector": 11,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.773037
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "boundarySector": 12,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-24T17:55:19.854Z",
+      "moonDegAtCrossing": 40.00000000489,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-24T17:54:49.854Z",
+          "siderealMoonDeg": 39.994771686551,
+          "nakshatraIndex": 2,
+          "padaSector": 11,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.821928
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-24T17:55:49.854Z",
+          "siderealMoonDeg": 40.005228342174,
+          "nakshatraIndex": 3,
+          "padaSector": 12,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.822032
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "boundarySector": 13,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-24T23:13:46.068Z",
+      "moonDegAtCrossing": 43.333333326992,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-24T23:13:16.068Z",
+          "siderealMoonDeg": 43.328094356579,
+          "nakshatraIndex": 3,
+          "padaSector": 12,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.860316
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-24T23:14:16.068Z",
+          "siderealMoonDeg": 43.338572311844,
+          "nakshatraIndex": 3,
+          "padaSector": 13,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.860323
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "boundarySector": 14,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-25T04:31:38.906Z",
+      "moonDegAtCrossing": 46.66666666693,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-25T04:31:08.906Z",
+          "siderealMoonDeg": 46.661420030542,
+          "nakshatraIndex": 3,
+          "padaSector": 13,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.88789
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-25T04:32:08.906Z",
+          "siderealMoonDeg": 46.671913313035,
+          "nakshatraIndex": 3,
+          "padaSector": 14,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.887927
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "boundarySector": 15,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-25T09:49:09.334Z",
+      "moonDegAtCrossing": 49.999999994306,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-25T09:48:39.334Z",
+          "siderealMoonDeg": 49.994748684045,
+          "nakshatraIndex": 3,
+          "padaSector": 14,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.904737
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-25T09:49:39.334Z",
+          "siderealMoonDeg": 50.00525130961,
+          "nakshatraIndex": 3,
+          "padaSector": 15,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.904715
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "boundarySector": 16,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-25T15:06:28.224Z",
+      "moonDegAtCrossing": 53.333333336651,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-25T15:05:58.224Z",
+          "siderealMoonDeg": 53.328080329712,
+          "nakshatraIndex": 3,
+          "padaSector": 15,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.910813
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-25T15:06:58.224Z",
+          "siderealMoonDeg": 53.338586343986,
+          "nakshatraIndex": 4,
+          "padaSector": 16,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.910838
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "boundarySector": 17,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-25T20:23:46.317Z",
+      "moonDegAtCrossing": 56.666666666,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-25T20:23:16.317Z",
+          "siderealMoonDeg": 56.661414904281,
+          "nakshatraIndex": 4,
+          "padaSector": 16,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.906345
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-25T20:24:16.317Z",
+          "siderealMoonDeg": 56.671918423488,
+          "nakshatraIndex": 4,
+          "padaSector": 17,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.906325
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "boundarySector": 18,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-26T01:41:14.189Z",
+      "moonDegAtCrossing": 60.000000005775,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-26T01:40:44.189Z",
+          "siderealMoonDeg": 59.994752375934,
+          "nakshatraIndex": 4,
+          "padaSector": 17,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.891447
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-26T01:41:44.189Z",
+          "siderealMoonDeg": 60.00524762689,
+          "nakshatraIndex": 4,
+          "padaSector": 18,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.891457
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "boundarySector": 19,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-26T06:59:02.210Z",
+      "moonDegAtCrossing": 63.333333337685,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-26T06:58:32.210Z",
+          "siderealMoonDeg": 63.328092652115,
+          "nakshatraIndex": 4,
+          "padaSector": 18,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.866452
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-26T06:59:32.210Z",
+          "siderealMoonDeg": 63.33857401024,
+          "nakshatraIndex": 4,
+          "padaSector": 19,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.866437
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "boundarySector": 20,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-26T12:17:20.514Z",
+      "moonDegAtCrossing": 66.666666660349,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-26T12:16:50.514Z",
+          "siderealMoonDeg": 66.661435638992,
+          "nakshatraIndex": 4,
+          "padaSector": 19,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.8317
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-26T12:17:50.514Z",
+          "siderealMoonDeg": 66.67189766452,
+          "nakshatraIndex": 5,
+          "padaSector": 20,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.831592
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "boundarySector": 21,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-26T17:36:18.959Z",
+      "moonDegAtCrossing": 69.999999996954,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-26T17:35:48.959Z",
+          "siderealMoonDeg": 69.994781250198,
+          "nakshatraIndex": 5,
+          "padaSector": 20,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.787499
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-26T17:36:48.959Z",
+          "siderealMoonDeg": 70.005218722517,
+          "nakshatraIndex": 5,
+          "padaSector": 21,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.787401
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "boundarySector": 22,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-26T22:56:07.095Z",
+      "moonDegAtCrossing": 73.333333335293,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-26T22:55:37.095Z",
+          "siderealMoonDeg": 73.328129348336,
+          "nakshatraIndex": 5,
+          "padaSector": 21,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.734346
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-26T22:56:37.095Z",
+          "siderealMoonDeg": 73.338537297381,
+          "nakshatraIndex": 5,
+          "padaSector": 22,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.734271
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "boundarySector": 23,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-27T04:16:54.128Z",
+      "moonDegAtCrossing": 76.666666662777,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-27T04:16:24.128Z",
+          "siderealMoonDeg": 76.661479781054,
+          "nakshatraIndex": 5,
+          "padaSector": 22,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.672788
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-27T04:17:24.128Z",
+          "siderealMoonDeg": 76.671853516193,
+          "nakshatraIndex": 5,
+          "padaSector": 23,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.672658
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "boundarySector": 24,
+      "nakshatraBoundary": true,
+      "utcCrossingApprox": "2026-11-27T09:38:48.887Z",
+      "moonDegAtCrossing": 79.999999993475,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-27T09:38:18.887Z",
+          "siderealMoonDeg": 79.994832410049,
+          "nakshatraIndex": 5,
+          "padaSector": 23,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.603324
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-27T09:39:18.887Z",
+          "siderealMoonDeg": 80.005167545285,
+          "nakshatraIndex": 6,
+          "padaSector": 24,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.603163
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "boundarySector": 25,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-27T15:01:59.788Z",
+      "moonDegAtCrossing": 83.333333331143,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-27T15:01:29.788Z",
+          "siderealMoonDeg": 83.32818707564,
+          "nakshatraIndex": 6,
+          "padaSector": 24,
+          "pada": 1,
+          "arcsecondsFromCusp": 18.526528
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-27T15:02:29.788Z",
+          "siderealMoonDeg": 83.338479552172,
+          "nakshatraIndex": 6,
+          "padaSector": 25,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.526388
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "boundarySector": 26,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-27T20:26:34.804Z",
+      "moonDegAtCrossing": 86.666666660527,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-27T20:26:04.804Z",
+          "siderealMoonDeg": 86.661543589709,
+          "nakshatraIndex": 6,
+          "padaSector": 25,
+          "pada": 2,
+          "arcsecondsFromCusp": 18.443077
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-27T20:27:04.804Z",
+          "siderealMoonDeg": 86.671789694327,
+          "nakshatraIndex": 6,
+          "padaSector": 26,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.4429
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "boundarySector": 27,
+      "nakshatraBoundary": false,
+      "utcCrossingApprox": "2026-11-28T01:52:41.429Z",
+      "moonDegAtCrossing": 90.000000006516,
+      "samples": [
+        {
+          "when": "before",
+          "utc": "2026-11-28T01:52:11.429Z",
+          "siderealMoonDeg": 89.99490179693,
+          "nakshatraIndex": 6,
+          "padaSector": 26,
+          "pada": 3,
+          "arcsecondsFromCusp": 18.353531
+        },
+        {
+          "when": "after",
+          "utc": "2026-11-28T01:53:11.429Z",
+          "siderealMoonDeg": 90.005098176871,
+          "nakshatraIndex": 6,
+          "padaSector": 27,
+          "pada": 4,
+          "arcsecondsFromCusp": 18.353437
+        }
+      ]
+    }
+  ]
+}

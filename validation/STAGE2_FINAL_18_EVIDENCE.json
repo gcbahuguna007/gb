@@ -1,0 +1,84 @@
+{
+  "format": "jgb-stage2-final-review-evidence-v1",
+  "version": "1.46.33",
+  "ids": {
+    "JGB-029": {
+      "progress": "Master blocking metadata जाँच, one-click integration परीक्षण",
+      "remaining": "पूरे 15 Omni calculations का निष्पादन प्रमाण और UI E2E"
+    },
+    "JGB-030": {
+      "progress": "जन्म UTC/स्थान, नीति तथा कैश पहचान का consistency gate",
+      "remaining": "immutable signed chart snapshot / SHA / cross-engine consistency"
+    },
+    "JGB-031": {
+      "progress": "132 स्वतंत्र Swiss numerical baseline, पुराने 32 संदर्भ सत्यापित",
+      "remaining": "ऐप बनाम स्वतंत्र 132+ cases की सहिष्णुता तुलना"
+    },
+    "JGB-032": {
+      "progress": "चार विदेशी DST स्थानों में 8 fold/gap, ऐतिहासिक Kolkata, Kathmandu",
+      "remaining": "विस्तृत historical IANA / UI birth input / Android E2E"
+    },
+    "JGB-033": {
+      "progress": "invalid latitude/longitude/IANA blocking",
+      "remaining": "offline city database का authoritative provenance व सभी duplicate-place QA"
+    },
+    "JGB-034": {
+      "progress": "12 भाव + ascendant/natal consistency regression, policy enum",
+      "remaining": "सभी house systems / PDF / UI comparison"
+    },
+    "JGB-035": {
+      "progress": "16 वर्गों का chart-bound conflict regression",
+      "remaining": "स्वतंत्र divisional boundary golden cases"
+    },
+    "JGB-036": {
+      "progress": "सात ग्रह षड्बल/विरूपा-रूपा/ratio checks",
+      "remaining": "स्वतंत्र total/threshold comparisons"
+    },
+    "JGB-037": {
+      "progress": "विशिष्ट full-sign aspect method और overlay exclusion",
+      "remaining": "शास्त्रीय source-specific दृष्टि policies"
+    },
+    "JGB-038": {
+      "progress": "SAME_SIGN conjunction preliminary evidence, no made-up orb",
+      "remaining": "source-approved orb/house/sign semantics"
+    },
+    "JGB-039": {
+      "progress": "retrograde-speed, combustion-distance, dignity label validator, near-station warning",
+      "remaining": "actual ephemeris speed / dignity / combustion independent outcomes"
+    },
+    "JGB-040": {
+      "progress": "explicit Mean/True node mode and opposite points",
+      "remaining": "both modes' app/caching/PDF independent comparisons"
+    },
+    "JGB-041": {
+      "progress": "entire dasha interval tree, nested bounds, future overlap",
+      "remaining": "full independent Vimshottari golden cycles and dates"
+    },
+    "JGB-042": {
+      "progress": "half-open effective asOf boundaries, stale reports check in previous suite",
+      "remaining": "every omni/gochar engine with same date in Android"
+    },
+    "JGB-043": {
+      "progress": "transit/natal no-mixing code regression",
+      "remaining": "all other screen consumers and runtime tests"
+    },
+    "JGB-044": {
+      "progress": "yoga exception stays REVIEW_REQUIRED, structural missing inputs visible",
+      "remaining": "verified yoga/bhanga central graph and expert source approval"
+    },
+    "JGB-045": {
+      "progress": "SAV/BAV 337 invariants, Bhava Bala/Divisional status",
+      "remaining": "independent numeric gold and strength thresholds"
+    },
+    "JGB-046": {
+      "progress": "BLOCKED/PARTIAL/REVIEW_REQUIRED distinctions",
+      "remaining": "all rule evaluators' tri/quad-valued proof and E2E"
+    }
+  },
+  "count": 18,
+  "mjsPass": 440,
+  "mjsTotal": 440,
+  "verifiedClosed": 0,
+  "independentSwissCases": 132,
+  "appSwissComparison": 0
+}

@@ -1,0 +1,155 @@
+{
+  "phase": 385,
+  "version": "1.46.65",
+  "scope": "Other Jyotish math modules: 16 Varga, Ashtakavarga BAV/SAV, Shadbala guards, graha sphuta drishti",
+  "status": "SOURCE_MATH_GATES_PASS_WITH_CLASSICAL_PROVENANCE_GAPS",
+  "targetedTestsPassed": 10,
+  "sourceOnlyPassed": 1764,
+  "sourceOnlyFailed": 0,
+  "typescriptParsed": 830,
+  "typescriptSyntaxErrors": 0,
+  "vargaIndependentSegmentChecks": 10260,
+  "vargaDegreeAndPartChecks": 3420,
+  "ashtakavargaSyntheticCharts": 256,
+  "ashtakavargaBavPlanetCases": 1792,
+  "classicalBavTotals": {
+    "sun": 48,
+    "moon": 49,
+    "mars": 39,
+    "mercury": 54,
+    "jupiter": 56,
+    "venus": 52,
+    "saturn": 39
+  },
+  "savTotal": 337,
+  "drishtiAngleChecks": 25200,
+  "shadbalaGuardFixes": [
+    "uchcha: unknown graha or nonfinite longitude throws",
+    "naisargika: unknown graha throws",
+    "panchadha: missing/ambiguous/contradictory D1 graha throws"
+  ],
+  "bavRecensionReview": {
+    "status": "OWNER_EDITION_DECISION_REQUIRED",
+    "note": "Legacy variant source is preserved; raw 337 total does not expose four differences",
+    "rows": [
+      {
+        "recipient": "moon",
+        "contributor": "moon",
+        "legacy": [
+          1,
+          3,
+          6,
+          7,
+          10,
+          11
+        ],
+        "parashara_alternative": [
+          1,
+          3,
+          6,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "recipient": "moon",
+        "contributor": "mars",
+        "legacy": [
+          2,
+          3,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "parashara_alternative": [
+          2,
+          3,
+          5,
+          6,
+          10,
+          11
+        ]
+      },
+      {
+        "recipient": "moon",
+        "contributor": "jupiter",
+        "legacy": [
+          1,
+          4,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "parashara_alternative": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          10,
+          11
+        ]
+      },
+      {
+        "recipient": "venus",
+        "contributor": "mars",
+        "legacy": [
+          3,
+          5,
+          6,
+          9,
+          11,
+          12
+        ],
+        "parashara_alternative": [
+          3,
+          4,
+          6,
+          9,
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "sphutaDrishtiReview": {
+    "status": "CLASSICAL_SOURCE_REVIEW_REQUIRED",
+    "jumpObservations": [
+      {
+        "graha": "mars",
+        "angularBoundaryDeg": 210,
+        "beforeVirupas": 45,
+        "atVirupas": 60,
+        "jumpVirupas": 15
+      },
+      {
+        "graha": "jupiter",
+        "angularBoundaryDeg": 270,
+        "beforeVirupas": 0,
+        "atVirupas": 15,
+        "jumpVirupas": 15
+      }
+    ],
+    "noAutomatedFormulaChange": true
+  },
+  "remainsUnverified": [
+    "Full real astronomy runtime and natal end-to-end direct execution",
+    "Full TypeScript semantic checking and npm/Android build",
+    "Classical recension approval for BAV and drishti",
+    "Full Shadbala Cheshta/Ayana/Ahargana/Graha Yuddha certification",
+    "Full Bhava Bala source certification"
+  ],
+  "sourceSHA256": {
+    "src/engine/ashtakavargaEngine.ts": "4800e46c1fa555e8587d1bb1ba2278c4e087cff30706272414625e3f8cb6c503",
+    "src/engine/shadbalaEngine.ts": "6d597576404905eea81637a4e6103851dc5dc842f5ea58ce4b13f75ec835888f",
+    "src/engine/ashtakavargaRecensionAudit.mjs": "4a67258f38204bc3b9d704c8c1e1059eb4b252822b40a38ad8da0320c9582abd",
+    "src/tests/phase385IndependentVargaBavShadbala.test.mjs": "59074bb5dc1f96b14d7cea2205690b476a4c5fe76390b091b56f693b5403876c"
+  },
+  "reproduction": "npm run verify:phase385:source (Node 22+ for stripTypeScriptTypes); node --experimental-strip-types --test --test-concurrency=4 src/tests/*.test.mjs"
+}

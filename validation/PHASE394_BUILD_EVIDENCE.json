@@ -1,0 +1,66 @@
+{
+  "phase": 394,
+  "mode": "--probe",
+  "timestamp": "2026-11-24T11:41:00.059Z",
+  "sourceVersion": "1.48.109",
+  "toolchain": {
+    "nodeVersion": "22.16.0",
+    "nodeSupported": false,
+    "lock": {
+      "ok": true,
+      "issues": [],
+      "name": "jyotishacharya-ganesh-bahuguna",
+      "version": "1.48.109"
+    },
+    "missingDependencies": [
+      "typescript-compiler-api",
+      "tsx",
+      "vite",
+      "@vitejs/plugin-react",
+      "react",
+      "react-dom",
+      "@capacitor/core",
+      "firebase/app",
+      "firebase/auth",
+      "firebase/firestore"
+    ],
+    "fonts": {
+      "ok": false,
+      "validated": 0,
+      "expected": 9,
+      "problems": [
+        "public/fonts/NotoSansDevanagari-Regular.ttf: उपलब्ध नहीं है या पढ़ा नहीं जा सकता",
+        "public/assets/fonts/NotoSansDevanagari-Variable.woff2: उपलब्ध नहीं है या पढ़ा नहीं जा सकता",
+        "public/assets/fonts/NotoSansDevanagari-Latin-Variable.woff2: उपलब्ध नहीं है या पढ़ा नहीं जा सकता",
+        "VesperLibre-Regular.ttf: ENOENT: no such file or directory, open './public/assets/fonts/VesperLibre-Regular.ttf'",
+        "VesperLibre-Medium.ttf: ENOENT: no such file or directory, open './public/assets/fonts/VesperLibre-Medium.ttf'",
+        "VesperLibre-Bold.ttf: ENOENT: no such file or directory, open './public/assets/fonts/VesperLibre-Bold.ttf'",
+        "VesperLibre-Heavy.ttf: ENOENT: no such file or directory, open './public/assets/fonts/VesperLibre-Heavy.ttf'",
+        "Sumana-Regular.ttf: ENOENT: no such file or directory, open './public/assets/fonts/Sumana-Regular.ttf'",
+        "Sumana-Bold.ttf: ENOENT: no such file or directory, open './public/assets/fonts/Sumana-Bold.ttf'"
+      ]
+    },
+    "ready": false
+  },
+  "steps": {
+    "npm_ci": {
+      "status": "NOT_RUN"
+    },
+    "prepare_fonts": {
+      "status": "NOT_RUN"
+    },
+    "verify_fonts": {
+      "status": "NOT_RUN"
+    },
+    "typescript": {
+      "status": "NOT_RUN"
+    },
+    "web_build": {
+      "status": "NOT_RUN"
+    },
+    "dist_output": {
+      "status": "NOT_RUN"
+    }
+  },
+  "result": "BLOCKED"
+}

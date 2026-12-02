@@ -1,0 +1,789 @@
+{
+  "phase": 383,
+  "evidenceClassification": "ISOLATED_UPSTREAM_JS_EXECUTION_ARCHIVE_NOT_APPLICATION_RUNTIME",
+  "upstreamArchiveStatus": "PASS",
+  "productionAppRuntimeStatus": "NOT_RUN",
+  "phase382DirectProductionGateStatus": "BLOCKED",
+  "upstreamSourceSha": "b16e54660ee65df2947079b383d90bac06ee82bf",
+  "observationCount": 96,
+  "moonCount": 48,
+  "solarCount": 48,
+  "maxDifferences": {
+    "moonArcMinutes": 0.907291724802235,
+    "visibleSeconds": 3.918,
+    "hinduSeconds": 0.929,
+    "previousHinduSeconds": 0.928,
+    "elevated1500mSeconds": 6.83
+  },
+  "failures": [],
+  "observations": [
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1600/Lahiri",
+      "difference": 0.8310012970900971,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1600/Raman",
+      "difference": 0.8310012970832759,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1600/KP_Old",
+      "difference": 0.8310012970900971,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1600/KP_New",
+      "difference": 0.8310012969741365,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1700/Lahiri",
+      "difference": 0.2609710374304086,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1700/Raman",
+      "difference": 0.26097103745087225,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1700/KP_Old",
+      "difference": 0.26097103745087225,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1700/KP_New",
+      "difference": 0.2609710374372298,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1850/Lahiri",
+      "difference": 0.03902318329892296,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1850/Raman",
+      "difference": 0.03902318328528054,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1850/KP_Old",
+      "difference": 0.03902318328528054,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "historical_1850/KP_New",
+      "difference": 0.03902318331256538,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "kolkata_1900/Lahiri",
+      "difference": 0.03742771034922043,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "kolkata_1900/Raman",
+      "difference": 0.037427710403790115,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "kolkata_1900/KP_Old",
+      "difference": 0.037427710403790115,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "kolkata_1900/KP_New",
+      "difference": 0.03742771048564464,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "delhi_1947/Lahiri",
+      "difference": 0.010314521089185291,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "delhi_1947/Raman",
+      "difference": 0.010314521082364081,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "delhi_1947/KP_Old",
+      "difference": 0.010314521082364081,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "delhi_1947/KP_New",
+      "difference": 0.010314521143754973,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "london_1965/Lahiri",
+      "difference": 0.0065475988731122925,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "london_1965/Raman",
+      "difference": 0.006547598832185031,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "london_1965/KP_Old",
+      "difference": 0.006547598832185031,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "london_1965/KP_New",
+      "difference": 0.0065475988731122925,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "mumbai_2004/Lahiri",
+      "difference": 0.013023933888689498,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "mumbai_2004/Raman",
+      "difference": 0.013023933847762237,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "mumbai_2004/KP_Old",
+      "difference": 0.013023933847762237,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "mumbai_2004/KP_New",
+      "difference": 0.013023933793192555,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "nepal_1985/Lahiri",
+      "difference": 0.006966851533434237,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "nepal_1985/Raman",
+      "difference": 0.006966851553897868,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "nepal_1985/KP_Old",
+      "difference": 0.006966851553897868,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "nepal_1985/KP_New",
+      "difference": 0.006966851553897868,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026/Lahiri",
+      "difference": 0.062323746706169914,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026/Raman",
+      "difference": 0.062323746733454755,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026/KP_Old",
+      "difference": 0.062323746733454755,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026/KP_New",
+      "difference": 0.06232374663795781,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026_second/Lahiri",
+      "difference": 0.06211050625324788,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026_second/Raman",
+      "difference": 0.06211050627371151,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026_second/KP_Old",
+      "difference": 0.06211050627371151,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "new_york_dst_2026_second/KP_New",
+      "difference": 0.062110506178214564,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "today_2026/Lahiri",
+      "difference": 0.029083497774990974,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "today_2026/Raman",
+      "difference": 0.029083497761348553,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "today_2026/KP_Old",
+      "difference": 0.029083497761348553,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "today_2026/KP_New",
+      "difference": 0.02908349767949403,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "future_2100/Lahiri",
+      "difference": 0.9072917246521683,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "future_2100/Raman",
+      "difference": 0.9072917246521683,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "future_2100/KP_Old",
+      "difference": 0.9072917246521683,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-moon-vs-swiss",
+      "id": "future_2100/KP_New",
+      "difference": 0.907291724802235,
+      "unit": "arcminutes",
+      "limit": 2,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "दिल्ली/2026-11-16/visible",
+      "difference": 2.739,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "दिल्ली/2026-11-16/hindu",
+      "difference": 0.588,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "दिल्ली/2026-11-16/previousHindu",
+      "difference": 0.68,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "दिल्ली/2026-11-16/elevated1500m",
+      "difference": 4.987,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "दिल्ली/2026-06-21/visible",
+      "difference": 2.889,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "दिल्ली/2026-06-21/hindu",
+      "difference": 0.616,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "दिल्ली/2026-06-21/previousHindu",
+      "difference": 0.617,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "दिल्ली/2026-06-21/elevated1500m",
+      "difference": 5.236,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "उज्जैन/2026-11-16/visible",
+      "difference": 2.656,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "उज्जैन/2026-11-16/hindu",
+      "difference": 0.62,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "उज्जैन/2026-11-16/previousHindu",
+      "difference": 0.646,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "उज्जैन/2026-11-16/elevated1500m",
+      "difference": 4.678,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "लुधियाना/2026-11-16/visible",
+      "difference": 2.901,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "लुधियाना/2026-11-16/hindu",
+      "difference": 0.703,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "लुधियाना/2026-11-16/previousHindu",
+      "difference": 0.699,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "लुधियाना/2026-11-16/elevated1500m",
+      "difference": 5.029,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "काठमांडू/2026-11-16/visible",
+      "difference": 2.766,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "काठमांडू/2026-11-16/hindu",
+      "difference": 0.639,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "काठमांडू/2026-11-16/previousHindu",
+      "difference": 0.674,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "काठमांडू/2026-11-16/elevated1500m",
+      "difference": 4.886,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "लंदन/2026-03-29/visible",
+      "difference": 3.788,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "लंदन/2026-03-29/hindu",
+      "difference": 0.929,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "लंदन/2026-03-29/previousHindu",
+      "difference": 0.928,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "लंदन/2026-03-29/elevated1500m",
+      "difference": 6.43,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "लंदन/2026-10-25/visible",
+      "difference": 3.918,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "लंदन/2026-10-25/hindu",
+      "difference": 0.902,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "लंदन/2026-10-25/previousHindu",
+      "difference": 0.892,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "लंदन/2026-10-25/elevated1500m",
+      "difference": 6.83,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "न्यूयॉर्क/2026-03-08/visible",
+      "difference": 3.069,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "न्यूयॉर्क/2026-03-08/hindu",
+      "difference": 0.787,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "न्यूयॉर्क/2026-03-08/previousHindu",
+      "difference": 0.79,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "न्यूयॉर्क/2026-03-08/elevated1500m",
+      "difference": 5.313,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "न्यूयॉर्क/2026-11-01/visible",
+      "difference": 3.221,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "न्यूयॉर्क/2026-11-01/hindu",
+      "difference": 0.761,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "न्यूयॉर्क/2026-11-01/previousHindu",
+      "difference": 0.763,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "न्यूयॉर्क/2026-11-01/elevated1500m",
+      "difference": 5.598,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "सिडनी/2026-04-05/visible",
+      "difference": 2.86,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "सिडनी/2026-04-05/hindu",
+      "difference": 0.713,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "सिडनी/2026-04-05/previousHindu",
+      "difference": 0.719,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "सिडनी/2026-04-05/elevated1500m",
+      "difference": 4.818,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "सिडनी/2026-10-04/visible",
+      "difference": 2.76,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "सिडनी/2026-10-04/hindu",
+      "difference": 0.66,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "सिडनी/2026-10-04/previousHindu",
+      "difference": 0.578,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "सिडनी/2026-10-04/elevated1500m",
+      "difference": 4.893,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-visible-vs-swiss",
+      "id": "टोक्यो/2026-11-16/visible",
+      "difference": 3.089,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "kind": "upstream-hindu-vs-swiss",
+      "id": "टोक्यो/2026-11-16/hindu",
+      "difference": 0.749,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-previousHindu-vs-swiss",
+      "id": "टोक्यो/2026-11-16/previousHindu",
+      "difference": 0.744,
+      "unit": "seconds",
+      "limit": 90,
+      "passed": true
+    },
+    {
+      "kind": "upstream-elevated1500m-vs-swiss",
+      "id": "टोक्यो/2026-11-16/elevated1500m",
+      "difference": 5.357,
+      "unit": "seconds",
+      "limit": 180,
+      "passed": true
+    }
+  ]
+}

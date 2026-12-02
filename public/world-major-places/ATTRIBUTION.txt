@@ -1,0 +1,4 @@
+Worldwide curated major-city centre reference points.
+Source: existing WORLD_INTERNATIONAL_PLACES records (project-supplied data) and supplemental manually curated approximate city centre coordinates. NOT a direct official GeoNames dump. Existing GeoNames pack attribution is separate.
+WGS84 city-centre reference points are approximate and are not exact birth addresses. Names, administrative boundaries and timezone rules must be confirmed for historical dates.
+Updated 2026-11-12.

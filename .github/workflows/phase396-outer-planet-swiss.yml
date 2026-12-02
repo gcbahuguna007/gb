@@ -1,0 +1,40 @@
+name: Phase396 - production outer planet runtime versus independent Swiss
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/engine/outerPlanetPrecision.ts'
+      - 'src/engine/lagnaExtrasEngine.ts'
+      - 'src/tests/phase396OuterPlanet*'
+      - 'validation/phase396SwissOuterPlanetReference.json'
+      - '.github/workflows/phase396-outer-planet-swiss.yml'
+permissions:
+  contents: read
+jobs:
+  production-app-swiss:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.12.0'
+          cache: npm
+      - name: Locked dependencies (no silent skipping on failure)
+        run: npm ci
+      - name: Independent Swiss-fixture projection/station mathematical regressions
+        run: node --experimental-strip-types --test src/tests/phase396OuterPlanetPrecision.test.mjs
+      - name: Actual app runtime coordinates vs independent Swiss reference
+        shell: bash
+        run: |
+          set -o pipefail
+          node --import tsx --test src/tests/phase396OuterPlanetSwissRuntime.test.ts 2>&1 | tee validation/phase396-production-runtime-tap.txt
+      - name: Save evidence even if comparison fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase396-production-outer-planet-evidence
+          if-no-files-found: warn
+          path: |
+            validation/phase396SwissOuterPlanetReference.json
+            validation/phase396-production-runtime-tap.txt
